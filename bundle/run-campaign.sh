@@ -19,13 +19,21 @@
 #   starvation-v1  V1 alone, as in the starvation block (about 8.6 hours): the rerun of 18 Nov, after V1 ran out of
 #                heap in the 17 Nov block; needs DB_HOST and JDBC_PASSWORD
 #   accuracy-e6  E6 QuantileAccuracyExperimentTest alone, as in the accuracy block (about 10 minutes): the rerun of 20 Nov,
-#                after E6 ran past the end of the 50,000-value traces in the 17 Nov block
+#                after E6 ran past the end of the 50,000-value traces in the 17 Nov block; run again on 20 Nov evening
+#                with the captured connection-pool trace (core/src/main/resources/traces/conn-pool-trace.csv.gz)
+#   accuracy-e7  E7 ForwardDecayAlphaSensitivityExperimentTest with 300 repetitions instead of 30 (about 50 minutes):
+#                the 30-repetition intervals of 17 Nov could not separate alpha 0.015 from the best alpha
 #   tail-replay  V2 over the V1 traces: TRACES (a starvation results folder's metrics/VirtualThreads/traces), by default
 #                those of the newest starvation block on this host, so "starvation tail-replay" runs as one campaign
 #   tail-replay-smoke  V2 over the traces of the newest starvation-smoke block on this host, 3 replays
 #   otel-jmh     OpenTelemetry at the journal budget: V6's OpenTelemetry cells and E1, E2, E5 (cost of update and
 #                query), each with same-run references (about 15 hours)
 #   otel-accuracy  E6, E6b, E8, E9 again with the OpenTelemetry histograms in the catalog (deterministic, hours)
+#   live-recency  E11 LiveRecencyExperimentTest: E9's four scenarios on the wall clock with real request threads and
+#                a scraper every 5 s, platform and virtual threads, 1,000 and 10,000 requests per second (about
+#                5.5 hours); no database
+#   live-recency-smoke  E11 at a tiny size (two scenarios of 40 s phases at 200 requests per second, about 4 minutes),
+#                the gate before live-recency
 #
 # Environment: JMH_FORKS (10, as the TOSEM campaign) is the fork count of every journal JMH block, so all reported
 # blocks share it (part1-jmh keeps the ICASC 2 forks, PART1_FORKS); TELEMETRY_AGENT_URL (start-campaign.sh sets it
@@ -134,6 +142,9 @@ block_tests() {
         accuracy-e6)
             echo "QuantileAccuracyExperimentTest"
             ;;
+        accuracy-e7)
+            echo "ForwardDecayAlphaSensitivityExperimentTest -Drs.reps=300"
+            ;;
         starvation-smoke)
             echo "VirtualThreadPoolExperimentTest $STARVATION_SMOKE"
             echo "ReservoirOverheadExperimentTest $STARVATION_SMOKE"
@@ -151,6 +162,12 @@ block_tests() {
             echo "ConcurrentUpdateBenchmarkTest $VT_BUDGET -Djmh.param.strategy=$OTEL_COST"
             echo "QuantileQueryBenchmarkTest $VT_BUDGET -Djmh.param.strategy=$OTEL_COST"
             echo "ConcurrentQueryBenchmarkTest $VT_BUDGET -Djmh.param.strategy=$OTEL_CONCURRENT"
+            ;;
+        live-recency)
+            echo "LiveRecencyExperimentTest"
+            ;;
+        live-recency-smoke)
+            echo "LiveRecencyExperimentTest -Drs.live.rates=200 -Drs.live.phaseSeconds=40 -Drs.live.spikeSeconds=10 -Drs.live.warmupSeconds=5 -Drs.live.scenarios=step-up,spike-then-quiet"
             ;;
         otel-accuracy)
             echo "QuantileAccuracyExperimentTest"

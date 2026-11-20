@@ -17,26 +17,45 @@ import java.util.concurrent.TimeUnit;
  * <p>
  * Because CKMS materializes only the quantiles it is told to track, the queried set is fixed at
  * construction and {@link #valueAtQuantile(double)} returns the tracked objective nearest to {@code q},
- * exactly as an operator reading a Prometheus {@code Summary} would. The client's built-in time decay is
- * disabled here (a single, effectively unbounded age bucket) so the estimate is over the whole stream and
- * the accuracy comparison is against the all-time baseline rather than a rolling window.
+ * exactly as an operator reading a Prometheus {@code Summary} would. In the survey's experiments the client's
+ * built-in time decay is disabled (a single, effectively unbounded age bucket) so the estimate is over the whole
+ * stream and the accuracy comparison is against the all-time baseline rather than a rolling window.
+ * <p>
+ * The client's default window ({@link Summary.Builder#DEFAULT_MAX_AGE_SECONDS}, 5 minutes, over
+ * {@link Summary.Builder#DEFAULT_NUMBER_OF_AGE_BUCKETS}, 5 age buckets) is available through
+ * {@link #withDefaultWindow}, which the catalog builds as {@code Prometheus-CKMS-Default}. That window rotates on
+ * {@code System.currentTimeMillis()}, which the client's builder does not let a caller replace, so only a
+ * wall-clock (live) experiment can measure its recency.
  *
  * @author Vlad Mihalcea
  */
 public class PrometheusSummaryCKMS implements SamplingStrategy {
 
     private final double[] trackedQuantiles;
+    private final boolean defaultWindow;
     private final Summary summary;
 
     public PrometheusSummaryCKMS(double[] trackedQuantiles) {
+        // One age bucket over a very long window: no rotation during a benchmark run.
+        this(trackedQuantiles, TimeUnit.DAYS.toSeconds(3650), 1, false);
+    }
+
+    /** The summary with the client's default sliding window (5 minutes, 5 age buckets) on the wall clock. */
+    public static PrometheusSummaryCKMS withDefaultWindow(double[] trackedQuantiles) {
+        return new PrometheusSummaryCKMS(trackedQuantiles, Summary.Builder.DEFAULT_MAX_AGE_SECONDS,
+                Summary.Builder.DEFAULT_NUMBER_OF_AGE_BUCKETS, true);
+    }
+
+    private PrometheusSummaryCKMS(double[] trackedQuantiles, long maxAgeSeconds, int ageBuckets,
+                                  boolean defaultWindow) {
         this.trackedQuantiles = trackedQuantiles.clone();
+        this.defaultWindow = defaultWindow;
         Summary.Builder builder = Summary.builder()
                 .name("reservoir_survey_ckms")
                 .help("CKMS biased-quantile summary for the reservoir sampling survey")
                 .withoutExemplars()
-                // One age bucket over a very long window ⇒ no rotation during a benchmark run.
-                .numberOfAgeBuckets(1)
-                .maxAgeSeconds(TimeUnit.DAYS.toSeconds(3650));
+                .numberOfAgeBuckets(ageBuckets)
+                .maxAgeSeconds(maxAgeSeconds);
         for (double q : trackedQuantiles) {
             builder.quantile(q, errorFor(q));
         }
@@ -82,7 +101,7 @@ public class PrometheusSummaryCKMS implements SamplingStrategy {
 
     @Override
     public String id() {
-        return "Prometheus-CKMS";
+        return defaultWindow ? "Prometheus-CKMS(default window)" : "Prometheus-CKMS";
     }
 
     @Override

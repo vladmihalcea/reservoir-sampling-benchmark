@@ -1,0 +1,1472 @@
+<?xml version="1.0" encoding="windows-1252"  standalone="no"?>
+<svg 
+ width="1400" height="620"
+ viewBox="0 0 1400 620"
+ xmlns="http://www.w3.org/2000/svg"
+ xmlns:xlink="http://www.w3.org/1999/xlink"
+>
+
+<title>Gnuplot</title>
+<desc>Produced by GNUPLOT 6.0 patchlevel 4 </desc>
+
+<g id="gnuplot_canvas">
+
+<rect x="0" y="0" width="1400" height="620" fill="none"/>
+<defs>
+
+	<circle id='gpDot' r='0.5' stroke-width='0.5' stroke='currentColor'/>
+	<path id='gpPt0' stroke-width='0.267' stroke='currentColor' d='M-1,0 h2 M0,-1 v2'/>
+	<path id='gpPt1' stroke-width='0.267' stroke='currentColor' d='M-1,-1 L1,1 M1,-1 L-1,1'/>
+	<path id='gpPt2' stroke-width='0.267' stroke='currentColor' d='M-1,0 L1,0 M0,-1 L0,1 M-1,-1 L1,1 M-1,1 L1,-1'/>
+	<rect id='gpPt3' stroke-width='0.267' stroke='currentColor' x='-1' y='-1' width='2' height='2'/>
+	<rect id='gpPt4' stroke-width='0.267' stroke='currentColor' fill='currentColor' x='-1' y='-1' width='2' height='2'/>
+	<circle id='gpPt5' stroke-width='0.267' stroke='currentColor' cx='0' cy='0' r='1'/>
+	<use xlink:href='#gpPt5' id='gpPt6' fill='currentColor' stroke='none'/>
+	<path id='gpPt7' stroke-width='0.267' stroke='currentColor' d='M0,-1.33 L-1.33,0.67 L1.33,0.67 z'/>
+	<use xlink:href='#gpPt7' id='gpPt8' fill='currentColor' stroke='none'/>
+	<use xlink:href='#gpPt7' id='gpPt9' stroke='currentColor' transform='rotate(180)'/>
+	<use xlink:href='#gpPt9' id='gpPt10' fill='currentColor' stroke='none'/>
+	<use xlink:href='#gpPt3' id='gpPt11' stroke='currentColor' transform='rotate(45)'/>
+	<use xlink:href='#gpPt11' id='gpPt12' fill='currentColor' stroke='none'/>
+	<path id='gpPt13' stroke-width='0.267' stroke='currentColor' d='M0,1.330 L1.265,0.411 L0.782,-1.067 L-0.782,-1.076 L-1.265,0.411 z'/>
+	<use xlink:href='#gpPt13' id='gpPt14' fill='currentColor' stroke='none'/>
+	<filter id='textbox' filterUnits='objectBoundingBox' x='0' y='0' height='1' width='1'>
+	  <feFlood flood-color='white' flood-opacity='1' result='bgnd'/>
+	  <feComposite in='SourceGraphic' in2='bgnd' operator='atop'/>
+	</filter>
+	<filter id='greybox' filterUnits='objectBoundingBox' x='0' y='0' height='1' width='1'>
+	  <feFlood flood-color='lightgrey' flood-opacity='1' result='grey'/>
+	  <feComposite in='SourceGraphic' in2='grey' operator='atop'/>
+	</filter>
+</defs>
+<g fill="none" color="white" stroke="currentColor" stroke-width="1.00" stroke-linecap="butt" stroke-linejoin="miter">
+</g>
+<g fill="none" color="black" stroke="currentColor" stroke-width="1.00" stroke-linecap="butt" stroke-linejoin="miter">
+	<path stroke='black'  d='M189.00,44.94  '/>	<g transform="translate(182.00,48.19)" stroke="none" fill="black" font-family="Arial" font-size="10.00"  text-anchor="end">
+		<text><tspan font-family="Arial" >Vitter-R</tspan></text>
+	</g>
+</g>
+<g fill="none" color="black" stroke="currentColor" stroke-width="1.00" stroke-linecap="butt" stroke-linejoin="miter">
+	<path stroke='black'  d='M189.00,74.79  '/>	<g transform="translate(182.00,78.04)" stroke="none" fill="black" font-family="Arial" font-size="10.00"  text-anchor="end">
+		<text><tspan font-family="Arial" >Vitter-L-skip</tspan></text>
+	</g>
+</g>
+<g fill="none" color="black" stroke="currentColor" stroke-width="1.00" stroke-linecap="butt" stroke-linejoin="miter">
+	<path stroke='black'  d='M189.00,104.64  '/>	<g transform="translate(182.00,107.89)" stroke="none" fill="black" font-family="Arial" font-size="10.00"  text-anchor="end">
+		<text><tspan font-family="Arial" >ES-A-Res</tspan></text>
+	</g>
+</g>
+<g fill="none" color="black" stroke="currentColor" stroke-width="1.00" stroke-linecap="butt" stroke-linejoin="miter">
+	<path stroke='black'  d='M189.00,134.49  '/>	<g transform="translate(182.00,137.74)" stroke="none" fill="black" font-family="Arial" font-size="10.00"  text-anchor="end">
+		<text><tspan font-family="Arial" >ES-A-ExpJ</tspan></text>
+	</g>
+</g>
+<g fill="none" color="black" stroke="currentColor" stroke-width="1.00" stroke-linecap="butt" stroke-linejoin="miter">
+	<path stroke='black'  d='M189.00,164.35  '/>	<g transform="translate(182.00,167.60)" stroke="none" fill="black" font-family="Arial" font-size="10.00"  text-anchor="end">
+		<text><tspan font-family="Arial" >ForwardDecay-0.015</tspan></text>
+	</g>
+</g>
+<g fill="none" color="black" stroke="currentColor" stroke-width="1.00" stroke-linecap="butt" stroke-linejoin="miter">
+	<path stroke='black'  d='M189.00,194.20  '/>	<g transform="translate(182.00,197.45)" stroke="none" fill="black" font-family="Arial" font-size="10.00"  text-anchor="end">
+		<text><tspan font-family="Arial" >WRS-B</tspan></text>
+	</g>
+</g>
+<g fill="none" color="black" stroke="currentColor" stroke-width="1.00" stroke-linecap="butt" stroke-linejoin="miter">
+	<path stroke='black'  d='M189.00,224.05  '/>	<g transform="translate(182.00,227.30)" stroke="none" fill="black" font-family="Arial" font-size="10.00"  text-anchor="end">
+		<text><tspan font-family="Arial" >Dropwizard-Uniform</tspan></text>
+	</g>
+</g>
+<g fill="none" color="black" stroke="currentColor" stroke-width="1.00" stroke-linecap="butt" stroke-linejoin="miter">
+	<path stroke='black'  d='M189.00,253.90  '/>	<g transform="translate(182.00,257.15)" stroke="none" fill="black" font-family="Arial" font-size="10.00"  text-anchor="end">
+		<text><tspan font-family="Arial" >Dropwizard-ExpDecay</tspan></text>
+	</g>
+</g>
+<g fill="none" color="black" stroke="currentColor" stroke-width="1.00" stroke-linecap="butt" stroke-linejoin="miter">
+	<path stroke='black'  d='M189.00,283.75  '/>	<g transform="translate(182.00,287.00)" stroke="none" fill="black" font-family="Arial" font-size="10.00"  text-anchor="end">
+		<text><tspan font-family="Arial" >Dropwizard-SlidingWindow</tspan></text>
+	</g>
+</g>
+<g fill="none" color="black" stroke="currentColor" stroke-width="1.00" stroke-linecap="butt" stroke-linejoin="miter">
+	<path stroke='black'  d='M189.00,313.61  '/>	<g transform="translate(182.00,316.86)" stroke="none" fill="black" font-family="Arial" font-size="10.00"  text-anchor="end">
+		<text><tspan font-family="Arial" >Micrometer-Summary</tspan></text>
+	</g>
+</g>
+<g fill="none" color="black" stroke="currentColor" stroke-width="1.00" stroke-linecap="butt" stroke-linejoin="miter">
+	<path stroke='black'  d='M189.00,343.46  '/>	<g transform="translate(182.00,346.71)" stroke="none" fill="black" font-family="Arial" font-size="10.00"  text-anchor="end">
+		<text><tspan font-family="Arial" >Prometheus-CKMS</tspan></text>
+	</g>
+</g>
+<g fill="none" color="black" stroke="currentColor" stroke-width="1.00" stroke-linecap="butt" stroke-linejoin="miter">
+	<path stroke='black'  d='M189.00,373.31  '/>	<g transform="translate(182.00,376.56)" stroke="none" fill="black" font-family="Arial" font-size="10.00"  text-anchor="end">
+		<text><tspan font-family="Arial" >Prometheus-Native</tspan></text>
+	</g>
+</g>
+<g fill="none" color="black" stroke="currentColor" stroke-width="1.00" stroke-linecap="butt" stroke-linejoin="miter">
+	<path stroke='black'  d='M189.00,403.16  '/>	<g transform="translate(182.00,406.41)" stroke="none" fill="black" font-family="Arial" font-size="10.00"  text-anchor="end">
+		<text><tspan font-family="Arial" >Prometheus-Histogram</tspan></text>
+	</g>
+</g>
+<g fill="none" color="black" stroke="currentColor" stroke-width="1.00" stroke-linecap="butt" stroke-linejoin="miter">
+	<path stroke='black'  d='M189.00,433.02  '/>	<g transform="translate(182.00,436.27)" stroke="none" fill="black" font-family="Arial" font-size="10.00"  text-anchor="end">
+		<text><tspan font-family="Arial" >OpenTelemetry-Explicit</tspan></text>
+	</g>
+</g>
+<g fill="none" color="black" stroke="currentColor" stroke-width="1.00" stroke-linecap="butt" stroke-linejoin="miter">
+	<path stroke='black'  d='M189.00,462.87  '/>	<g transform="translate(182.00,466.12)" stroke="none" fill="black" font-family="Arial" font-size="10.00"  text-anchor="end">
+		<text><tspan font-family="Arial" >OpenTelemetry-Exponential</tspan></text>
+	</g>
+</g>
+<g fill="none" color="black" stroke="currentColor" stroke-width="1.00" stroke-linecap="butt" stroke-linejoin="miter">
+	<path stroke='black'  d='M189.00,492.72  '/>	<g transform="translate(182.00,495.97)" stroke="none" fill="black" font-family="Arial" font-size="10.00"  text-anchor="end">
+		<text><tspan font-family="Arial" >HdrHistogram</tspan></text>
+	</g>
+</g>
+<g fill="none" color="black" stroke="currentColor" stroke-width="1.00" stroke-linecap="butt" stroke-linejoin="miter">
+	<path stroke='black'  d='M189.00,522.57  '/>	<g transform="translate(182.00,525.82)" stroke="none" fill="black" font-family="Arial" font-size="10.00"  text-anchor="end">
+		<text><tspan font-family="Arial" >VictoriaMetrics</tspan></text>
+	</g>
+</g>
+<g fill="none" color="black" stroke="currentColor" stroke-width="1.00" stroke-linecap="butt" stroke-linejoin="miter">
+	<path stroke='black'  d='M218.40,537.50  '/>	<g transform="translate(220.48,546.99) rotate(-40.00)" stroke="none" fill="black" font-family="Arial" font-size="10.00"  text-anchor="end">
+		<text><tspan font-family="Arial" >Uniform</tspan></text>
+	</g>
+</g>
+<g fill="none" color="black" stroke="currentColor" stroke-width="1.00" stroke-linecap="butt" stroke-linejoin="miter">
+	<path stroke='black'  d='M277.20,537.50  '/>	<g transform="translate(279.28,546.99) rotate(-40.00)" stroke="none" fill="black" font-family="Arial" font-size="10.00"  text-anchor="end">
+		<text><tspan font-family="Arial" >Exponential</tspan></text>
+	</g>
+</g>
+<g fill="none" color="black" stroke="currentColor" stroke-width="1.00" stroke-linecap="butt" stroke-linejoin="miter">
+	<path stroke='black'  d='M336.00,537.50  '/>	<g transform="translate(338.08,546.99) rotate(-40.00)" stroke="none" fill="black" font-family="Arial" font-size="10.00"  text-anchor="end">
+		<text><tspan font-family="Arial" >Lognormal</tspan></text>
+	</g>
+</g>
+<g fill="none" color="black" stroke="currentColor" stroke-width="1.00" stroke-linecap="butt" stroke-linejoin="miter">
+	<path stroke='black'  d='M394.80,537.50  '/>	<g transform="translate(396.88,546.99) rotate(-40.00)" stroke="none" fill="black" font-family="Arial" font-size="10.00"  text-anchor="end">
+		<text><tspan font-family="Arial" >Pareto</tspan></text>
+	</g>
+</g>
+<g fill="none" color="black" stroke="currentColor" stroke-width="1.00" stroke-linecap="butt" stroke-linejoin="miter">
+	<path stroke='black'  d='M453.60,537.50  '/>	<g transform="translate(455.68,546.99) rotate(-40.00)" stroke="none" fill="black" font-family="Arial" font-size="10.00"  text-anchor="end">
+		<text><tspan font-family="Arial" >Bimodal</tspan></text>
+	</g>
+</g>
+<g fill="none" color="black" stroke="currentColor" stroke-width="1.00" stroke-linecap="butt" stroke-linejoin="miter">
+	<path stroke='black'  d='M512.39,537.50  '/>	<g transform="translate(514.47,546.99) rotate(-40.00)" stroke="none" fill="black" font-family="Arial" font-size="10.00"  text-anchor="end">
+		<text><tspan font-family="Arial" >Regime shift</tspan></text>
+	</g>
+</g>
+<g fill="none" color="black" stroke="currentColor" stroke-width="1.00" stroke-linecap="butt" stroke-linejoin="miter">
+	<path stroke='black'  d='M571.19,537.50  '/>	<g transform="translate(573.27,546.99) rotate(-40.00)" stroke="none" fill="black" font-family="Arial" font-size="10.00"  text-anchor="end">
+		<text><tspan font-family="Arial" >Pool (model)</tspan></text>
+	</g>
+</g>
+<g fill="none" color="black" stroke="currentColor" stroke-width="1.00" stroke-linecap="butt" stroke-linejoin="miter">
+	<path stroke='black'  d='M629.99,537.50  '/>	<g transform="translate(632.07,546.99) rotate(-40.00)" stroke="none" fill="black" font-family="Arial" font-size="10.00"  text-anchor="end">
+		<text><tspan font-family="Arial" >HTTP (model)</tspan></text>
+	</g>
+</g>
+<g fill="none" color="black" stroke="currentColor" stroke-width="1.00" stroke-linecap="butt" stroke-linejoin="miter">
+	<path stroke='black'  d='M688.79,537.50  '/>	<g transform="translate(690.87,546.99) rotate(-40.00)" stroke="none" fill="black" font-family="Arial" font-size="10.00"  text-anchor="end">
+		<text><tspan font-family="Arial" >Pool (captured)</tspan></text>
+	</g>
+</g>
+<g fill="none" color="black" stroke="currentColor" stroke-width="1.00" stroke-linecap="butt" stroke-linejoin="miter">
+	<path stroke='black'  d='M747.59,537.50  '/>	<g transform="translate(749.67,546.99) rotate(-40.00)" stroke="none" fill="black" font-family="Arial" font-size="10.00"  text-anchor="end">
+		<text><tspan font-family="Arial" >HTTP (stand-in)</tspan></text>
+	</g>
+</g>
+<g fill="none" color="black" stroke="currentColor" stroke-width="1.00" stroke-linecap="butt" stroke-linejoin="miter">
+</g>
+<g fill="none" color="black" stroke="currentColor" stroke-width="1.00" stroke-linecap="butt" stroke-linejoin="miter">
+	<path stroke='black'  d='M189.00,30.01 L189.00,537.50 L776.99,537.50 L776.99,30.01 L189.00,30.01 Z  '/></g>
+<g fill="none" color="black" stroke="currentColor" stroke-width="1.00" stroke-linecap="butt" stroke-linejoin="miter">
+</g>
+	<g id="gnuplot_plot_1a" ><title>'heatmap-p99.csv' matrix rowheaders columnheaders using 1:2:(cell($3))</title>
+<g fill="none" color="black" stroke="currentColor" stroke-width="1.00" stroke-linecap="butt" stroke-linejoin="miter">
+<image x='189.00' y='30.01' width='587.99' height='507.49' preserveAspectRatio='none' xlink:href='data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAoAAAARCAIAAABrQaqyAAAABmJLR0QA/wD/AP+gvaeTAAABf0lEQVQokYWPPWuTYRhGr/t+v+KbNjVodCh16KC/oNguxd2/oeDYTXFRKCJdXUQH0d0hg5uKUCgtOFgpiiBxqJQaTJPGJu/n89yXQ13VM54zHWF1mL9Yzj+P/Lg8d+fh9OXGYHM4eyk8+sr5622F5Za5YC620kNjgGYSzMVJw9EzhGVuUNBZPgSPe/ScOW+szHvVNFRoGrRiOksaThptibQ6MTor8khUFDB6Y2VmgqhJR/NqlYmw/D4JAZVAJVZVop5KKBqYxkoiWZhRwLM2GqoyRJTSMToDAFHs3VGhkAYAO6lECFE6KyeKQEQYtGIhib+j/2h/Mvef+Q+36+4S6kP7tF48X3TbNwe3Uky2xO3d19aCXLyGZBEA6CEBABy/QXIBVfcqp7s8ZfSW2UeSLL6dCrF+99fjG+nK0vTdjs5GZW/cebI/unsZKu17WyDp3q/RZ6z7JJl/Icn6J0kWvf+MhagPsqcrdT8reuPO+qP81YPh6x/NK83RXtFZPfsbAlzwvNCt+AUAAAAASUVORK5CYII='/>
+</g>
+	</g>
+	<g id="gnuplot_plot_2a" ><title>'' matrix rowheaders columnheaders using 1:2:(lab($3))</title>
+<g fill="none" color="black" stroke="currentColor" stroke-width="1.00" stroke-linecap="butt" stroke-linejoin="miter">
+	<g transform="translate(218.40,46.89)" stroke="none" fill="black" font-family="Arial" font-size="6.00"  text-anchor="middle">
+		<text><tspan font-family="Arial" >0.2</tspan></text>
+	</g>
+	<g transform="translate(277.20,46.89)" stroke="none" fill="black" font-family="Arial" font-size="6.00"  text-anchor="middle">
+		<text><tspan font-family="Arial" >4.1</tspan></text>
+	</g>
+	<g transform="translate(336.00,46.89)" stroke="none" fill="black" font-family="Arial" font-size="6.00"  text-anchor="middle">
+		<text><tspan font-family="Arial" >9.5</tspan></text>
+	</g>
+	<g transform="translate(394.80,46.89)" stroke="none" fill="black" font-family="Arial" font-size="6.00"  text-anchor="middle">
+		<text><tspan font-family="Arial" >13</tspan></text>
+	</g>
+	<g transform="translate(453.60,46.89)" stroke="none" fill="black" font-family="Arial" font-size="6.00"  text-anchor="middle">
+		<text><tspan font-family="Arial" >1.0</tspan></text>
+	</g>
+	<g transform="translate(512.39,46.89)" stroke="none" fill="black" font-family="Arial" font-size="6.00"  text-anchor="middle">
+		<text><tspan font-family="Arial" >6.2</tspan></text>
+	</g>
+	<g transform="translate(571.19,46.89)" stroke="none" fill="black" font-family="Arial" font-size="6.00"  text-anchor="middle">
+		<text><tspan font-family="Arial" >24</tspan></text>
+	</g>
+	<g transform="translate(629.99,46.89)" stroke="none" fill="black" font-family="Arial" font-size="6.00"  text-anchor="middle">
+		<text><tspan font-family="Arial" >12</tspan></text>
+	</g>
+	<g transform="translate(688.79,46.89)" stroke="none" fill="black" font-family="Arial" font-size="6.00"  text-anchor="middle">
+		<text><tspan font-family="Arial" >30</tspan></text>
+	</g>
+	<g transform="translate(747.59,46.89)" stroke="none" fill="black" font-family="Arial" font-size="6.00"  text-anchor="middle">
+		<text><tspan font-family="Arial" >5.5</tspan></text>
+	</g>
+	<g transform="translate(218.40,76.74)" stroke="none" fill="black" font-family="Arial" font-size="6.00"  text-anchor="middle">
+		<text><tspan font-family="Arial" >0.3</tspan></text>
+	</g>
+	<g transform="translate(277.20,76.74)" stroke="none" fill="black" font-family="Arial" font-size="6.00"  text-anchor="middle">
+		<text><tspan font-family="Arial" >5.0</tspan></text>
+	</g>
+	<g transform="translate(336.00,76.74)" stroke="none" fill="black" font-family="Arial" font-size="6.00"  text-anchor="middle">
+		<text><tspan font-family="Arial" >7.1</tspan></text>
+	</g>
+	<g transform="translate(394.80,76.74)" stroke="none" fill="black" font-family="Arial" font-size="6.00"  text-anchor="middle">
+		<text><tspan font-family="Arial" >14</tspan></text>
+	</g>
+	<g transform="translate(453.60,76.74)" stroke="none" fill="black" font-family="Arial" font-size="6.00"  text-anchor="middle">
+		<text><tspan font-family="Arial" >0.9</tspan></text>
+	</g>
+	<g transform="translate(512.39,76.74)" stroke="none" fill="black" font-family="Arial" font-size="6.00"  text-anchor="middle">
+		<text><tspan font-family="Arial" >6.2</tspan></text>
+	</g>
+	<g transform="translate(571.19,76.74)" stroke="none" fill="black" font-family="Arial" font-size="6.00"  text-anchor="middle">
+		<text><tspan font-family="Arial" >25</tspan></text>
+	</g>
+	<g transform="translate(629.99,76.74)" stroke="none" fill="black" font-family="Arial" font-size="6.00"  text-anchor="middle">
+		<text><tspan font-family="Arial" >8.6</tspan></text>
+	</g>
+	<g transform="translate(688.79,76.74)" stroke="none" fill="black" font-family="Arial" font-size="6.00"  text-anchor="middle">
+		<text><tspan font-family="Arial" >23</tspan></text>
+	</g>
+	<g transform="translate(747.59,76.74)" stroke="none" fill="black" font-family="Arial" font-size="6.00"  text-anchor="middle">
+		<text><tspan font-family="Arial" >5.9</tspan></text>
+	</g>
+	<g transform="translate(218.40,106.59)" stroke="none" fill="black" font-family="Arial" font-size="6.00"  text-anchor="middle">
+		<text><tspan font-family="Arial" >0.3</tspan></text>
+	</g>
+	<g transform="translate(277.20,106.59)" stroke="none" fill="black" font-family="Arial" font-size="6.00"  text-anchor="middle">
+		<text><tspan font-family="Arial" >7.4</tspan></text>
+	</g>
+	<g transform="translate(336.00,106.59)" stroke="none" fill="black" font-family="Arial" font-size="6.00"  text-anchor="middle">
+		<text><tspan font-family="Arial" >8.0</tspan></text>
+	</g>
+	<g transform="translate(394.80,106.59)" stroke="none" fill="black" font-family="Arial" font-size="6.00"  text-anchor="middle">
+		<text><tspan font-family="Arial" >23</tspan></text>
+	</g>
+	<g transform="translate(453.60,106.59)" stroke="none" fill="black" font-family="Arial" font-size="6.00"  text-anchor="middle">
+		<text><tspan font-family="Arial" >1.4</tspan></text>
+	</g>
+	<g transform="translate(512.39,106.59)" stroke="none" fill="black" font-family="Arial" font-size="6.00"  text-anchor="middle">
+		<text><tspan font-family="Arial" >6.6</tspan></text>
+	</g>
+	<g transform="translate(571.19,106.59)" stroke="none" fill="black" font-family="Arial" font-size="6.00"  text-anchor="middle">
+		<text><tspan font-family="Arial" >15</tspan></text>
+	</g>
+	<g transform="translate(629.99,106.59)" stroke="none" fill="black" font-family="Arial" font-size="6.00"  text-anchor="middle">
+		<text><tspan font-family="Arial" >9.8</tspan></text>
+	</g>
+	<g transform="translate(688.79,106.59)" stroke="none" fill="black" font-family="Arial" font-size="6.00"  text-anchor="middle">
+		<text><tspan font-family="Arial" >26</tspan></text>
+	</g>
+	<g transform="translate(747.59,106.59)" stroke="none" fill="black" font-family="Arial" font-size="6.00"  text-anchor="middle">
+		<text><tspan font-family="Arial" >4.8</tspan></text>
+	</g>
+	<g transform="translate(218.40,136.44)" stroke="none" fill="black" font-family="Arial" font-size="6.00"  text-anchor="middle">
+		<text><tspan font-family="Arial" >0.3</tspan></text>
+	</g>
+	<g transform="translate(277.20,136.44)" stroke="none" fill="black" font-family="Arial" font-size="6.00"  text-anchor="middle">
+		<text><tspan font-family="Arial" >5.6</tspan></text>
+	</g>
+	<g transform="translate(336.00,136.44)" stroke="none" fill="black" font-family="Arial" font-size="6.00"  text-anchor="middle">
+		<text><tspan font-family="Arial" >8.7</tspan></text>
+	</g>
+	<g transform="translate(394.80,136.44)" stroke="none" fill="black" font-family="Arial" font-size="6.00"  text-anchor="middle">
+		<text><tspan font-family="Arial" >18</tspan></text>
+	</g>
+	<g transform="translate(453.60,136.44)" stroke="none" fill="black" font-family="Arial" font-size="6.00"  text-anchor="middle">
+		<text><tspan font-family="Arial" >1.1</tspan></text>
+	</g>
+	<g transform="translate(512.39,136.44)" stroke="none" fill="black" font-family="Arial" font-size="6.00"  text-anchor="middle">
+		<text><tspan font-family="Arial" >6.0</tspan></text>
+	</g>
+	<g transform="translate(571.19,136.44)" stroke="none" fill="black" font-family="Arial" font-size="6.00"  text-anchor="middle">
+		<text><tspan font-family="Arial" >20</tspan></text>
+	</g>
+	<g transform="translate(629.99,136.44)" stroke="none" fill="black" font-family="Arial" font-size="6.00"  text-anchor="middle">
+		<text><tspan font-family="Arial" >11</tspan></text>
+	</g>
+	<g transform="translate(688.79,136.44)" stroke="none" fill="black" font-family="Arial" font-size="6.00"  text-anchor="middle">
+		<text><tspan font-family="Arial" >34</tspan></text>
+	</g>
+	<g transform="translate(747.59,136.44)" stroke="none" fill="black" font-family="Arial" font-size="6.00"  text-anchor="middle">
+		<text><tspan font-family="Arial" >4.6</tspan></text>
+	</g>
+	<g transform="translate(218.40,166.30)" stroke="none" fill="black" font-family="Arial" font-size="6.00"  text-anchor="middle">
+		<text><tspan font-family="Arial" >0.3</tspan></text>
+	</g>
+	<g transform="translate(277.20,166.30)" stroke="none" fill="black" font-family="Arial" font-size="6.00"  text-anchor="middle">
+		<text><tspan font-family="Arial" >6.0</tspan></text>
+	</g>
+	<g transform="translate(336.00,166.30)" stroke="none" fill="black" font-family="Arial" font-size="6.00"  text-anchor="middle">
+		<text><tspan font-family="Arial" >9.8</tspan></text>
+	</g>
+	<g transform="translate(394.80,166.30)" stroke="none" fill="black" font-family="Arial" font-size="6.00"  text-anchor="middle">
+		<text><tspan font-family="Arial" >19</tspan></text>
+	</g>
+	<g transform="translate(453.60,166.30)" stroke="none" fill="black" font-family="Arial" font-size="6.00"  text-anchor="middle">
+		<text><tspan font-family="Arial" >1.0</tspan></text>
+	</g>
+	<g transform="translate(512.39,166.30)" stroke="none" fill="black" font-family="Arial" font-size="6.00"  text-anchor="middle">
+		<text><tspan font-family="Arial" >6.5</tspan></text>
+	</g>
+	<g transform="translate(571.19,166.30)" stroke="none" fill="black" font-family="Arial" font-size="6.00"  text-anchor="middle">
+		<text><tspan font-family="Arial" >22</tspan></text>
+	</g>
+	<g transform="translate(629.99,166.30)" stroke="none" fill="black" font-family="Arial" font-size="6.00"  text-anchor="middle">
+		<text><tspan font-family="Arial" >12</tspan></text>
+	</g>
+	<g transform="translate(688.79,166.30)" stroke="none" fill="black" font-family="Arial" font-size="6.00"  text-anchor="middle">
+		<text><tspan font-family="Arial" >33</tspan></text>
+	</g>
+	<g transform="translate(747.59,166.30)" stroke="none" fill="black" font-family="Arial" font-size="6.00"  text-anchor="middle">
+		<text><tspan font-family="Arial" >8.2</tspan></text>
+	</g>
+	<g transform="translate(218.40,196.15)" stroke="none" fill="black" font-family="Arial" font-size="6.00"  text-anchor="middle">
+		<text><tspan font-family="Arial" >0.3</tspan></text>
+	</g>
+	<g transform="translate(277.20,196.15)" stroke="none" fill="black" font-family="Arial" font-size="6.00"  text-anchor="middle">
+		<text><tspan font-family="Arial" >5.6</tspan></text>
+	</g>
+	<g transform="translate(336.00,196.15)" stroke="none" fill="black" font-family="Arial" font-size="6.00"  text-anchor="middle">
+		<text><tspan font-family="Arial" >8.7</tspan></text>
+	</g>
+	<g transform="translate(394.80,196.15)" stroke="none" fill="black" font-family="Arial" font-size="6.00"  text-anchor="middle">
+		<text><tspan font-family="Arial" >18</tspan></text>
+	</g>
+	<g transform="translate(453.60,196.15)" stroke="none" fill="black" font-family="Arial" font-size="6.00"  text-anchor="middle">
+		<text><tspan font-family="Arial" >1.1</tspan></text>
+	</g>
+	<g transform="translate(512.39,196.15)" stroke="none" fill="black" font-family="Arial" font-size="6.00"  text-anchor="middle">
+		<text><tspan font-family="Arial" >6.0</tspan></text>
+	</g>
+	<g transform="translate(571.19,196.15)" stroke="none" fill="black" font-family="Arial" font-size="6.00"  text-anchor="middle">
+		<text><tspan font-family="Arial" >20</tspan></text>
+	</g>
+	<g transform="translate(629.99,196.15)" stroke="none" fill="black" font-family="Arial" font-size="6.00"  text-anchor="middle">
+		<text><tspan font-family="Arial" >11</tspan></text>
+	</g>
+	<g transform="translate(688.79,196.15)" stroke="none" fill="black" font-family="Arial" font-size="6.00"  text-anchor="middle">
+		<text><tspan font-family="Arial" >34</tspan></text>
+	</g>
+	<g transform="translate(747.59,196.15)" stroke="none" fill="black" font-family="Arial" font-size="6.00"  text-anchor="middle">
+		<text><tspan font-family="Arial" >4.6</tspan></text>
+	</g>
+	<g transform="translate(218.40,226.00)" stroke="none" fill="black" font-family="Arial" font-size="6.00"  text-anchor="middle">
+		<text><tspan font-family="Arial" >0.3</tspan></text>
+	</g>
+	<g transform="translate(277.20,226.00)" stroke="none" fill="black" font-family="Arial" font-size="6.00"  text-anchor="middle">
+		<text><tspan font-family="Arial" >6.2</tspan></text>
+	</g>
+	<g transform="translate(336.00,226.00)" stroke="none" fill="black" font-family="Arial" font-size="6.00"  text-anchor="middle">
+		<text><tspan font-family="Arial" >9.0</tspan></text>
+	</g>
+	<g transform="translate(394.80,226.00)" stroke="none" fill="black" font-family="Arial" font-size="6.00"  text-anchor="middle">
+		<text><tspan font-family="Arial" >22</tspan></text>
+	</g>
+	<g transform="translate(453.60,226.00)" stroke="none" fill="black" font-family="Arial" font-size="6.00"  text-anchor="middle">
+		<text><tspan font-family="Arial" >1.0</tspan></text>
+	</g>
+	<g transform="translate(512.39,226.00)" stroke="none" fill="black" font-family="Arial" font-size="6.00"  text-anchor="middle">
+		<text><tspan font-family="Arial" >6.4</tspan></text>
+	</g>
+	<g transform="translate(571.19,226.00)" stroke="none" fill="black" font-family="Arial" font-size="6.00"  text-anchor="middle">
+		<text><tspan font-family="Arial" >16</tspan></text>
+	</g>
+	<g transform="translate(629.99,226.00)" stroke="none" fill="black" font-family="Arial" font-size="6.00"  text-anchor="middle">
+		<text><tspan font-family="Arial" >11</tspan></text>
+	</g>
+	<g transform="translate(688.79,226.00)" stroke="none" fill="black" font-family="Arial" font-size="6.00"  text-anchor="middle">
+		<text><tspan font-family="Arial" >28</tspan></text>
+	</g>
+	<g transform="translate(747.59,226.00)" stroke="none" fill="black" font-family="Arial" font-size="6.00"  text-anchor="middle">
+		<text><tspan font-family="Arial" >6.7</tspan></text>
+	</g>
+	<g transform="translate(218.40,255.85)" stroke="none" fill="black" font-family="Arial" font-size="6.00"  text-anchor="middle">
+		<text><tspan font-family="Arial" >0.2</tspan></text>
+	</g>
+	<g transform="translate(277.20,255.85)" stroke="none" fill="black" font-family="Arial" font-size="6.00"  text-anchor="middle">
+		<text><tspan font-family="Arial" >6.2</tspan></text>
+	</g>
+	<g transform="translate(336.00,255.85)" stroke="none" fill="black" font-family="Arial" font-size="6.00"  text-anchor="middle">
+		<text><tspan font-family="Arial" >12</tspan></text>
+	</g>
+	<g transform="translate(394.80,255.85)" stroke="none" fill="black" font-family="Arial" font-size="6.00"  text-anchor="middle">
+		<text><tspan font-family="Arial" >21</tspan></text>
+	</g>
+	<g transform="translate(453.60,255.85)" stroke="none" fill="black" font-family="Arial" font-size="6.00"  text-anchor="middle">
+		<text><tspan font-family="Arial" >1.0</tspan></text>
+	</g>
+	<g transform="translate(512.39,255.85)" stroke="none" fill="black" font-family="Arial" font-size="6.00"  text-anchor="middle">
+		<text><tspan font-family="Arial" >6.9</tspan></text>
+	</g>
+	<g transform="translate(571.19,255.85)" stroke="none" fill="black" font-family="Arial" font-size="6.00"  text-anchor="middle">
+		<text><tspan font-family="Arial" >22</tspan></text>
+	</g>
+	<g transform="translate(629.99,255.85)" stroke="none" fill="black" font-family="Arial" font-size="6.00"  text-anchor="middle">
+		<text><tspan font-family="Arial" >10</tspan></text>
+	</g>
+	<g transform="translate(688.79,255.85)" stroke="none" fill="black" font-family="Arial" font-size="6.00"  text-anchor="middle">
+		<text><tspan font-family="Arial" >27</tspan></text>
+	</g>
+	<g transform="translate(747.59,255.85)" stroke="none" fill="black" font-family="Arial" font-size="6.00"  text-anchor="middle">
+		<text><tspan font-family="Arial" >5.0</tspan></text>
+	</g>
+	<g transform="translate(218.40,285.70)" stroke="none" fill="black" font-family="Arial" font-size="6.00"  text-anchor="middle">
+		<text><tspan font-family="Arial" >0</tspan></text>
+	</g>
+	<g transform="translate(277.20,285.70)" stroke="none" fill="black" font-family="Arial" font-size="6.00"  text-anchor="middle">
+		<text><tspan font-family="Arial" >0</tspan></text>
+	</g>
+	<g transform="translate(336.00,285.70)" stroke="none" fill="black" font-family="Arial" font-size="6.00"  text-anchor="middle">
+		<text><tspan font-family="Arial" >0</tspan></text>
+	</g>
+	<g transform="translate(394.80,285.70)" stroke="none" fill="black" font-family="Arial" font-size="6.00"  text-anchor="middle">
+		<text><tspan font-family="Arial" >0</tspan></text>
+	</g>
+	<g transform="translate(453.60,285.70)" stroke="none" fill="black" font-family="Arial" font-size="6.00"  text-anchor="middle">
+		<text><tspan font-family="Arial" >0</tspan></text>
+	</g>
+	<g transform="translate(512.39,285.70)" stroke="none" fill="black" font-family="Arial" font-size="6.00"  text-anchor="middle">
+		<text><tspan font-family="Arial" >0</tspan></text>
+	</g>
+	<g transform="translate(571.19,285.70)" stroke="none" fill="black" font-family="Arial" font-size="6.00"  text-anchor="middle">
+		<text><tspan font-family="Arial" >0</tspan></text>
+	</g>
+	<g transform="translate(629.99,285.70)" stroke="none" fill="black" font-family="Arial" font-size="6.00"  text-anchor="middle">
+		<text><tspan font-family="Arial" >0</tspan></text>
+	</g>
+	<g transform="translate(688.79,285.70)" stroke="none" fill="black" font-family="Arial" font-size="6.00"  text-anchor="middle">
+		<text><tspan font-family="Arial" >0</tspan></text>
+	</g>
+	<g transform="translate(747.59,285.70)" stroke="none" fill="black" font-family="Arial" font-size="6.00"  text-anchor="middle">
+		<text><tspan font-family="Arial" >0</tspan></text>
+	</g>
+	<g transform="translate(218.40,315.56)" stroke="none" fill="black" font-family="Arial" font-size="6.00"  text-anchor="middle">
+		<text><tspan font-family="Arial" >0</tspan></text>
+	</g>
+	<g transform="translate(277.20,315.56)" stroke="none" fill="black" font-family="Arial" font-size="6.00"  text-anchor="middle">
+		<text><tspan font-family="Arial" >0</tspan></text>
+	</g>
+	<g transform="translate(336.00,315.56)" stroke="none" fill="black" font-family="Arial" font-size="6.00"  text-anchor="middle">
+		<text><tspan font-family="Arial" >0</tspan></text>
+	</g>
+	<g transform="translate(394.80,315.56)" stroke="none" fill="black" font-family="Arial" font-size="6.00"  text-anchor="middle">
+		<text><tspan font-family="Arial" >0</tspan></text>
+	</g>
+	<g transform="translate(453.60,315.56)" stroke="none" fill="black" font-family="Arial" font-size="6.00"  text-anchor="middle">
+		<text><tspan font-family="Arial" >0</tspan></text>
+	</g>
+	<g transform="translate(512.39,315.56)" stroke="none" fill="black" font-family="Arial" font-size="6.00"  text-anchor="middle">
+		<text><tspan font-family="Arial" >0</tspan></text>
+	</g>
+	<g transform="translate(571.19,315.56)" stroke="none" fill="black" font-family="Arial" font-size="6.00"  text-anchor="middle">
+		<text><tspan font-family="Arial" >0</tspan></text>
+	</g>
+	<g transform="translate(629.99,315.56)" stroke="none" fill="black" font-family="Arial" font-size="6.00"  text-anchor="middle">
+		<text><tspan font-family="Arial" >0</tspan></text>
+	</g>
+	<g transform="translate(688.79,315.56)" stroke="none" fill="black" font-family="Arial" font-size="6.00"  text-anchor="middle">
+		<text><tspan font-family="Arial" >0</tspan></text>
+	</g>
+	<g transform="translate(747.59,315.56)" stroke="none" fill="black" font-family="Arial" font-size="6.00"  text-anchor="middle">
+		<text><tspan font-family="Arial" >0</tspan></text>
+	</g>
+	<g transform="translate(218.40,345.41)" stroke="none" fill="black" font-family="Arial" font-size="6.00"  text-anchor="middle">
+		<text><tspan font-family="Arial" >0</tspan></text>
+	</g>
+	<g transform="translate(277.20,345.41)" stroke="none" fill="black" font-family="Arial" font-size="6.00"  text-anchor="middle">
+		<text><tspan font-family="Arial" >0.9</tspan></text>
+	</g>
+	<g transform="translate(336.00,345.41)" stroke="none" fill="black" font-family="Arial" font-size="6.00"  text-anchor="middle">
+		<text><tspan font-family="Arial" >1.3</tspan></text>
+	</g>
+	<g transform="translate(394.80,345.41)" stroke="none" fill="black" font-family="Arial" font-size="6.00"  text-anchor="middle">
+		<text><tspan font-family="Arial" >2.7</tspan></text>
+	</g>
+	<g transform="translate(453.60,345.41)" stroke="none" fill="black" font-family="Arial" font-size="6.00"  text-anchor="middle">
+		<text><tspan font-family="Arial" >0.2</tspan></text>
+	</g>
+	<g transform="translate(512.39,345.41)" stroke="none" fill="black" font-family="Arial" font-size="6.00"  text-anchor="middle">
+		<text><tspan font-family="Arial" >1.1</tspan></text>
+	</g>
+	<g transform="translate(571.19,345.41)" stroke="none" fill="black" font-family="Arial" font-size="6.00"  text-anchor="middle">
+		<text><tspan font-family="Arial" >3.8</tspan></text>
+	</g>
+	<g transform="translate(629.99,345.41)" stroke="none" fill="black" font-family="Arial" font-size="6.00"  text-anchor="middle">
+		<text><tspan font-family="Arial" >1.6</tspan></text>
+	</g>
+	<g transform="translate(688.79,345.41)" stroke="none" fill="black" font-family="Arial" font-size="6.00"  text-anchor="middle">
+		<text><tspan font-family="Arial" >12</tspan></text>
+	</g>
+	<g transform="translate(747.59,345.41)" stroke="none" fill="black" font-family="Arial" font-size="6.00"  text-anchor="middle">
+		<text><tspan font-family="Arial" >0.6</tspan></text>
+	</g>
+	<g transform="translate(218.40,375.26)" stroke="none" fill="black" font-family="Arial" font-size="6.00"  text-anchor="middle">
+		<text><tspan font-family="Arial" >1.2</tspan></text>
+	</g>
+	<g transform="translate(277.20,375.26)" stroke="none" fill="black" font-family="Arial" font-size="6.00"  text-anchor="middle">
+		<text><tspan font-family="Arial" >0.9</tspan></text>
+	</g>
+	<g transform="translate(336.00,375.26)" stroke="none" fill="black" font-family="Arial" font-size="6.00"  text-anchor="middle">
+		<text><tspan font-family="Arial" >0.3</tspan></text>
+	</g>
+	<g transform="translate(394.80,375.26)" stroke="none" fill="black" font-family="Arial" font-size="6.00"  text-anchor="middle">
+		<text><tspan font-family="Arial" >0.1</tspan></text>
+	</g>
+	<g transform="translate(453.60,375.26)" stroke="none" fill="black" font-family="Arial" font-size="6.00"  text-anchor="middle">
+		<text><tspan font-family="Arial" >0</tspan></text>
+	</g>
+	<g transform="translate(512.39,375.26)" stroke="none" fill="black" font-family="Arial" font-size="6.00"  text-anchor="middle">
+		<text><tspan font-family="Arial" >0.1</tspan></text>
+	</g>
+	<g transform="translate(571.19,375.26)" stroke="none" fill="black" font-family="Arial" font-size="6.00"  text-anchor="middle">
+		<text><tspan font-family="Arial" >0.1</tspan></text>
+	</g>
+	<g transform="translate(629.99,375.26)" stroke="none" fill="black" font-family="Arial" font-size="6.00"  text-anchor="middle">
+		<text><tspan font-family="Arial" >0.1</tspan></text>
+	</g>
+	<g transform="translate(688.79,375.26)" stroke="none" fill="black" font-family="Arial" font-size="6.00"  text-anchor="middle">
+		<text><tspan font-family="Arial" >0.6</tspan></text>
+	</g>
+	<g transform="translate(747.59,375.26)" stroke="none" fill="black" font-family="Arial" font-size="6.00"  text-anchor="middle">
+		<text><tspan font-family="Arial" >0.4</tspan></text>
+	</g>
+	<g transform="translate(218.40,405.11)" stroke="none" fill="black" font-family="Arial" font-size="6.00"  text-anchor="middle">
+		<text><tspan font-family="Arial" >2.6</tspan></text>
+	</g>
+	<g transform="translate(277.20,405.11)" stroke="none" fill="black" font-family="Arial" font-size="6.00"  text-anchor="middle">
+		<text><tspan font-family="Arial" >0.4</tspan></text>
+	</g>
+	<g transform="translate(336.00,405.11)" stroke="none" fill="black" font-family="Arial" font-size="6.00"  text-anchor="middle">
+		<text><tspan font-family="Arial" >0.1</tspan></text>
+	</g>
+	<g transform="translate(394.80,405.11)" stroke="none" fill="black" font-family="Arial" font-size="6.00"  text-anchor="middle">
+		<text><tspan font-family="Arial" >0.1</tspan></text>
+	</g>
+	<g transform="translate(453.60,405.11)" stroke="none" fill="black" font-family="Arial" font-size="6.00"  text-anchor="middle">
+		<text><tspan font-family="Arial" >0.6</tspan></text>
+	</g>
+	<g transform="translate(512.39,405.11)" stroke="none" fill="black" font-family="Arial" font-size="6.00"  text-anchor="middle">
+		<text><tspan font-family="Arial" >0.4</tspan></text>
+	</g>
+	<g transform="translate(571.19,405.11)" stroke="none" fill="black" font-family="Arial" font-size="6.00"  text-anchor="middle">
+		<text><tspan font-family="Arial" >0.1</tspan></text>
+	</g>
+	<g transform="translate(629.99,405.11)" stroke="none" fill="black" font-family="Arial" font-size="6.00"  text-anchor="middle">
+		<text><tspan font-family="Arial" >0.3</tspan></text>
+	</g>
+	<g transform="translate(688.79,405.11)" stroke="none" fill="black" font-family="Arial" font-size="6.00"  text-anchor="middle">
+		<text><tspan font-family="Arial" >0</tspan></text>
+	</g>
+	<g transform="translate(747.59,405.11)" stroke="none" fill="black" font-family="Arial" font-size="6.00"  text-anchor="middle">
+		<text><tspan font-family="Arial" >0.1</tspan></text>
+	</g>
+	<g transform="translate(218.40,434.97)" stroke="none" fill="black" font-family="Arial" font-size="6.00"  text-anchor="middle">
+		<text><tspan font-family="Arial" >0.7</tspan></text>
+	</g>
+	<g transform="translate(277.20,434.97)" stroke="none" fill="black" font-family="Arial" font-size="6.00"  text-anchor="middle">
+		<text><tspan font-family="Arial" >6.9</tspan></text>
+	</g>
+	<g transform="translate(336.00,434.97)" stroke="none" fill="black" font-family="Arial" font-size="6.00"  text-anchor="middle">
+		<text><tspan font-family="Arial" >2.1</tspan></text>
+	</g>
+	<g transform="translate(394.80,434.97)" stroke="none" fill="black" font-family="Arial" font-size="6.00"  text-anchor="middle">
+		<text><tspan font-family="Arial" >8.2</tspan></text>
+	</g>
+	<g transform="translate(453.60,434.97)" stroke="none" fill="black" font-family="Arial" font-size="6.00"  text-anchor="middle">
+		<text><tspan font-family="Arial" >6.3</tspan></text>
+	</g>
+	<g transform="translate(512.39,434.97)" stroke="none" fill="black" font-family="Arial" font-size="6.00"  text-anchor="middle">
+		<text><tspan font-family="Arial" >13</tspan></text>
+	</g>
+	<g transform="translate(571.19,434.97)" stroke="none" fill="black" font-family="Arial" font-size="6.00"  text-anchor="middle">
+		<text><tspan font-family="Arial" >0.2</tspan></text>
+	</g>
+	<g transform="translate(629.99,434.97)" stroke="none" fill="black" font-family="Arial" font-size="6.00"  text-anchor="middle">
+		<text><tspan font-family="Arial" >8.7</tspan></text>
+	</g>
+	<g transform="translate(688.79,434.97)" stroke="none" fill="black" font-family="Arial" font-size="6.00"  text-anchor="middle">
+		<text><tspan font-family="Arial" >8.3</tspan></text>
+	</g>
+	<g transform="translate(747.59,434.97)" stroke="none" fill="black" font-family="Arial" font-size="6.00"  text-anchor="middle">
+		<text><tspan font-family="Arial" >0.3</tspan></text>
+	</g>
+	<g transform="translate(218.40,464.82)" stroke="none" fill="black" font-family="Arial" font-size="6.00"  text-anchor="middle">
+		<text><tspan font-family="Arial" >0</tspan></text>
+	</g>
+	<g transform="translate(277.20,464.82)" stroke="none" fill="black" font-family="Arial" font-size="6.00"  text-anchor="middle">
+		<text><tspan font-family="Arial" >1.4</tspan></text>
+	</g>
+	<g transform="translate(336.00,464.82)" stroke="none" fill="black" font-family="Arial" font-size="6.00"  text-anchor="middle">
+		<text><tspan font-family="Arial" >0.1</tspan></text>
+	</g>
+	<g transform="translate(394.80,464.82)" stroke="none" fill="black" font-family="Arial" font-size="6.00"  text-anchor="middle">
+		<text><tspan font-family="Arial" >0.2</tspan></text>
+	</g>
+	<g transform="translate(453.60,464.82)" stroke="none" fill="black" font-family="Arial" font-size="6.00"  text-anchor="middle">
+		<text><tspan font-family="Arial" >0</tspan></text>
+	</g>
+	<g transform="translate(512.39,464.82)" stroke="none" fill="black" font-family="Arial" font-size="6.00"  text-anchor="middle">
+		<text><tspan font-family="Arial" >0.3</tspan></text>
+	</g>
+	<g transform="translate(571.19,464.82)" stroke="none" fill="black" font-family="Arial" font-size="6.00"  text-anchor="middle">
+		<text><tspan font-family="Arial" >0.1</tspan></text>
+	</g>
+	<g transform="translate(629.99,464.82)" stroke="none" fill="black" font-family="Arial" font-size="6.00"  text-anchor="middle">
+		<text><tspan font-family="Arial" >0.2</tspan></text>
+	</g>
+	<g transform="translate(688.79,464.82)" stroke="none" fill="black" font-family="Arial" font-size="6.00"  text-anchor="middle">
+		<text><tspan font-family="Arial" >0.1</tspan></text>
+	</g>
+	<g transform="translate(747.59,464.82)" stroke="none" fill="black" font-family="Arial" font-size="6.00"  text-anchor="middle">
+		<text><tspan font-family="Arial" >0.3</tspan></text>
+	</g>
+	<g transform="translate(218.40,494.67)" stroke="none" fill="black" font-family="Arial" font-size="6.00"  text-anchor="middle">
+		<text><tspan font-family="Arial" >0</tspan></text>
+	</g>
+	<g transform="translate(277.20,494.67)" stroke="none" fill="black" font-family="Arial" font-size="6.00"  text-anchor="middle">
+		<text><tspan font-family="Arial" >0</tspan></text>
+	</g>
+	<g transform="translate(336.00,494.67)" stroke="none" fill="black" font-family="Arial" font-size="6.00"  text-anchor="middle">
+		<text><tspan font-family="Arial" >0</tspan></text>
+	</g>
+	<g transform="translate(394.80,494.67)" stroke="none" fill="black" font-family="Arial" font-size="6.00"  text-anchor="middle">
+		<text><tspan font-family="Arial" >0</tspan></text>
+	</g>
+	<g transform="translate(453.60,494.67)" stroke="none" fill="black" font-family="Arial" font-size="6.00"  text-anchor="middle">
+		<text><tspan font-family="Arial" >0</tspan></text>
+	</g>
+	<g transform="translate(512.39,494.67)" stroke="none" fill="black" font-family="Arial" font-size="6.00"  text-anchor="middle">
+		<text><tspan font-family="Arial" >0</tspan></text>
+	</g>
+	<g transform="translate(571.19,494.67)" stroke="none" fill="black" font-family="Arial" font-size="6.00"  text-anchor="middle">
+		<text><tspan font-family="Arial" >0</tspan></text>
+	</g>
+	<g transform="translate(629.99,494.67)" stroke="none" fill="black" font-family="Arial" font-size="6.00"  text-anchor="middle">
+		<text><tspan font-family="Arial" >0</tspan></text>
+	</g>
+	<g transform="translate(688.79,494.67)" stroke="none" fill="black" font-family="Arial" font-size="6.00"  text-anchor="middle">
+		<text><tspan font-family="Arial" >0</tspan></text>
+	</g>
+	<g transform="translate(747.59,494.67)" stroke="none" fill="black" font-family="Arial" font-size="6.00"  text-anchor="middle">
+		<text><tspan font-family="Arial" >0</tspan></text>
+	</g>
+	<g transform="translate(218.40,524.52)" stroke="none" fill="black" font-family="Arial" font-size="6.00"  text-anchor="middle">
+		<text><tspan font-family="Arial" >0.2</tspan></text>
+	</g>
+	<g transform="translate(277.20,524.52)" stroke="none" fill="black" font-family="Arial" font-size="6.00"  text-anchor="middle">
+		<text><tspan font-family="Arial" >4.7</tspan></text>
+	</g>
+	<g transform="translate(336.00,524.52)" stroke="none" fill="black" font-family="Arial" font-size="6.00"  text-anchor="middle">
+		<text><tspan font-family="Arial" >7.5</tspan></text>
+	</g>
+	<g transform="translate(394.80,524.52)" stroke="none" fill="black" font-family="Arial" font-size="6.00"  text-anchor="middle">
+		<text><tspan font-family="Arial" >15</tspan></text>
+	</g>
+	<g transform="translate(453.60,524.52)" stroke="none" fill="black" font-family="Arial" font-size="6.00"  text-anchor="middle">
+		<text><tspan font-family="Arial" >0.9</tspan></text>
+	</g>
+	<g transform="translate(512.39,524.52)" stroke="none" fill="black" font-family="Arial" font-size="6.00"  text-anchor="middle">
+		<text><tspan font-family="Arial" >5.0</tspan></text>
+	</g>
+	<g transform="translate(571.19,524.52)" stroke="none" fill="black" font-family="Arial" font-size="6.00"  text-anchor="middle">
+		<text><tspan font-family="Arial" >21</tspan></text>
+	</g>
+	<g transform="translate(629.99,524.52)" stroke="none" fill="black" font-family="Arial" font-size="6.00"  text-anchor="middle">
+		<text><tspan font-family="Arial" >9.1</tspan></text>
+	</g>
+	<g transform="translate(688.79,524.52)" stroke="none" fill="black" font-family="Arial" font-size="6.00"  text-anchor="middle">
+		<text><tspan font-family="Arial" >25</tspan></text>
+	</g>
+	<g transform="translate(747.59,524.52)" stroke="none" fill="black" font-family="Arial" font-size="6.00"  text-anchor="middle">
+		<text><tspan font-family="Arial" >6.4</tspan></text>
+	</g>
+</g>
+	</g>
+<g fill="none" color="white" stroke="black" stroke-width="2.00" stroke-linecap="butt" stroke-linejoin="miter">
+</g>
+<g fill="none" color="black" stroke="currentColor" stroke-width="2.00" stroke-linecap="butt" stroke-linejoin="miter">
+</g>
+<g fill="none" color="black" stroke="black" stroke-width="1.00" stroke-linecap="butt" stroke-linejoin="miter">
+</g>
+<g fill="none" color="black" stroke="currentColor" stroke-width="1.00" stroke-linecap="butt" stroke-linejoin="miter">
+	<path stroke='black'  d='M189.00,30.01 L189.00,537.50 L776.99,537.50 L776.99,30.01 L189.00,30.01 Z  '/></g>
+<g fill="none" color="black" stroke="currentColor" stroke-width="1.00" stroke-linecap="butt" stroke-linejoin="miter">
+	<g transform="translate(482.99,10.76)" stroke="none" fill="black" font-family="Arial" font-size="10.00"  text-anchor="middle">
+		<text><tspan font-family="Arial" >p99</tspan></text>
+	</g>
+</g>
+<g fill="none" color="black" stroke="currentColor" stroke-width="1.00" stroke-linecap="butt" stroke-linejoin="miter">
+</g>
+<g fill="none" color="black" stroke="currentColor" stroke-width="1.00" stroke-linecap="butt" stroke-linejoin="miter">
+	<path stroke='black'  d='M822.50,537.50  '/>	<g transform="translate(824.58,546.99) rotate(-40.00)" stroke="none" fill="black" font-family="Arial" font-size="10.00"  text-anchor="end">
+		<text><tspan font-family="Arial" >Uniform</tspan></text>
+	</g>
+</g>
+<g fill="none" color="black" stroke="currentColor" stroke-width="1.00" stroke-linecap="butt" stroke-linejoin="miter">
+	<path stroke='black'  d='M871.50,537.50  '/>	<g transform="translate(873.58,546.99) rotate(-40.00)" stroke="none" fill="black" font-family="Arial" font-size="10.00"  text-anchor="end">
+		<text><tspan font-family="Arial" >Exponential</tspan></text>
+	</g>
+</g>
+<g fill="none" color="black" stroke="currentColor" stroke-width="1.00" stroke-linecap="butt" stroke-linejoin="miter">
+	<path stroke='black'  d='M920.50,537.50  '/>	<g transform="translate(922.58,546.99) rotate(-40.00)" stroke="none" fill="black" font-family="Arial" font-size="10.00"  text-anchor="end">
+		<text><tspan font-family="Arial" >Lognormal</tspan></text>
+	</g>
+</g>
+<g fill="none" color="black" stroke="currentColor" stroke-width="1.00" stroke-linecap="butt" stroke-linejoin="miter">
+	<path stroke='black'  d='M969.50,537.50  '/>	<g transform="translate(971.58,546.99) rotate(-40.00)" stroke="none" fill="black" font-family="Arial" font-size="10.00"  text-anchor="end">
+		<text><tspan font-family="Arial" >Pareto</tspan></text>
+	</g>
+</g>
+<g fill="none" color="black" stroke="currentColor" stroke-width="1.00" stroke-linecap="butt" stroke-linejoin="miter">
+	<path stroke='black'  d='M1018.50,537.50  '/>	<g transform="translate(1020.58,546.99) rotate(-40.00)" stroke="none" fill="black" font-family="Arial" font-size="10.00"  text-anchor="end">
+		<text><tspan font-family="Arial" >Bimodal</tspan></text>
+	</g>
+</g>
+<g fill="none" color="black" stroke="currentColor" stroke-width="1.00" stroke-linecap="butt" stroke-linejoin="miter">
+	<path stroke='black'  d='M1067.49,537.50  '/>	<g transform="translate(1069.57,546.99) rotate(-40.00)" stroke="none" fill="black" font-family="Arial" font-size="10.00"  text-anchor="end">
+		<text><tspan font-family="Arial" >Regime shift</tspan></text>
+	</g>
+</g>
+<g fill="none" color="black" stroke="currentColor" stroke-width="1.00" stroke-linecap="butt" stroke-linejoin="miter">
+	<path stroke='black'  d='M1116.49,537.50  '/>	<g transform="translate(1118.57,546.99) rotate(-40.00)" stroke="none" fill="black" font-family="Arial" font-size="10.00"  text-anchor="end">
+		<text><tspan font-family="Arial" >Pool (model)</tspan></text>
+	</g>
+</g>
+<g fill="none" color="black" stroke="currentColor" stroke-width="1.00" stroke-linecap="butt" stroke-linejoin="miter">
+	<path stroke='black'  d='M1165.49,537.50  '/>	<g transform="translate(1167.57,546.99) rotate(-40.00)" stroke="none" fill="black" font-family="Arial" font-size="10.00"  text-anchor="end">
+		<text><tspan font-family="Arial" >HTTP (model)</tspan></text>
+	</g>
+</g>
+<g fill="none" color="black" stroke="currentColor" stroke-width="1.00" stroke-linecap="butt" stroke-linejoin="miter">
+	<path stroke='black'  d='M1214.49,537.50  '/>	<g transform="translate(1216.57,546.99) rotate(-40.00)" stroke="none" fill="black" font-family="Arial" font-size="10.00"  text-anchor="end">
+		<text><tspan font-family="Arial" >Pool (captured)</tspan></text>
+	</g>
+</g>
+<g fill="none" color="black" stroke="currentColor" stroke-width="1.00" stroke-linecap="butt" stroke-linejoin="miter">
+	<path stroke='black'  d='M1263.49,537.50  '/>	<g transform="translate(1265.57,546.99) rotate(-40.00)" stroke="none" fill="black" font-family="Arial" font-size="10.00"  text-anchor="end">
+		<text><tspan font-family="Arial" >HTTP (stand-in)</tspan></text>
+	</g>
+</g>
+<g fill="none" color="black" stroke="currentColor" stroke-width="1.00" stroke-linecap="butt" stroke-linejoin="miter">
+</g>
+<g fill="none" color="black" stroke="currentColor" stroke-width="1.00" stroke-linecap="butt" stroke-linejoin="miter">
+	<path stroke='black'  d='M798.00,30.01 L798.00,537.50 L1287.99,537.50 L1287.99,30.01 L798.00,30.01 Z  '/></g>
+<g fill="none" color="black" stroke="currentColor" stroke-width="1.00" stroke-linecap="butt" stroke-linejoin="miter">
+</g>
+	<g id="gnuplot_plot_1b" ><title>'heatmap-p999.csv' matrix rowheaders columnheaders using 1:2:(cell($3))</title>
+<g fill="none" color="black" stroke="currentColor" stroke-width="1.00" stroke-linecap="butt" stroke-linejoin="miter">
+<image x='798.00' y='30.01' width='489.99' height='507.49' preserveAspectRatio='none' xlink:href='data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAoAAAARCAIAAABrQaqyAAAABmJLR0QA/wD/AP+gvaeTAAABmklEQVQokYWOPWtTYRiG7/d5z2lOTlrTRkWF4JRFRJEOOvVrstIfILo4uLb2J4i7m5M/QKfi1FAcKhUyCAGlkJYGFRwCqZzEtNict+e853kehzooCF7rdcN1G5VsuFpzPTf4Pnlr+22ythhdmxlsD6dvxlMr9wjqJWcyKmLgUxXVjMkqn3iEMQFkAmIxABCUNOfwUsxsKLIoHAEw1vjcWitQVVH14r01AaHICFTmsbdW+70qODeWeOyJFADIEsTZSshsrtSPYSeUxVZCOWsJE6gMY0pR0e9VMXGZnQYXp1waTs5dhy0RAADHP8oAUIwMIe8d1c6np/tfEcZGVc8WkDGogr/5Q/8LAqCHG9x5lr1qAJDuc/g+t5/89nlzyb9/oK6rp59VVU8+yHBLXdfv3Nd0l9zHTjC7Ci0AU7QeAWRqy4BIsuffrWGrXu/MVfLm0uHD4OjphU93zqkU2evGtxXLX14g27iRby6oT9R1i/a6/mypO9C0k768KoPmf54HAJLHUTHKdtv15YM3yfp81KiOWoPp2zPx4t1faOnb/afcygkAAAAASUVORK5CYII='/>
+</g>
+	</g>
+	<g id="gnuplot_plot_2b" ><title>'' matrix rowheaders columnheaders using 1:2:(lab($3))</title>
+<g fill="none" color="black" stroke="currentColor" stroke-width="1.00" stroke-linecap="butt" stroke-linejoin="miter">
+	<g transform="translate(822.50,46.89)" stroke="none" fill="black" font-family="Arial" font-size="6.00"  text-anchor="middle">
+		<text><tspan font-family="Arial" >0.1</tspan></text>
+	</g>
+	<g transform="translate(871.50,46.89)" stroke="none" fill="black" font-family="Arial" font-size="6.00"  text-anchor="middle">
+		<text><tspan font-family="Arial" >11</tspan></text>
+	</g>
+	<g transform="translate(920.50,46.89)" stroke="none" fill="black" font-family="Arial" font-size="6.00"  text-anchor="middle">
+		<text><tspan font-family="Arial" >20</tspan></text>
+	</g>
+	<g transform="translate(969.50,46.89)" stroke="none" fill="black" font-family="Arial" font-size="6.00"  text-anchor="middle">
+		<text><tspan font-family="Arial" >42</tspan></text>
+	</g>
+	<g transform="translate(1018.50,46.89)" stroke="none" fill="black" font-family="Arial" font-size="6.00"  text-anchor="middle">
+		<text><tspan font-family="Arial" >0.5</tspan></text>
+	</g>
+	<g transform="translate(1067.49,46.89)" stroke="none" fill="black" font-family="Arial" font-size="6.00"  text-anchor="middle">
+		<text><tspan font-family="Arial" >13</tspan></text>
+	</g>
+	<g transform="translate(1116.49,46.89)" stroke="none" fill="black" font-family="Arial" font-size="6.00"  text-anchor="middle">
+		<text><tspan font-family="Arial" >5.8</tspan></text>
+	</g>
+	<g transform="translate(1165.49,46.89)" stroke="none" fill="black" font-family="Arial" font-size="6.00"  text-anchor="middle">
+		<text><tspan font-family="Arial" >24</tspan></text>
+	</g>
+	<g transform="translate(1214.49,46.89)" stroke="none" fill="black" font-family="Arial" font-size="6.00"  text-anchor="middle">
+		<text><tspan font-family="Arial" >8.7</tspan></text>
+	</g>
+	<g transform="translate(1263.49,46.89)" stroke="none" fill="black" font-family="Arial" font-size="6.00"  text-anchor="middle">
+		<text><tspan font-family="Arial" >1.8</tspan></text>
+	</g>
+	<g transform="translate(822.50,76.74)" stroke="none" fill="black" font-family="Arial" font-size="6.00"  text-anchor="middle">
+		<text><tspan font-family="Arial" >0.1</tspan></text>
+	</g>
+	<g transform="translate(871.50,76.74)" stroke="none" fill="black" font-family="Arial" font-size="6.00"  text-anchor="middle">
+		<text><tspan font-family="Arial" >12</tspan></text>
+	</g>
+	<g transform="translate(920.50,76.74)" stroke="none" fill="black" font-family="Arial" font-size="6.00"  text-anchor="middle">
+		<text><tspan font-family="Arial" >19</tspan></text>
+	</g>
+	<g transform="translate(969.50,76.74)" stroke="none" fill="black" font-family="Arial" font-size="6.00"  text-anchor="middle">
+		<text><tspan font-family="Arial" >44</tspan></text>
+	</g>
+	<g transform="translate(1018.50,76.74)" stroke="none" fill="black" font-family="Arial" font-size="6.00"  text-anchor="middle">
+		<text><tspan font-family="Arial" >0.6</tspan></text>
+	</g>
+	<g transform="translate(1067.49,76.74)" stroke="none" fill="black" font-family="Arial" font-size="6.00"  text-anchor="middle">
+		<text><tspan font-family="Arial" >13</tspan></text>
+	</g>
+	<g transform="translate(1116.49,76.74)" stroke="none" fill="black" font-family="Arial" font-size="6.00"  text-anchor="middle">
+		<text><tspan font-family="Arial" >6.6</tspan></text>
+	</g>
+	<g transform="translate(1165.49,76.74)" stroke="none" fill="black" font-family="Arial" font-size="6.00"  text-anchor="middle">
+		<text><tspan font-family="Arial" >22</tspan></text>
+	</g>
+	<g transform="translate(1214.49,76.74)" stroke="none" fill="black" font-family="Arial" font-size="6.00"  text-anchor="middle">
+		<text><tspan font-family="Arial" >11</tspan></text>
+	</g>
+	<g transform="translate(1263.49,76.74)" stroke="none" fill="black" font-family="Arial" font-size="6.00"  text-anchor="middle">
+		<text><tspan font-family="Arial" >1.6</tspan></text>
+	</g>
+	<g transform="translate(822.50,106.59)" stroke="none" fill="black" font-family="Arial" font-size="6.00"  text-anchor="middle">
+		<text><tspan font-family="Arial" >0.1</tspan></text>
+	</g>
+	<g transform="translate(871.50,106.59)" stroke="none" fill="black" font-family="Arial" font-size="6.00"  text-anchor="middle">
+		<text><tspan font-family="Arial" >11</tspan></text>
+	</g>
+	<g transform="translate(920.50,106.59)" stroke="none" fill="black" font-family="Arial" font-size="6.00"  text-anchor="middle">
+		<text><tspan font-family="Arial" >20</tspan></text>
+	</g>
+	<g transform="translate(969.50,106.59)" stroke="none" fill="black" font-family="Arial" font-size="6.00"  text-anchor="middle">
+		<text><tspan font-family="Arial" >45</tspan></text>
+	</g>
+	<g transform="translate(1018.50,106.59)" stroke="none" fill="black" font-family="Arial" font-size="6.00"  text-anchor="middle">
+		<text><tspan font-family="Arial" >0.6</tspan></text>
+	</g>
+	<g transform="translate(1067.49,106.59)" stroke="none" fill="black" font-family="Arial" font-size="6.00"  text-anchor="middle">
+		<text><tspan font-family="Arial" >15</tspan></text>
+	</g>
+	<g transform="translate(1116.49,106.59)" stroke="none" fill="black" font-family="Arial" font-size="6.00"  text-anchor="middle">
+		<text><tspan font-family="Arial" >4.2</tspan></text>
+	</g>
+	<g transform="translate(1165.49,106.59)" stroke="none" fill="black" font-family="Arial" font-size="6.00"  text-anchor="middle">
+		<text><tspan font-family="Arial" >25</tspan></text>
+	</g>
+	<g transform="translate(1214.49,106.59)" stroke="none" fill="black" font-family="Arial" font-size="6.00"  text-anchor="middle">
+		<text><tspan font-family="Arial" >9.5</tspan></text>
+	</g>
+	<g transform="translate(1263.49,106.59)" stroke="none" fill="black" font-family="Arial" font-size="6.00"  text-anchor="middle">
+		<text><tspan font-family="Arial" >1.8</tspan></text>
+	</g>
+	<g transform="translate(822.50,136.44)" stroke="none" fill="black" font-family="Arial" font-size="6.00"  text-anchor="middle">
+		<text><tspan font-family="Arial" >0.1</tspan></text>
+	</g>
+	<g transform="translate(871.50,136.44)" stroke="none" fill="black" font-family="Arial" font-size="6.00"  text-anchor="middle">
+		<text><tspan font-family="Arial" >11</tspan></text>
+	</g>
+	<g transform="translate(920.50,136.44)" stroke="none" fill="black" font-family="Arial" font-size="6.00"  text-anchor="middle">
+		<text><tspan font-family="Arial" >25</tspan></text>
+	</g>
+	<g transform="translate(969.50,136.44)" stroke="none" fill="black" font-family="Arial" font-size="6.00"  text-anchor="middle">
+		<text><tspan font-family="Arial" >40</tspan></text>
+	</g>
+	<g transform="translate(1018.50,136.44)" stroke="none" fill="black" font-family="Arial" font-size="6.00"  text-anchor="middle">
+		<text><tspan font-family="Arial" >0.6</tspan></text>
+	</g>
+	<g transform="translate(1067.49,136.44)" stroke="none" fill="black" font-family="Arial" font-size="6.00"  text-anchor="middle">
+		<text><tspan font-family="Arial" >16</tspan></text>
+	</g>
+	<g transform="translate(1116.49,136.44)" stroke="none" fill="black" font-family="Arial" font-size="6.00"  text-anchor="middle">
+		<text><tspan font-family="Arial" >4.6</tspan></text>
+	</g>
+	<g transform="translate(1165.49,136.44)" stroke="none" fill="black" font-family="Arial" font-size="6.00"  text-anchor="middle">
+		<text><tspan font-family="Arial" >29</tspan></text>
+	</g>
+	<g transform="translate(1214.49,136.44)" stroke="none" fill="black" font-family="Arial" font-size="6.00"  text-anchor="middle">
+		<text><tspan font-family="Arial" >8.6</tspan></text>
+	</g>
+	<g transform="translate(1263.49,136.44)" stroke="none" fill="black" font-family="Arial" font-size="6.00"  text-anchor="middle">
+		<text><tspan font-family="Arial" >1.9</tspan></text>
+	</g>
+	<g transform="translate(822.50,166.30)" stroke="none" fill="black" font-family="Arial" font-size="6.00"  text-anchor="middle">
+		<text><tspan font-family="Arial" >0.1</tspan></text>
+	</g>
+	<g transform="translate(871.50,166.30)" stroke="none" fill="black" font-family="Arial" font-size="6.00"  text-anchor="middle">
+		<text><tspan font-family="Arial" >13</tspan></text>
+	</g>
+	<g transform="translate(920.50,166.30)" stroke="none" fill="black" font-family="Arial" font-size="6.00"  text-anchor="middle">
+		<text><tspan font-family="Arial" >22</tspan></text>
+	</g>
+	<g transform="translate(969.50,166.30)" stroke="none" fill="black" font-family="Arial" font-size="6.00"  text-anchor="middle">
+		<text><tspan font-family="Arial" >104</tspan></text>
+	</g>
+	<g transform="translate(1018.50,166.30)" stroke="none" fill="black" font-family="Arial" font-size="6.00"  text-anchor="middle">
+		<text><tspan font-family="Arial" >0.6</tspan></text>
+	</g>
+	<g transform="translate(1067.49,166.30)" stroke="none" fill="black" font-family="Arial" font-size="6.00"  text-anchor="middle">
+		<text><tspan font-family="Arial" >15</tspan></text>
+	</g>
+	<g transform="translate(1116.49,166.30)" stroke="none" fill="black" font-family="Arial" font-size="6.00"  text-anchor="middle">
+		<text><tspan font-family="Arial" >5.8</tspan></text>
+	</g>
+	<g transform="translate(1165.49,166.30)" stroke="none" fill="black" font-family="Arial" font-size="6.00"  text-anchor="middle">
+		<text><tspan font-family="Arial" >27</tspan></text>
+	</g>
+	<g transform="translate(1214.49,166.30)" stroke="none" fill="black" font-family="Arial" font-size="6.00"  text-anchor="middle">
+		<text><tspan font-family="Arial" >8.7</tspan></text>
+	</g>
+	<g transform="translate(1263.49,166.30)" stroke="none" fill="black" font-family="Arial" font-size="6.00"  text-anchor="middle">
+		<text><tspan font-family="Arial" >1.9</tspan></text>
+	</g>
+	<g transform="translate(822.50,196.15)" stroke="none" fill="black" font-family="Arial" font-size="6.00"  text-anchor="middle">
+		<text><tspan font-family="Arial" >0.1</tspan></text>
+	</g>
+	<g transform="translate(871.50,196.15)" stroke="none" fill="black" font-family="Arial" font-size="6.00"  text-anchor="middle">
+		<text><tspan font-family="Arial" >11</tspan></text>
+	</g>
+	<g transform="translate(920.50,196.15)" stroke="none" fill="black" font-family="Arial" font-size="6.00"  text-anchor="middle">
+		<text><tspan font-family="Arial" >25</tspan></text>
+	</g>
+	<g transform="translate(969.50,196.15)" stroke="none" fill="black" font-family="Arial" font-size="6.00"  text-anchor="middle">
+		<text><tspan font-family="Arial" >40</tspan></text>
+	</g>
+	<g transform="translate(1018.50,196.15)" stroke="none" fill="black" font-family="Arial" font-size="6.00"  text-anchor="middle">
+		<text><tspan font-family="Arial" >0.6</tspan></text>
+	</g>
+	<g transform="translate(1067.49,196.15)" stroke="none" fill="black" font-family="Arial" font-size="6.00"  text-anchor="middle">
+		<text><tspan font-family="Arial" >16</tspan></text>
+	</g>
+	<g transform="translate(1116.49,196.15)" stroke="none" fill="black" font-family="Arial" font-size="6.00"  text-anchor="middle">
+		<text><tspan font-family="Arial" >4.6</tspan></text>
+	</g>
+	<g transform="translate(1165.49,196.15)" stroke="none" fill="black" font-family="Arial" font-size="6.00"  text-anchor="middle">
+		<text><tspan font-family="Arial" >29</tspan></text>
+	</g>
+	<g transform="translate(1214.49,196.15)" stroke="none" fill="black" font-family="Arial" font-size="6.00"  text-anchor="middle">
+		<text><tspan font-family="Arial" >8.6</tspan></text>
+	</g>
+	<g transform="translate(1263.49,196.15)" stroke="none" fill="black" font-family="Arial" font-size="6.00"  text-anchor="middle">
+		<text><tspan font-family="Arial" >1.9</tspan></text>
+	</g>
+	<g transform="translate(822.50,226.00)" stroke="none" fill="black" font-family="Arial" font-size="6.00"  text-anchor="middle">
+		<text><tspan font-family="Arial" >0.1</tspan></text>
+	</g>
+	<g transform="translate(871.50,226.00)" stroke="none" fill="black" font-family="Arial" font-size="6.00"  text-anchor="middle">
+		<text><tspan font-family="Arial" >10</tspan></text>
+	</g>
+	<g transform="translate(920.50,226.00)" stroke="none" fill="black" font-family="Arial" font-size="6.00"  text-anchor="middle">
+		<text><tspan font-family="Arial" >19</tspan></text>
+	</g>
+	<g transform="translate(969.50,226.00)" stroke="none" fill="black" font-family="Arial" font-size="6.00"  text-anchor="middle">
+		<text><tspan font-family="Arial" >206</tspan></text>
+	</g>
+	<g transform="translate(1018.50,226.00)" stroke="none" fill="black" font-family="Arial" font-size="6.00"  text-anchor="middle">
+		<text><tspan font-family="Arial" >0.3</tspan></text>
+	</g>
+	<g transform="translate(1067.49,226.00)" stroke="none" fill="black" font-family="Arial" font-size="6.00"  text-anchor="middle">
+		<text><tspan font-family="Arial" >19</tspan></text>
+	</g>
+	<g transform="translate(1116.49,226.00)" stroke="none" fill="black" font-family="Arial" font-size="6.00"  text-anchor="middle">
+		<text><tspan font-family="Arial" >3.0</tspan></text>
+	</g>
+	<g transform="translate(1165.49,226.00)" stroke="none" fill="black" font-family="Arial" font-size="6.00"  text-anchor="middle">
+		<text><tspan font-family="Arial" >41</tspan></text>
+	</g>
+	<g transform="translate(1214.49,226.00)" stroke="none" fill="black" font-family="Arial" font-size="6.00"  text-anchor="middle">
+		<text><tspan font-family="Arial" >2.5</tspan></text>
+	</g>
+	<g transform="translate(1263.49,226.00)" stroke="none" fill="black" font-family="Arial" font-size="6.00"  text-anchor="middle">
+		<text><tspan font-family="Arial" >1.8</tspan></text>
+	</g>
+	<g transform="translate(822.50,255.85)" stroke="none" fill="black" font-family="Arial" font-size="6.00"  text-anchor="middle">
+		<text><tspan font-family="Arial" >0.1</tspan></text>
+	</g>
+	<g transform="translate(871.50,255.85)" stroke="none" fill="black" font-family="Arial" font-size="6.00"  text-anchor="middle">
+		<text><tspan font-family="Arial" >10</tspan></text>
+	</g>
+	<g transform="translate(920.50,255.85)" stroke="none" fill="black" font-family="Arial" font-size="6.00"  text-anchor="middle">
+		<text><tspan font-family="Arial" >34</tspan></text>
+	</g>
+	<g transform="translate(969.50,255.85)" stroke="none" fill="black" font-family="Arial" font-size="6.00"  text-anchor="middle">
+		<text><tspan font-family="Arial" >122</tspan></text>
+	</g>
+	<g transform="translate(1018.50,255.85)" stroke="none" fill="black" font-family="Arial" font-size="6.00"  text-anchor="middle">
+		<text><tspan font-family="Arial" >0.5</tspan></text>
+	</g>
+	<g transform="translate(1067.49,255.85)" stroke="none" fill="black" font-family="Arial" font-size="6.00"  text-anchor="middle">
+		<text><tspan font-family="Arial" >19</tspan></text>
+	</g>
+	<g transform="translate(1116.49,255.85)" stroke="none" fill="black" font-family="Arial" font-size="6.00"  text-anchor="middle">
+		<text><tspan font-family="Arial" >5.2</tspan></text>
+	</g>
+	<g transform="translate(1165.49,255.85)" stroke="none" fill="black" font-family="Arial" font-size="6.00"  text-anchor="middle">
+		<text><tspan font-family="Arial" >21</tspan></text>
+	</g>
+	<g transform="translate(1214.49,255.85)" stroke="none" fill="black" font-family="Arial" font-size="6.00"  text-anchor="middle">
+		<text><tspan font-family="Arial" >6.0</tspan></text>
+	</g>
+	<g transform="translate(1263.49,255.85)" stroke="none" fill="black" font-family="Arial" font-size="6.00"  text-anchor="middle">
+		<text><tspan font-family="Arial" >1.6</tspan></text>
+	</g>
+	<g transform="translate(822.50,285.70)" stroke="none" fill="black" font-family="Arial" font-size="6.00"  text-anchor="middle">
+		<text><tspan font-family="Arial" >0</tspan></text>
+	</g>
+	<g transform="translate(871.50,285.70)" stroke="none" fill="black" font-family="Arial" font-size="6.00"  text-anchor="middle">
+		<text><tspan font-family="Arial" >0</tspan></text>
+	</g>
+	<g transform="translate(920.50,285.70)" stroke="none" fill="black" font-family="Arial" font-size="6.00"  text-anchor="middle">
+		<text><tspan font-family="Arial" >0.1</tspan></text>
+	</g>
+	<g transform="translate(969.50,285.70)" stroke="none" fill="black" font-family="Arial" font-size="6.00"  text-anchor="middle">
+		<text><tspan font-family="Arial" >0.1</tspan></text>
+	</g>
+	<g transform="translate(1018.50,285.70)" stroke="none" fill="black" font-family="Arial" font-size="6.00"  text-anchor="middle">
+		<text><tspan font-family="Arial" >0</tspan></text>
+	</g>
+	<g transform="translate(1067.49,285.70)" stroke="none" fill="black" font-family="Arial" font-size="6.00"  text-anchor="middle">
+		<text><tspan font-family="Arial" >0</tspan></text>
+	</g>
+	<g transform="translate(1116.49,285.70)" stroke="none" fill="black" font-family="Arial" font-size="6.00"  text-anchor="middle">
+		<text><tspan font-family="Arial" >0</tspan></text>
+	</g>
+	<g transform="translate(1165.49,285.70)" stroke="none" fill="black" font-family="Arial" font-size="6.00"  text-anchor="middle">
+		<text><tspan font-family="Arial" >0.1</tspan></text>
+	</g>
+	<g transform="translate(1214.49,285.70)" stroke="none" fill="black" font-family="Arial" font-size="6.00"  text-anchor="middle">
+		<text><tspan font-family="Arial" >0</tspan></text>
+	</g>
+	<g transform="translate(1263.49,285.70)" stroke="none" fill="black" font-family="Arial" font-size="6.00"  text-anchor="middle">
+		<text><tspan font-family="Arial" >0.1</tspan></text>
+	</g>
+	<g transform="translate(822.50,315.56)" stroke="none" fill="black" font-family="Arial" font-size="6.00"  text-anchor="middle">
+		<text><tspan font-family="Arial" >0</tspan></text>
+	</g>
+	<g transform="translate(871.50,315.56)" stroke="none" fill="black" font-family="Arial" font-size="6.00"  text-anchor="middle">
+		<text><tspan font-family="Arial" >0</tspan></text>
+	</g>
+	<g transform="translate(920.50,315.56)" stroke="none" fill="black" font-family="Arial" font-size="6.00"  text-anchor="middle">
+		<text><tspan font-family="Arial" >0</tspan></text>
+	</g>
+	<g transform="translate(969.50,315.56)" stroke="none" fill="black" font-family="Arial" font-size="6.00"  text-anchor="middle">
+		<text><tspan font-family="Arial" >0</tspan></text>
+	</g>
+	<g transform="translate(1018.50,315.56)" stroke="none" fill="black" font-family="Arial" font-size="6.00"  text-anchor="middle">
+		<text><tspan font-family="Arial" >0</tspan></text>
+	</g>
+	<g transform="translate(1067.49,315.56)" stroke="none" fill="black" font-family="Arial" font-size="6.00"  text-anchor="middle">
+		<text><tspan font-family="Arial" >0</tspan></text>
+	</g>
+	<g transform="translate(1116.49,315.56)" stroke="none" fill="black" font-family="Arial" font-size="6.00"  text-anchor="middle">
+		<text><tspan font-family="Arial" >0.1</tspan></text>
+	</g>
+	<g transform="translate(1165.49,315.56)" stroke="none" fill="black" font-family="Arial" font-size="6.00"  text-anchor="middle">
+		<text><tspan font-family="Arial" >0</tspan></text>
+	</g>
+	<g transform="translate(1214.49,315.56)" stroke="none" fill="black" font-family="Arial" font-size="6.00"  text-anchor="middle">
+		<text><tspan font-family="Arial" >0.1</tspan></text>
+	</g>
+	<g transform="translate(1263.49,315.56)" stroke="none" fill="black" font-family="Arial" font-size="6.00"  text-anchor="middle">
+		<text><tspan font-family="Arial" >0</tspan></text>
+	</g>
+	<g transform="translate(822.50,345.41)" stroke="none" fill="black" font-family="Arial" font-size="6.00"  text-anchor="middle">
+		<text><tspan font-family="Arial" >0</tspan></text>
+	</g>
+	<g transform="translate(871.50,345.41)" stroke="none" fill="black" font-family="Arial" font-size="6.00"  text-anchor="middle">
+		<text><tspan font-family="Arial" >0.7</tspan></text>
+	</g>
+	<g transform="translate(920.50,345.41)" stroke="none" fill="black" font-family="Arial" font-size="6.00"  text-anchor="middle">
+		<text><tspan font-family="Arial" >1.2</tspan></text>
+	</g>
+	<g transform="translate(969.50,345.41)" stroke="none" fill="black" font-family="Arial" font-size="6.00"  text-anchor="middle">
+		<text><tspan font-family="Arial" >3.4</tspan></text>
+	</g>
+	<g transform="translate(1018.50,345.41)" stroke="none" fill="black" font-family="Arial" font-size="6.00"  text-anchor="middle">
+		<text><tspan font-family="Arial" >0</tspan></text>
+	</g>
+	<g transform="translate(1067.49,345.41)" stroke="none" fill="black" font-family="Arial" font-size="6.00"  text-anchor="middle">
+		<text><tspan font-family="Arial" >1.1</tspan></text>
+	</g>
+	<g transform="translate(1116.49,345.41)" stroke="none" fill="black" font-family="Arial" font-size="6.00"  text-anchor="middle">
+		<text><tspan font-family="Arial" >0.2</tspan></text>
+	</g>
+	<g transform="translate(1165.49,345.41)" stroke="none" fill="black" font-family="Arial" font-size="6.00"  text-anchor="middle">
+		<text><tspan font-family="Arial" >1.4</tspan></text>
+	</g>
+	<g transform="translate(1214.49,345.41)" stroke="none" fill="black" font-family="Arial" font-size="6.00"  text-anchor="middle">
+		<text><tspan font-family="Arial" >0</tspan></text>
+	</g>
+	<g transform="translate(1263.49,345.41)" stroke="none" fill="black" font-family="Arial" font-size="6.00"  text-anchor="middle">
+		<text><tspan font-family="Arial" >0.1</tspan></text>
+	</g>
+	<g transform="translate(822.50,375.26)" stroke="none" fill="black" font-family="Arial" font-size="6.00"  text-anchor="middle">
+		<text><tspan font-family="Arial" >2.3</tspan></text>
+	</g>
+	<g transform="translate(871.50,375.26)" stroke="none" fill="black" font-family="Arial" font-size="6.00"  text-anchor="middle">
+		<text><tspan font-family="Arial" >1.8</tspan></text>
+	</g>
+	<g transform="translate(920.50,375.26)" stroke="none" fill="black" font-family="Arial" font-size="6.00"  text-anchor="middle">
+		<text><tspan font-family="Arial" >0.3</tspan></text>
+	</g>
+	<g transform="translate(969.50,375.26)" stroke="none" fill="black" font-family="Arial" font-size="6.00"  text-anchor="middle">
+		<text><tspan font-family="Arial" >0.3</tspan></text>
+	</g>
+	<g transform="translate(1018.50,375.26)" stroke="none" fill="black" font-family="Arial" font-size="6.00"  text-anchor="middle">
+		<text><tspan font-family="Arial" >0.1</tspan></text>
+	</g>
+	<g transform="translate(1067.49,375.26)" stroke="none" fill="black" font-family="Arial" font-size="6.00"  text-anchor="middle">
+		<text><tspan font-family="Arial" >0.5</tspan></text>
+	</g>
+	<g transform="translate(1116.49,375.26)" stroke="none" fill="black" font-family="Arial" font-size="6.00"  text-anchor="middle">
+		<text><tspan font-family="Arial" >0.7</tspan></text>
+	</g>
+	<g transform="translate(1165.49,375.26)" stroke="none" fill="black" font-family="Arial" font-size="6.00"  text-anchor="middle">
+		<text><tspan font-family="Arial" >0.3</tspan></text>
+	</g>
+	<g transform="translate(1214.49,375.26)" stroke="none" fill="black" font-family="Arial" font-size="6.00"  text-anchor="middle">
+		<text><tspan font-family="Arial" >1.8</tspan></text>
+	</g>
+	<g transform="translate(1263.49,375.26)" stroke="none" fill="black" font-family="Arial" font-size="6.00"  text-anchor="middle">
+		<text><tspan font-family="Arial" >0.4</tspan></text>
+	</g>
+	<g transform="translate(822.50,405.11)" stroke="none" fill="black" font-family="Arial" font-size="6.00"  text-anchor="middle">
+		<text><tspan font-family="Arial" >6.5</tspan></text>
+	</g>
+	<g transform="translate(871.50,405.11)" stroke="none" fill="black" font-family="Arial" font-size="6.00"  text-anchor="middle">
+		<text><tspan font-family="Arial" >0.5</tspan></text>
+	</g>
+	<g transform="translate(920.50,405.11)" stroke="none" fill="black" font-family="Arial" font-size="6.00"  text-anchor="middle">
+		<text><tspan font-family="Arial" >0.3</tspan></text>
+	</g>
+	<g transform="translate(969.50,405.11)" stroke="none" fill="black" font-family="Arial" font-size="6.00"  text-anchor="middle">
+		<text><tspan font-family="Arial" >0.3</tspan></text>
+	</g>
+	<g transform="translate(1018.50,405.11)" stroke="none" fill="black" font-family="Arial" font-size="6.00"  text-anchor="middle">
+		<text><tspan font-family="Arial" >1.7</tspan></text>
+	</g>
+	<g transform="translate(1067.49,405.11)" stroke="none" fill="black" font-family="Arial" font-size="6.00"  text-anchor="middle">
+		<text><tspan font-family="Arial" >0.5</tspan></text>
+	</g>
+	<g transform="translate(1116.49,405.11)" stroke="none" fill="black" font-family="Arial" font-size="6.00"  text-anchor="middle">
+		<text><tspan font-family="Arial" >0.1</tspan></text>
+	</g>
+	<g transform="translate(1165.49,405.11)" stroke="none" fill="black" font-family="Arial" font-size="6.00"  text-anchor="middle">
+		<text><tspan font-family="Arial" >0.3</tspan></text>
+	</g>
+	<g transform="translate(1214.49,405.11)" stroke="none" fill="black" font-family="Arial" font-size="6.00"  text-anchor="middle">
+		<text><tspan font-family="Arial" >2.9</tspan></text>
+	</g>
+	<g transform="translate(1263.49,405.11)" stroke="none" fill="black" font-family="Arial" font-size="6.00"  text-anchor="middle">
+		<text><tspan font-family="Arial" >2.4</tspan></text>
+	</g>
+	<g transform="translate(822.50,434.97)" stroke="none" fill="black" font-family="Arial" font-size="6.00"  text-anchor="middle">
+		<text><tspan font-family="Arial" >133</tspan></text>
+	</g>
+	<g transform="translate(871.50,434.97)" stroke="none" fill="black" font-family="Arial" font-size="6.00"  text-anchor="middle">
+		<text><tspan font-family="Arial" >34</tspan></text>
+	</g>
+	<g transform="translate(920.50,434.97)" stroke="none" fill="black" font-family="Arial" font-size="6.00"  text-anchor="middle">
+		<text><tspan font-family="Arial" >2.3</tspan></text>
+	</g>
+	<g transform="translate(969.50,434.97)" stroke="none" fill="black" font-family="Arial" font-size="6.00"  text-anchor="middle">
+		<text><tspan font-family="Arial" >15</tspan></text>
+	</g>
+	<g transform="translate(1018.50,434.97)" stroke="none" fill="black" font-family="Arial" font-size="6.00"  text-anchor="middle">
+		<text><tspan font-family="Arial" >7.1</tspan></text>
+	</g>
+	<g transform="translate(1067.49,434.97)" stroke="none" fill="black" font-family="Arial" font-size="6.00"  text-anchor="middle">
+		<text><tspan font-family="Arial" >41</tspan></text>
+	</g>
+	<g transform="translate(1116.49,434.97)" stroke="none" fill="black" font-family="Arial" font-size="6.00"  text-anchor="middle">
+		<text><tspan font-family="Arial" >0.1</tspan></text>
+	</g>
+	<g transform="translate(1165.49,434.97)" stroke="none" fill="black" font-family="Arial" font-size="6.00"  text-anchor="middle">
+		<text><tspan font-family="Arial" >3.3</tspan></text>
+	</g>
+	<g transform="translate(1214.49,434.97)" stroke="none" fill="black" font-family="Arial" font-size="6.00"  text-anchor="middle">
+		<text><tspan font-family="Arial" >22</tspan></text>
+	</g>
+	<g transform="translate(1263.49,434.97)" stroke="none" fill="black" font-family="Arial" font-size="6.00"  text-anchor="middle">
+		<text><tspan font-family="Arial" >1.0</tspan></text>
+	</g>
+	<g transform="translate(822.50,464.82)" stroke="none" fill="black" font-family="Arial" font-size="6.00"  text-anchor="middle">
+		<text><tspan font-family="Arial" >2.9</tspan></text>
+	</g>
+	<g transform="translate(871.50,464.82)" stroke="none" fill="black" font-family="Arial" font-size="6.00"  text-anchor="middle">
+		<text><tspan font-family="Arial" >2.4</tspan></text>
+	</g>
+	<g transform="translate(920.50,464.82)" stroke="none" fill="black" font-family="Arial" font-size="6.00"  text-anchor="middle">
+		<text><tspan font-family="Arial" >0.2</tspan></text>
+	</g>
+	<g transform="translate(969.50,464.82)" stroke="none" fill="black" font-family="Arial" font-size="6.00"  text-anchor="middle">
+		<text><tspan font-family="Arial" >0.3</tspan></text>
+	</g>
+	<g transform="translate(1018.50,464.82)" stroke="none" fill="black" font-family="Arial" font-size="6.00"  text-anchor="middle">
+		<text><tspan font-family="Arial" >1.4</tspan></text>
+	</g>
+	<g transform="translate(1067.49,464.82)" stroke="none" fill="black" font-family="Arial" font-size="6.00"  text-anchor="middle">
+		<text><tspan font-family="Arial" >0.6</tspan></text>
+	</g>
+	<g transform="translate(1116.49,464.82)" stroke="none" fill="black" font-family="Arial" font-size="6.00"  text-anchor="middle">
+		<text><tspan font-family="Arial" >0.3</tspan></text>
+	</g>
+	<g transform="translate(1165.49,464.82)" stroke="none" fill="black" font-family="Arial" font-size="6.00"  text-anchor="middle">
+		<text><tspan font-family="Arial" >0.3</tspan></text>
+	</g>
+	<g transform="translate(1214.49,464.82)" stroke="none" fill="black" font-family="Arial" font-size="6.00"  text-anchor="middle">
+		<text><tspan font-family="Arial" >4.3</tspan></text>
+	</g>
+	<g transform="translate(1263.49,464.82)" stroke="none" fill="black" font-family="Arial" font-size="6.00"  text-anchor="middle">
+		<text><tspan font-family="Arial" >0.7</tspan></text>
+	</g>
+	<g transform="translate(822.50,494.67)" stroke="none" fill="black" font-family="Arial" font-size="6.00"  text-anchor="middle">
+		<text><tspan font-family="Arial" >0</tspan></text>
+	</g>
+	<g transform="translate(871.50,494.67)" stroke="none" fill="black" font-family="Arial" font-size="6.00"  text-anchor="middle">
+		<text><tspan font-family="Arial" >0</tspan></text>
+	</g>
+	<g transform="translate(920.50,494.67)" stroke="none" fill="black" font-family="Arial" font-size="6.00"  text-anchor="middle">
+		<text><tspan font-family="Arial" >0</tspan></text>
+	</g>
+	<g transform="translate(969.50,494.67)" stroke="none" fill="black" font-family="Arial" font-size="6.00"  text-anchor="middle">
+		<text><tspan font-family="Arial" >0</tspan></text>
+	</g>
+	<g transform="translate(1018.50,494.67)" stroke="none" fill="black" font-family="Arial" font-size="6.00"  text-anchor="middle">
+		<text><tspan font-family="Arial" >0</tspan></text>
+	</g>
+	<g transform="translate(1067.49,494.67)" stroke="none" fill="black" font-family="Arial" font-size="6.00"  text-anchor="middle">
+		<text><tspan font-family="Arial" >0</tspan></text>
+	</g>
+	<g transform="translate(1116.49,494.67)" stroke="none" fill="black" font-family="Arial" font-size="6.00"  text-anchor="middle">
+		<text><tspan font-family="Arial" >0.1</tspan></text>
+	</g>
+	<g transform="translate(1165.49,494.67)" stroke="none" fill="black" font-family="Arial" font-size="6.00"  text-anchor="middle">
+		<text><tspan font-family="Arial" >0</tspan></text>
+	</g>
+	<g transform="translate(1214.49,494.67)" stroke="none" fill="black" font-family="Arial" font-size="6.00"  text-anchor="middle">
+		<text><tspan font-family="Arial" >0.1</tspan></text>
+	</g>
+	<g transform="translate(1263.49,494.67)" stroke="none" fill="black" font-family="Arial" font-size="6.00"  text-anchor="middle">
+		<text><tspan font-family="Arial" >0</tspan></text>
+	</g>
+	<g transform="translate(822.50,524.52)" stroke="none" fill="black" font-family="Arial" font-size="6.00"  text-anchor="middle">
+		<text><tspan font-family="Arial" >0.1</tspan></text>
+	</g>
+	<g transform="translate(871.50,524.52)" stroke="none" fill="black" font-family="Arial" font-size="6.00"  text-anchor="middle">
+		<text><tspan font-family="Arial" >13</tspan></text>
+	</g>
+	<g transform="translate(920.50,524.52)" stroke="none" fill="black" font-family="Arial" font-size="6.00"  text-anchor="middle">
+		<text><tspan font-family="Arial" >18</tspan></text>
+	</g>
+	<g transform="translate(969.50,524.52)" stroke="none" fill="black" font-family="Arial" font-size="6.00"  text-anchor="middle">
+		<text><tspan font-family="Arial" >123</tspan></text>
+	</g>
+	<g transform="translate(1018.50,524.52)" stroke="none" fill="black" font-family="Arial" font-size="6.00"  text-anchor="middle">
+		<text><tspan font-family="Arial" >0.5</tspan></text>
+	</g>
+	<g transform="translate(1067.49,524.52)" stroke="none" fill="black" font-family="Arial" font-size="6.00"  text-anchor="middle">
+		<text><tspan font-family="Arial" >13</tspan></text>
+	</g>
+	<g transform="translate(1116.49,524.52)" stroke="none" fill="black" font-family="Arial" font-size="6.00"  text-anchor="middle">
+		<text><tspan font-family="Arial" >6.0</tspan></text>
+	</g>
+	<g transform="translate(1165.49,524.52)" stroke="none" fill="black" font-family="Arial" font-size="6.00"  text-anchor="middle">
+		<text><tspan font-family="Arial" >22</tspan></text>
+	</g>
+	<g transform="translate(1214.49,524.52)" stroke="none" fill="black" font-family="Arial" font-size="6.00"  text-anchor="middle">
+		<text><tspan font-family="Arial" >6.8</tspan></text>
+	</g>
+	<g transform="translate(1263.49,524.52)" stroke="none" fill="black" font-family="Arial" font-size="6.00"  text-anchor="middle">
+		<text><tspan font-family="Arial" >1.8</tspan></text>
+	</g>
+</g>
+	</g>
+<g fill="none" color="white" stroke="black" stroke-width="2.00" stroke-linecap="butt" stroke-linejoin="miter">
+</g>
+<g fill="none" color="black" stroke="currentColor" stroke-width="2.00" stroke-linecap="butt" stroke-linejoin="miter">
+</g>
+<g fill="none" color="black" stroke="black" stroke-width="1.00" stroke-linecap="butt" stroke-linejoin="miter">
+</g>
+<g fill="none" color="black" stroke="currentColor" stroke-width="1.00" stroke-linecap="butt" stroke-linejoin="miter">
+	<path stroke='black'  d='M798.00,30.01 L798.00,537.50 L1287.99,537.50 L1287.99,30.01 L798.00,30.01 Z  '/>	<g stroke='none' shape-rendering='crispEdges'>
+		<polygon fill = 'rgb(255, 255, 255)' points = '1308.99,465.00 1325.78,465.00 1325.78,461.85 1308.99,461.85 '/>
+		<polygon fill = 'rgb(255, 255, 253)' points = '1308.99,461.86 1325.78,461.86 1325.78,458.70 1308.99,458.70 '/>
+		<polygon fill = 'rgb(255, 254, 251)' points = '1308.99,458.71 1325.78,458.71 1325.78,455.55 1308.99,455.55 '/>
+		<polygon fill = 'rgb(255, 254, 249)' points = '1308.99,455.56 1325.78,455.56 1325.78,452.40 1308.99,452.40 '/>
+		<polygon fill = 'rgb(255, 254, 248)' points = '1308.99,452.41 1325.78,452.41 1325.78,449.25 1308.99,449.25 '/>
+		<polygon fill = 'rgb(255, 253, 246)' points = '1308.99,449.26 1325.78,449.26 1325.78,446.10 1308.99,446.10 '/>
+		<polygon fill = 'rgb(255, 253, 244)' points = '1308.99,446.11 1325.78,446.11 1325.78,442.96 1308.99,442.96 '/>
+		<polygon fill = 'rgb(255, 252, 242)' points = '1308.99,442.97 1325.78,442.97 1325.78,439.81 1308.99,439.81 '/>
+		<polygon fill = 'rgb(255, 252, 240)' points = '1308.99,439.82 1325.78,439.82 1325.78,436.66 1308.99,436.66 '/>
+		<polygon fill = 'rgb(255, 252, 238)' points = '1308.99,436.67 1325.78,436.67 1325.78,433.51 1308.99,433.51 '/>
+		<polygon fill = 'rgb(255, 251, 237)' points = '1308.99,433.52 1325.78,433.52 1325.78,430.36 1308.99,430.36 '/>
+		<polygon fill = 'rgb(255, 251, 235)' points = '1308.99,430.37 1325.78,430.37 1325.78,427.21 1308.99,427.21 '/>
+		<polygon fill = 'rgb(255, 251, 233)' points = '1308.99,427.22 1325.78,427.22 1325.78,424.07 1308.99,424.07 '/>
+		<polygon fill = 'rgb(255, 250, 231)' points = '1308.99,424.08 1325.78,424.08 1325.78,420.92 1308.99,420.92 '/>
+		<polygon fill = 'rgb(255, 250, 229)' points = '1308.99,420.93 1325.78,420.93 1325.78,417.77 1308.99,417.77 '/>
+		<polygon fill = 'rgb(255, 249, 227)' points = '1308.99,417.78 1325.78,417.78 1325.78,414.62 1308.99,414.62 '/>
+		<polygon fill = 'rgb(255, 249, 226)' points = '1308.99,414.63 1325.78,414.63 1325.78,411.47 1308.99,411.47 '/>
+		<polygon fill = 'rgb(255, 249, 224)' points = '1308.99,411.48 1325.78,411.48 1325.78,408.32 1308.99,408.32 '/>
+		<polygon fill = 'rgb(255, 248, 222)' points = '1308.99,408.33 1325.78,408.33 1325.78,405.18 1308.99,405.18 '/>
+		<polygon fill = 'rgb(255, 248, 220)' points = '1308.99,405.19 1325.78,405.19 1325.78,402.03 1308.99,402.03 '/>
+		<polygon fill = 'rgb(255, 248, 218)' points = '1308.99,402.04 1325.78,402.04 1325.78,398.88 1308.99,398.88 '/>
+		<polygon fill = 'rgb(255, 247, 216)' points = '1308.99,398.89 1325.78,398.89 1325.78,395.73 1308.99,395.73 '/>
+		<polygon fill = 'rgb(255, 247, 214)' points = '1308.99,395.74 1325.78,395.74 1325.78,392.58 1308.99,392.58 '/>
+		<polygon fill = 'rgb(255, 246, 213)' points = '1308.99,392.59 1325.78,392.59 1325.78,389.43 1308.99,389.43 '/>
+		<polygon fill = 'rgb(255, 246, 211)' points = '1308.99,389.44 1325.78,389.44 1325.78,386.29 1308.99,386.29 '/>
+		<polygon fill = 'rgb(255, 246, 209)' points = '1308.99,386.30 1325.78,386.30 1325.78,383.14 1308.99,383.14 '/>
+		<polygon fill = 'rgb(255, 245, 207)' points = '1308.99,383.15 1325.78,383.15 1325.78,379.99 1308.99,379.99 '/>
+		<polygon fill = 'rgb(255, 245, 205)' points = '1308.99,380.00 1325.78,380.00 1325.78,376.84 1308.99,376.84 '/>
+		<polygon fill = 'rgb(255, 244, 203)' points = '1308.99,376.85 1325.78,376.85 1325.78,373.69 1308.99,373.69 '/>
+		<polygon fill = 'rgb(255, 244, 202)' points = '1308.99,373.70 1325.78,373.70 1325.78,370.54 1308.99,370.54 '/>
+		<polygon fill = 'rgb(255, 244, 200)' points = '1308.99,370.55 1325.78,370.55 1325.78,367.40 1308.99,367.40 '/>
+		<polygon fill = 'rgb(255, 243, 198)' points = '1308.99,367.41 1325.78,367.41 1325.78,364.25 1308.99,364.25 '/>
+		<polygon fill = 'rgb(255, 243, 196)' points = '1308.99,364.26 1325.78,364.26 1325.78,361.10 1308.99,361.10 '/>
+		<polygon fill = 'rgb(255, 241, 191)' points = '1308.99,361.11 1325.78,361.11 1325.78,357.95 1308.99,357.95 '/>
+		<polygon fill = 'rgb(255, 238, 186)' points = '1308.99,357.96 1325.78,357.96 1325.78,354.80 1308.99,354.80 '/>
+		<polygon fill = 'rgb(254, 236, 181)' points = '1308.99,354.81 1325.78,354.81 1325.78,351.65 1308.99,351.65 '/>
+		<polygon fill = 'rgb(254, 234, 176)' points = '1308.99,351.66 1325.78,351.66 1325.78,348.51 1308.99,348.51 '/>
+		<polygon fill = 'rgb(254, 231, 171)' points = '1308.99,348.52 1325.78,348.52 1325.78,345.36 1308.99,345.36 '/>
+		<polygon fill = 'rgb(254, 229, 166)' points = '1308.99,345.37 1325.78,345.37 1325.78,342.21 1308.99,342.21 '/>
+		<polygon fill = 'rgb(254, 227, 161)' points = '1308.99,342.22 1325.78,342.22 1325.78,339.06 1308.99,339.06 '/>
+		<polygon fill = 'rgb(254, 224, 156)' points = '1308.99,339.07 1325.78,339.07 1325.78,335.91 1308.99,335.91 '/>
+		<polygon fill = 'rgb(253, 222, 151)' points = '1308.99,335.92 1325.78,335.92 1325.78,332.76 1308.99,332.76 '/>
+		<polygon fill = 'rgb(253, 220, 146)' points = '1308.99,332.77 1325.78,332.77 1325.78,329.62 1308.99,329.62 '/>
+		<polygon fill = 'rgb(253, 217, 141)' points = '1308.99,329.63 1325.78,329.63 1325.78,326.47 1308.99,326.47 '/>
+		<polygon fill = 'rgb(253, 215, 136)' points = '1308.99,326.48 1325.78,326.48 1325.78,323.32 1308.99,323.32 '/>
+		<polygon fill = 'rgb(253, 213, 131)' points = '1308.99,323.33 1325.78,323.33 1325.78,320.17 1308.99,320.17 '/>
+		<polygon fill = 'rgb(252, 210, 126)' points = '1308.99,320.18 1325.78,320.18 1325.78,317.02 1308.99,317.02 '/>
+		<polygon fill = 'rgb(252, 208, 121)' points = '1308.99,317.03 1325.78,317.03 1325.78,313.87 1308.99,313.87 '/>
+		<polygon fill = 'rgb(252, 206, 117)' points = '1308.99,313.88 1325.78,313.88 1325.78,310.73 1308.99,310.73 '/>
+		<polygon fill = 'rgb(252, 203, 112)' points = '1308.99,310.74 1325.78,310.74 1325.78,307.58 1308.99,307.58 '/>
+		<polygon fill = 'rgb(252, 201, 107)' points = '1308.99,307.59 1325.78,307.59 1325.78,304.43 1308.99,304.43 '/>
+		<polygon fill = 'rgb(251, 198, 102)' points = '1308.99,304.44 1325.78,304.44 1325.78,301.28 1308.99,301.28 '/>
+		<polygon fill = 'rgb(251, 196,  97)' points = '1308.99,301.29 1325.78,301.29 1325.78,298.13 1308.99,298.13 '/>
+		<polygon fill = 'rgb(251, 194,  92)' points = '1308.99,298.14 1325.78,298.14 1325.78,294.98 1308.99,294.98 '/>
+		<polygon fill = 'rgb(251, 191,  87)' points = '1308.99,294.99 1325.78,294.99 1325.78,291.84 1308.99,291.84 '/>
+		<polygon fill = 'rgb(251, 189,  82)' points = '1308.99,291.85 1325.78,291.85 1325.78,288.69 1308.99,288.69 '/>
+		<polygon fill = 'rgb(251, 187,  77)' points = '1308.99,288.70 1325.78,288.70 1325.78,285.54 1308.99,285.54 '/>
+		<polygon fill = 'rgb(250, 184,  72)' points = '1308.99,285.55 1325.78,285.55 1325.78,282.39 1308.99,282.39 '/>
+		<polygon fill = 'rgb(250, 182,  67)' points = '1308.99,282.40 1325.78,282.40 1325.78,279.24 1308.99,279.24 '/>
+		<polygon fill = 'rgb(250, 180,  62)' points = '1308.99,279.25 1325.78,279.25 1325.78,276.09 1308.99,276.09 '/>
+		<polygon fill = 'rgb(250, 177,  57)' points = '1308.99,276.10 1325.78,276.10 1325.78,272.95 1308.99,272.95 '/>
+		<polygon fill = 'rgb(250, 175,  52)' points = '1308.99,272.96 1325.78,272.96 1325.78,269.80 1308.99,269.80 '/>
+		<polygon fill = 'rgb(249, 173,  47)' points = '1308.99,269.81 1325.78,269.81 1325.78,266.65 1308.99,266.65 '/>
+		<polygon fill = 'rgb(249, 170,  42)' points = '1308.99,266.66 1325.78,266.66 1325.78,263.50 1308.99,263.50 '/>
+		<polygon fill = 'rgb(249, 168,  37)' points = '1308.99,263.51 1325.78,263.51 1325.78,260.35 1308.99,260.35 '/>
+		<polygon fill = 'rgb(248, 165,  36)' points = '1308.99,260.36 1325.78,260.36 1325.78,257.20 1308.99,257.20 '/>
+		<polygon fill = 'rgb(248, 163,  35)' points = '1308.99,257.21 1325.78,257.21 1325.78,254.05 1308.99,254.05 '/>
+		<polygon fill = 'rgb(247, 160,  34)' points = '1308.99,254.06 1325.78,254.06 1325.78,250.91 1308.99,250.91 '/>
+		<polygon fill = 'rgb(247, 157,  32)' points = '1308.99,250.92 1325.78,250.92 1325.78,247.76 1308.99,247.76 '/>
+		<polygon fill = 'rgb(246, 154,  31)' points = '1308.99,247.77 1325.78,247.77 1325.78,244.61 1308.99,244.61 '/>
+		<polygon fill = 'rgb(245, 152,  30)' points = '1308.99,244.62 1325.78,244.62 1325.78,241.46 1308.99,241.46 '/>
+		<polygon fill = 'rgb(245, 149,  29)' points = '1308.99,241.47 1325.78,241.47 1325.78,238.31 1308.99,238.31 '/>
+		<polygon fill = 'rgb(244, 146,  28)' points = '1308.99,238.32 1325.78,238.32 1325.78,235.16 1308.99,235.16 '/>
+		<polygon fill = 'rgb(244, 144,  27)' points = '1308.99,235.17 1325.78,235.17 1325.78,232.02 1308.99,232.02 '/>
+		<polygon fill = 'rgb(243, 141,  25)' points = '1308.99,232.03 1325.78,232.03 1325.78,228.87 1308.99,228.87 '/>
+		<polygon fill = 'rgb(242, 138,  24)' points = '1308.99,228.88 1325.78,228.88 1325.78,225.72 1308.99,225.72 '/>
+		<polygon fill = 'rgb(242, 135,  23)' points = '1308.99,225.73 1325.78,225.73 1325.78,222.57 1308.99,222.57 '/>
+		<polygon fill = 'rgb(241, 133,  22)' points = '1308.99,222.58 1325.78,222.58 1325.78,219.42 1308.99,219.42 '/>
+		<polygon fill = 'rgb(241, 130,  21)' points = '1308.99,219.43 1325.78,219.43 1325.78,216.27 1308.99,216.27 '/>
+		<polygon fill = 'rgb(240, 127,  20)' points = '1308.99,216.28 1325.78,216.28 1325.78,213.13 1308.99,213.13 '/>
+		<polygon fill = 'rgb(240, 125,  19)' points = '1308.99,213.14 1325.78,213.14 1325.78,209.98 1308.99,209.98 '/>
+		<polygon fill = 'rgb(239, 122,  17)' points = '1308.99,209.99 1325.78,209.99 1325.78,206.83 1308.99,206.83 '/>
+		<polygon fill = 'rgb(238, 119,  16)' points = '1308.99,206.84 1325.78,206.84 1325.78,203.68 1308.99,203.68 '/>
+		<polygon fill = 'rgb(238, 116,  15)' points = '1308.99,203.69 1325.78,203.69 1325.78,200.53 1308.99,200.53 '/>
+		<polygon fill = 'rgb(237, 114,  14)' points = '1308.99,200.54 1325.78,200.54 1325.78,197.38 1308.99,197.38 '/>
+		<polygon fill = 'rgb(237, 111,  13)' points = '1308.99,197.39 1325.78,197.39 1325.78,194.24 1308.99,194.24 '/>
+		<polygon fill = 'rgb(236, 108,  12)' points = '1308.99,194.25 1325.78,194.25 1325.78,191.09 1308.99,191.09 '/>
+		<polygon fill = 'rgb(235, 105,  10)' points = '1308.99,191.10 1325.78,191.10 1325.78,187.94 1308.99,187.94 '/>
+		<polygon fill = 'rgb(235, 103,   9)' points = '1308.99,187.95 1325.78,187.95 1325.78,184.79 1308.99,184.79 '/>
+		<polygon fill = 'rgb(234, 100,   8)' points = '1308.99,184.80 1325.78,184.80 1325.78,181.64 1308.99,181.64 '/>
+		<polygon fill = 'rgb(234,  97,   7)' points = '1308.99,181.65 1325.78,181.65 1325.78,178.49 1308.99,178.49 '/>
+		<polygon fill = 'rgb(233,  95,   6)' points = '1308.99,178.50 1325.78,178.50 1325.78,175.35 1308.99,175.35 '/>
+		<polygon fill = 'rgb(232,  92,   5)' points = '1308.99,175.36 1325.78,175.36 1325.78,172.20 1308.99,172.20 '/>
+		<polygon fill = 'rgb(232,  89,   3)' points = '1308.99,172.21 1325.78,172.21 1325.78,169.05 1308.99,169.05 '/>
+		<polygon fill = 'rgb(231,  86,   2)' points = '1308.99,169.06 1325.78,169.06 1325.78,165.90 1308.99,165.90 '/>
+		<polygon fill = 'rgb(231,  84,   1)' points = '1308.99,165.91 1325.78,165.91 1325.78,162.75 1308.99,162.75 '/>
+		<polygon fill = 'rgb(230,  81,   0)' points = '1308.99,162.76 1325.78,162.76 1325.78,159.60 1308.99,159.60 '/>
+		<polygon fill = 'rgb(229,  79,   1)' points = '1308.99,159.61 1325.78,159.61 1325.78,156.46 1308.99,156.46 '/>
+		<polygon fill = 'rgb(227,  78,   2)' points = '1308.99,156.47 1325.78,156.47 1325.78,153.31 1308.99,153.31 '/>
+		<polygon fill = 'rgb(226,  76,   3)' points = '1308.99,153.32 1325.78,153.32 1325.78,150.16 1308.99,150.16 '/>
+		<polygon fill = 'rgb(224,  74,   4)' points = '1308.99,150.17 1325.78,150.17 1325.78,147.01 1308.99,147.01 '/>
+		<polygon fill = 'rgb(223,  73,   4)' points = '1308.99,147.02 1325.78,147.02 1325.78,143.86 1308.99,143.86 '/>
+		<polygon fill = 'rgb(221,  71,   5)' points = '1308.99,143.87 1325.78,143.87 1325.78,140.71 1308.99,140.71 '/>
+		<polygon fill = 'rgb(220,  69,   6)' points = '1308.99,140.72 1325.78,140.72 1325.78,137.57 1308.99,137.57 '/>
+		<polygon fill = 'rgb(218,  68,   7)' points = '1308.99,137.58 1325.78,137.58 1325.78,134.42 1308.99,134.42 '/>
+		<polygon fill = 'rgb(217,  66,   8)' points = '1308.99,134.43 1325.78,134.43 1325.78,131.27 1308.99,131.27 '/>
+		<polygon fill = 'rgb(215,  64,   9)' points = '1308.99,131.28 1325.78,131.28 1325.78,128.12 1308.99,128.12 '/>
+		<polygon fill = 'rgb(214,  63,  10)' points = '1308.99,128.13 1325.78,128.13 1325.78,124.97 1308.99,124.97 '/>
+		<polygon fill = 'rgb(212,  61,  11)' points = '1308.99,124.98 1325.78,124.98 1325.78,121.82 1308.99,121.82 '/>
+		<polygon fill = 'rgb(211,  59,  11)' points = '1308.99,121.83 1325.78,121.83 1325.78,118.68 1308.99,118.68 '/>
+		<polygon fill = 'rgb(209,  58,  12)' points = '1308.99,118.69 1325.78,118.69 1325.78,115.53 1308.99,115.53 '/>
+		<polygon fill = 'rgb(208,  56,  13)' points = '1308.99,115.54 1325.78,115.54 1325.78,112.38 1308.99,112.38 '/>
+		<polygon fill = 'rgb(207,  55,  14)' points = '1308.99,112.39 1325.78,112.39 1325.78,109.23 1308.99,109.23 '/>
+		<polygon fill = 'rgb(205,  53,  15)' points = '1308.99,109.24 1325.78,109.24 1325.78,106.08 1308.99,106.08 '/>
+		<polygon fill = 'rgb(204,  51,  16)' points = '1308.99,106.09 1325.78,106.09 1325.78,102.93 1308.99,102.93 '/>
+		<polygon fill = 'rgb(202,  50,  17)' points = '1308.99,102.94 1325.78,102.94 1325.78,99.79 1308.99,99.79 '/>
+		<polygon fill = 'rgb(201,  48,  18)' points = '1308.99,99.80 1325.78,99.80 1325.78,96.64 1308.99,96.64 '/>
+		<polygon fill = 'rgb(199,  46,  18)' points = '1308.99,96.65 1325.78,96.65 1325.78,93.49 1308.99,93.49 '/>
+		<polygon fill = 'rgb(198,  45,  19)' points = '1308.99,93.50 1325.78,93.50 1325.78,90.34 1308.99,90.34 '/>
+		<polygon fill = 'rgb(196,  43,  20)' points = '1308.99,90.35 1325.78,90.35 1325.78,87.19 1308.99,87.19 '/>
+		<polygon fill = 'rgb(195,  41,  21)' points = '1308.99,87.20 1325.78,87.20 1325.78,84.04 1308.99,84.04 '/>
+		<polygon fill = 'rgb(193,  40,  22)' points = '1308.99,84.05 1325.78,84.05 1325.78,80.90 1308.99,80.90 '/>
+		<polygon fill = 'rgb(192,  38,  23)' points = '1308.99,80.91 1325.78,80.91 1325.78,77.75 1308.99,77.75 '/>
+		<polygon fill = 'rgb(190,  36,  24)' points = '1308.99,77.76 1325.78,77.76 1325.78,74.60 1308.99,74.60 '/>
+		<polygon fill = 'rgb(189,  35,  24)' points = '1308.99,74.61 1325.78,74.61 1325.78,71.45 1308.99,71.45 '/>
+		<polygon fill = 'rgb(187,  33,  25)' points = '1308.99,71.46 1325.78,71.46 1325.78,68.30 1308.99,68.30 '/>
+		<polygon fill = 'rgb(186,  31,  26)' points = '1308.99,68.31 1325.78,68.31 1325.78,65.15 1308.99,65.15 '/>
+		<polygon fill = 'rgb(184,  30,  27)' points = '1308.99,65.16 1325.78,65.16 1325.78,62.01 1308.99,62.01 '/>
+	</g>
+</g>
+<g fill="none" color="black" stroke="currentColor" stroke-width="1.00" stroke-linecap="butt" stroke-linejoin="miter">
+	<path stroke='black'  d='M1308.99,465.00 L1325.78,465.00 L1325.78,62.01 L1308.99,62.01 L1308.99,465.00 Z  '/></g>
+<g fill="none" color="black" stroke="currentColor" stroke-width="1.00" stroke-linecap="butt" stroke-linejoin="miter">
+</g>
+<g fill="none" color="black" stroke="currentColor" stroke-width="1.00" stroke-linecap="butt" stroke-linejoin="miter">
+	<path stroke='black'  d='M1325.78,465.00  '/>	<g transform="translate(1332.78,468.25)" stroke="none" fill="black" font-family="Arial" font-size="10.00"  text-anchor="start">
+		<text><tspan font-family="Arial" >0.1</tspan></text>
+	</g>
+</g>
+<g fill="none" color="black" stroke="currentColor" stroke-width="1.00" stroke-linecap="butt" stroke-linejoin="miter">
+	<path stroke='black'  d='M1308.99,465.00 M1325.78,330.68  '/>	<g transform="translate(1332.78,333.93)" stroke="none" fill="black" font-family="Arial" font-size="10.00"  text-anchor="start">
+		<text><tspan font-family="Arial" >1</tspan></text>
+	</g>
+</g>
+<g fill="none" color="black" stroke="currentColor" stroke-width="1.00" stroke-linecap="butt" stroke-linejoin="miter">
+	<path stroke='black'  d='M1308.99,330.68 M1325.78,196.34  '/>	<g transform="translate(1332.78,199.59)" stroke="none" fill="black" font-family="Arial" font-size="10.00"  text-anchor="start">
+		<text><tspan font-family="Arial" >10</tspan></text>
+	</g>
+</g>
+<g fill="none" color="black" stroke="currentColor" stroke-width="1.00" stroke-linecap="butt" stroke-linejoin="miter">
+	<path stroke='black'  d='M1308.99,196.34 M1325.78,62.01  '/>	<g transform="translate(1332.78,65.26)" stroke="none" fill="black" font-family="Arial" font-size="10.00"  text-anchor="start">
+		<text><tspan font-family="Arial" >100</tspan></text>
+	</g>
+</g>
+<g fill="none" color="black" stroke="currentColor" stroke-width="1.00" stroke-linecap="butt" stroke-linejoin="miter">
+	<path stroke='black'  d='M1308.99,62.01  '/>	<g transform="translate(1353.53,263.51) rotate(270.00)" stroke="none" fill="black" font-family="Arial" font-size="10.00"  text-anchor="middle">
+		<text><tspan font-family="Arial" >Relative error (%)</tspan></text>
+	</g>
+</g>
+<g fill="none" color="black" stroke="currentColor" stroke-width="1.00" stroke-linecap="butt" stroke-linejoin="miter">
+</g>
+<g fill="none" color="black" stroke="currentColor" stroke-width="1.00" stroke-linecap="butt" stroke-linejoin="miter">
+	<g transform="translate(1042.99,10.76)" stroke="none" fill="black" font-family="Arial" font-size="10.00"  text-anchor="middle">
+		<text><tspan font-family="Arial" >p99.9</tspan></text>
+	</g>
+</g>
+<g fill="none" color="black" stroke="currentColor" stroke-width="1.00" stroke-linecap="butt" stroke-linejoin="miter">
+</g>
+</g>
+</svg>
+

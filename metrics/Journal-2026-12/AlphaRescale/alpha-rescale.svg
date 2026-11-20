@@ -1,0 +1,839 @@
+<?xml version="1.0" encoding="utf-8"  standalone="no"?>
+<svg 
+ width="700" height="400"
+ viewBox="0 0 700 400"
+ xmlns="http://www.w3.org/2000/svg"
+ xmlns:xlink="http://www.w3.org/1999/xlink"
+>
+
+<title>Gnuplot</title>
+<desc>Produced by GNUPLOT 6.0 patchlevel 4 </desc>
+
+<g id="gnuplot_canvas">
+
+<rect x="0" y="0" width="700" height="400" fill="none"/>
+<defs>
+
+	<circle id='gpDot' r='0.5' stroke-width='0.5' stroke='currentColor'/>
+	<path id='gpPt0' stroke-width='0.267' stroke='currentColor' d='M-1,0 h2 M0,-1 v2'/>
+	<path id='gpPt1' stroke-width='0.267' stroke='currentColor' d='M-1,-1 L1,1 M1,-1 L-1,1'/>
+	<path id='gpPt2' stroke-width='0.267' stroke='currentColor' d='M-1,0 L1,0 M0,-1 L0,1 M-1,-1 L1,1 M-1,1 L1,-1'/>
+	<rect id='gpPt3' stroke-width='0.267' stroke='currentColor' x='-1' y='-1' width='2' height='2'/>
+	<rect id='gpPt4' stroke-width='0.267' stroke='currentColor' fill='currentColor' x='-1' y='-1' width='2' height='2'/>
+	<circle id='gpPt5' stroke-width='0.267' stroke='currentColor' cx='0' cy='0' r='1'/>
+	<use xlink:href='#gpPt5' id='gpPt6' fill='currentColor' stroke='none'/>
+	<path id='gpPt7' stroke-width='0.267' stroke='currentColor' d='M0,-1.33 L-1.33,0.67 L1.33,0.67 z'/>
+	<use xlink:href='#gpPt7' id='gpPt8' fill='currentColor' stroke='none'/>
+	<use xlink:href='#gpPt7' id='gpPt9' stroke='currentColor' transform='rotate(180)'/>
+	<use xlink:href='#gpPt9' id='gpPt10' fill='currentColor' stroke='none'/>
+	<use xlink:href='#gpPt3' id='gpPt11' stroke='currentColor' transform='rotate(45)'/>
+	<use xlink:href='#gpPt11' id='gpPt12' fill='currentColor' stroke='none'/>
+	<path id='gpPt13' stroke-width='0.267' stroke='currentColor' d='M0,1.330 L1.265,0.411 L0.782,-1.067 L-0.782,-1.076 L-1.265,0.411 z'/>
+	<use xlink:href='#gpPt13' id='gpPt14' fill='currentColor' stroke='none'/>
+	<filter id='textbox' filterUnits='objectBoundingBox' x='0' y='0' height='1' width='1'>
+	  <feFlood flood-color='white' flood-opacity='1' result='bgnd'/>
+	  <feComposite in='SourceGraphic' in2='bgnd' operator='atop'/>
+	</filter>
+	<filter id='greybox' filterUnits='objectBoundingBox' x='0' y='0' height='1' width='1'>
+	  <feFlood flood-color='lightgrey' flood-opacity='1' result='grey'/>
+	  <feComposite in='SourceGraphic' in2='grey' operator='atop'/>
+	</filter>
+</defs>
+<g fill="none" color="white" stroke="currentColor" stroke-width="1.00" stroke-linecap="butt" stroke-linejoin="miter">
+</g>
+<g fill="none" color="black" stroke="currentColor" stroke-width="1.00" stroke-linecap="butt" stroke-linejoin="miter">
+</g>
+<g fill="none" color="black" stroke="black" stroke-width="0.50" stroke-linecap="butt" stroke-linejoin="miter">
+</g>
+<g fill="none" color="gray" stroke="currentColor" stroke-width="0.50" stroke-linecap="butt" stroke-linejoin="miter">
+	<path stroke='rgb(204, 204, 204)' stroke-dasharray='2,4' class="gridline"  d='M53.50,331.25 L678.99,331.25  '/></g>
+<g fill="none" color="gray" stroke="rgb(204, 204, 204)" stroke-width="1.00" stroke-linecap="butt" stroke-linejoin="miter">
+</g>
+<g fill="none" color="black" stroke="currentColor" stroke-width="1.00" stroke-linecap="butt" stroke-linejoin="miter">
+	<path stroke='black'  d='M53.50,331.25 L61.00,331.25 M678.99,331.25 L671.49,331.25  '/>	<g transform="translate(46.50,334.50)" stroke="none" fill="black" font-family="Arial" font-size="10.00"  text-anchor="end">
+		<text><tspan font-family="Arial" >10</tspan></text>
+	</g>
+</g>
+<g fill="none" color="black" stroke="currentColor" stroke-width="1.00" stroke-linecap="butt" stroke-linejoin="miter">
+</g>
+<g fill="none" color="black" stroke="black" stroke-width="0.50" stroke-linecap="butt" stroke-linejoin="miter">
+</g>
+<g fill="none" color="gray" stroke="currentColor" stroke-width="0.50" stroke-linecap="butt" stroke-linejoin="miter">
+	<path stroke='rgb(204, 204, 204)' stroke-dasharray='2,4' class="gridline"  d='M53.50,266.80 L678.99,266.80  '/></g>
+<g fill="none" color="gray" stroke="rgb(204, 204, 204)" stroke-width="1.00" stroke-linecap="butt" stroke-linejoin="miter">
+</g>
+<g fill="none" color="black" stroke="currentColor" stroke-width="1.00" stroke-linecap="butt" stroke-linejoin="miter">
+	<path stroke='black'  d='M53.50,266.80 L61.00,266.80 M678.99,266.80 L671.49,266.80  '/>	<g transform="translate(46.50,270.05)" stroke="none" fill="black" font-family="Arial" font-size="10.00"  text-anchor="end">
+		<text><tspan font-family="Arial" >20</tspan></text>
+	</g>
+</g>
+<g fill="none" color="black" stroke="currentColor" stroke-width="1.00" stroke-linecap="butt" stroke-linejoin="miter">
+</g>
+<g fill="none" color="black" stroke="black" stroke-width="0.50" stroke-linecap="butt" stroke-linejoin="miter">
+</g>
+<g fill="none" color="gray" stroke="currentColor" stroke-width="0.50" stroke-linecap="butt" stroke-linejoin="miter">
+	<path stroke='rgb(204, 204, 204)' stroke-dasharray='2,4' class="gridline"  d='M53.50,181.61 L678.99,181.61  '/></g>
+<g fill="none" color="gray" stroke="rgb(204, 204, 204)" stroke-width="1.00" stroke-linecap="butt" stroke-linejoin="miter">
+</g>
+<g fill="none" color="black" stroke="currentColor" stroke-width="1.00" stroke-linecap="butt" stroke-linejoin="miter">
+	<path stroke='black'  d='M53.50,181.61 L61.00,181.61 M678.99,181.61 L671.49,181.61  '/>	<g transform="translate(46.50,184.86)" stroke="none" fill="black" font-family="Arial" font-size="10.00"  text-anchor="end">
+		<text><tspan font-family="Arial" >50</tspan></text>
+	</g>
+</g>
+<g fill="none" color="black" stroke="currentColor" stroke-width="1.00" stroke-linecap="butt" stroke-linejoin="miter">
+</g>
+<g fill="none" color="black" stroke="black" stroke-width="0.50" stroke-linecap="butt" stroke-linejoin="miter">
+</g>
+<g fill="none" color="gray" stroke="currentColor" stroke-width="0.50" stroke-linecap="butt" stroke-linejoin="miter">
+	<path stroke='rgb(204, 204, 204)' stroke-dasharray='2,4' class="gridline"  d='M53.50,117.16 L678.99,117.16  '/></g>
+<g fill="none" color="gray" stroke="rgb(204, 204, 204)" stroke-width="1.00" stroke-linecap="butt" stroke-linejoin="miter">
+</g>
+<g fill="none" color="black" stroke="currentColor" stroke-width="1.00" stroke-linecap="butt" stroke-linejoin="miter">
+	<path stroke='black'  d='M53.50,117.16 L61.00,117.16 M678.99,117.16 L671.49,117.16  '/>	<g transform="translate(46.50,120.41)" stroke="none" fill="black" font-family="Arial" font-size="10.00"  text-anchor="end">
+		<text><tspan font-family="Arial" >100</tspan></text>
+	</g>
+</g>
+<g fill="none" color="black" stroke="currentColor" stroke-width="1.00" stroke-linecap="butt" stroke-linejoin="miter">
+</g>
+<g fill="none" color="black" stroke="black" stroke-width="0.50" stroke-linecap="butt" stroke-linejoin="miter">
+</g>
+<g fill="none" color="gray" stroke="currentColor" stroke-width="0.50" stroke-linecap="butt" stroke-linejoin="miter">
+	<path stroke='rgb(204, 204, 204)' stroke-dasharray='2,4' class="gridline"  d='M53.50,52.71 L678.99,52.71  '/></g>
+<g fill="none" color="gray" stroke="rgb(204, 204, 204)" stroke-width="1.00" stroke-linecap="butt" stroke-linejoin="miter">
+</g>
+<g fill="none" color="black" stroke="currentColor" stroke-width="1.00" stroke-linecap="butt" stroke-linejoin="miter">
+	<path stroke='black'  d='M53.50,52.71 L61.00,52.71 M678.99,52.71 L671.49,52.71  '/>	<g transform="translate(46.50,55.96)" stroke="none" fill="black" font-family="Arial" font-size="10.00"  text-anchor="end">
+		<text><tspan font-family="Arial" >200</tspan></text>
+	</g>
+</g>
+<g fill="none" color="black" stroke="currentColor" stroke-width="1.00" stroke-linecap="butt" stroke-linejoin="miter">
+</g>
+<g fill="none" color="black" stroke="black" stroke-width="0.50" stroke-linecap="butt" stroke-linejoin="miter">
+</g>
+<g fill="none" color="gray" stroke="currentColor" stroke-width="0.50" stroke-linecap="butt" stroke-linejoin="miter">
+	<path stroke='rgb(204, 204, 204)' stroke-dasharray='2,4' class="gridline"  d='M53.50,352.00 L53.50,15.01  '/></g>
+<g fill="none" color="gray" stroke="rgb(204, 204, 204)" stroke-width="1.00" stroke-linecap="butt" stroke-linejoin="miter">
+</g>
+<g fill="none" color="black" stroke="currentColor" stroke-width="1.00" stroke-linecap="butt" stroke-linejoin="miter">
+	<path stroke='black'  d='M53.50,352.00 L53.50,344.50 M53.50,15.01 L53.50,22.51  '/>	<g transform="translate(53.50,370.25)" stroke="none" fill="black" font-family="Arial" font-size="10.00"  text-anchor="middle">
+		<text><tspan font-family="Arial" > 0</tspan></text>
+	</g>
+</g>
+<g fill="none" color="black" stroke="currentColor" stroke-width="1.00" stroke-linecap="butt" stroke-linejoin="miter">
+</g>
+<g fill="none" color="black" stroke="black" stroke-width="0.50" stroke-linecap="butt" stroke-linejoin="miter">
+</g>
+<g fill="none" color="gray" stroke="currentColor" stroke-width="0.50" stroke-linecap="butt" stroke-linejoin="miter">
+	<path stroke='rgb(204, 204, 204)' stroke-dasharray='2,4' class="gridline"  d='M157.75,352.00 L157.75,15.01  '/></g>
+<g fill="none" color="gray" stroke="rgb(204, 204, 204)" stroke-width="1.00" stroke-linecap="butt" stroke-linejoin="miter">
+</g>
+<g fill="none" color="black" stroke="currentColor" stroke-width="1.00" stroke-linecap="butt" stroke-linejoin="miter">
+	<path stroke='black'  d='M157.75,352.00 L157.75,344.50 M157.75,15.01 L157.75,22.51  '/>	<g transform="translate(157.75,370.25)" stroke="none" fill="black" font-family="Arial" font-size="10.00"  text-anchor="middle">
+		<text><tspan font-family="Arial" > 30</tspan></text>
+	</g>
+</g>
+<g fill="none" color="black" stroke="currentColor" stroke-width="1.00" stroke-linecap="butt" stroke-linejoin="miter">
+</g>
+<g fill="none" color="black" stroke="black" stroke-width="0.50" stroke-linecap="butt" stroke-linejoin="miter">
+</g>
+<g fill="none" color="gray" stroke="currentColor" stroke-width="0.50" stroke-linecap="butt" stroke-linejoin="miter">
+	<path stroke='rgb(204, 204, 204)' stroke-dasharray='2,4' class="gridline"  d='M262.00,352.00 L262.00,15.01  '/></g>
+<g fill="none" color="gray" stroke="rgb(204, 204, 204)" stroke-width="1.00" stroke-linecap="butt" stroke-linejoin="miter">
+</g>
+<g fill="none" color="black" stroke="currentColor" stroke-width="1.00" stroke-linecap="butt" stroke-linejoin="miter">
+	<path stroke='black'  d='M262.00,352.00 L262.00,344.50 M262.00,15.01 L262.00,22.51  '/>	<g transform="translate(262.00,370.25)" stroke="none" fill="black" font-family="Arial" font-size="10.00"  text-anchor="middle">
+		<text><tspan font-family="Arial" > 60</tspan></text>
+	</g>
+</g>
+<g fill="none" color="black" stroke="currentColor" stroke-width="1.00" stroke-linecap="butt" stroke-linejoin="miter">
+</g>
+<g fill="none" color="black" stroke="black" stroke-width="0.50" stroke-linecap="butt" stroke-linejoin="miter">
+</g>
+<g fill="none" color="gray" stroke="currentColor" stroke-width="0.50" stroke-linecap="butt" stroke-linejoin="miter">
+	<path stroke='rgb(204, 204, 204)' stroke-dasharray='2,4' class="gridline"  d='M366.25,352.00 L366.25,15.01  '/></g>
+<g fill="none" color="gray" stroke="rgb(204, 204, 204)" stroke-width="1.00" stroke-linecap="butt" stroke-linejoin="miter">
+</g>
+<g fill="none" color="black" stroke="currentColor" stroke-width="1.00" stroke-linecap="butt" stroke-linejoin="miter">
+	<path stroke='black'  d='M366.25,352.00 L366.25,344.50 M366.25,15.01 L366.25,22.51  '/>	<g transform="translate(366.25,370.25)" stroke="none" fill="black" font-family="Arial" font-size="10.00"  text-anchor="middle">
+		<text><tspan font-family="Arial" > 90</tspan></text>
+	</g>
+</g>
+<g fill="none" color="black" stroke="currentColor" stroke-width="1.00" stroke-linecap="butt" stroke-linejoin="miter">
+</g>
+<g fill="none" color="black" stroke="black" stroke-width="0.50" stroke-linecap="butt" stroke-linejoin="miter">
+</g>
+<g fill="none" color="gray" stroke="currentColor" stroke-width="0.50" stroke-linecap="butt" stroke-linejoin="miter">
+	<path stroke='rgb(204, 204, 204)' stroke-dasharray='2,4' class="gridline"  d='M470.49,352.00 L470.49,15.01  '/></g>
+<g fill="none" color="gray" stroke="rgb(204, 204, 204)" stroke-width="1.00" stroke-linecap="butt" stroke-linejoin="miter">
+</g>
+<g fill="none" color="black" stroke="currentColor" stroke-width="1.00" stroke-linecap="butt" stroke-linejoin="miter">
+	<path stroke='black'  d='M470.49,352.00 L470.49,344.50 M470.49,15.01 L470.49,22.51  '/>	<g transform="translate(470.49,370.25)" stroke="none" fill="black" font-family="Arial" font-size="10.00"  text-anchor="middle">
+		<text><tspan font-family="Arial" > 120</tspan></text>
+	</g>
+</g>
+<g fill="none" color="black" stroke="currentColor" stroke-width="1.00" stroke-linecap="butt" stroke-linejoin="miter">
+</g>
+<g fill="none" color="black" stroke="black" stroke-width="0.50" stroke-linecap="butt" stroke-linejoin="miter">
+</g>
+<g fill="none" color="gray" stroke="currentColor" stroke-width="0.50" stroke-linecap="butt" stroke-linejoin="miter">
+	<path stroke='rgb(204, 204, 204)' stroke-dasharray='2,4' class="gridline"  d='M574.74,352.00 L574.74,15.01  '/></g>
+<g fill="none" color="gray" stroke="rgb(204, 204, 204)" stroke-width="1.00" stroke-linecap="butt" stroke-linejoin="miter">
+</g>
+<g fill="none" color="black" stroke="currentColor" stroke-width="1.00" stroke-linecap="butt" stroke-linejoin="miter">
+	<path stroke='black'  d='M574.74,352.00 L574.74,344.50 M574.74,15.01 L574.74,22.51  '/>	<g transform="translate(574.74,370.25)" stroke="none" fill="black" font-family="Arial" font-size="10.00"  text-anchor="middle">
+		<text><tspan font-family="Arial" > 150</tspan></text>
+	</g>
+</g>
+<g fill="none" color="black" stroke="currentColor" stroke-width="1.00" stroke-linecap="butt" stroke-linejoin="miter">
+</g>
+<g fill="none" color="black" stroke="black" stroke-width="0.50" stroke-linecap="butt" stroke-linejoin="miter">
+</g>
+<g fill="none" color="gray" stroke="currentColor" stroke-width="0.50" stroke-linecap="butt" stroke-linejoin="miter">
+	<path stroke='rgb(204, 204, 204)' stroke-dasharray='2,4' class="gridline"  d='M678.99,352.00 L678.99,15.01  '/></g>
+<g fill="none" color="gray" stroke="rgb(204, 204, 204)" stroke-width="1.00" stroke-linecap="butt" stroke-linejoin="miter">
+</g>
+<g fill="none" color="black" stroke="currentColor" stroke-width="1.00" stroke-linecap="butt" stroke-linejoin="miter">
+	<path stroke='black'  d='M678.99,352.00 L678.99,344.50 M678.99,15.01 L678.99,22.51  '/>	<g transform="translate(678.99,370.25)" stroke="none" fill="black" font-family="Arial" font-size="10.00"  text-anchor="middle">
+		<text><tspan font-family="Arial" > 180</tspan></text>
+	</g>
+</g>
+<g fill="none" color="black" stroke="currentColor" stroke-width="1.00" stroke-linecap="butt" stroke-linejoin="miter">
+</g>
+<g fill="none" color="black" stroke="currentColor" stroke-width="1.00" stroke-linecap="butt" stroke-linejoin="miter">
+	<path stroke='black'  d='M53.50,15.01 L53.50,352.00 L678.99,352.00 L678.99,15.01 L53.50,15.01 Z  '/>	<g transform="translate(265.47,337.97)" stroke="none" fill="rgb(102,102,102)" font-family="Arial" font-size="6.00"  text-anchor="start">
+		<text><tspan font-family="Arial" >rescale</tspan></text>
+	</g>
+	<g transform="translate(473.97,337.97)" stroke="none" fill="rgb(102,102,102)" font-family="Arial" font-size="6.00"  text-anchor="start">
+		<text><tspan font-family="Arial" >rescale</tspan></text>
+	</g>
+</g>
+<g fill="none" color="black" stroke="currentColor" stroke-width="1.00" stroke-linecap="butt" stroke-linejoin="miter">
+	<path stroke='rgb(136, 136, 136)' stroke-dasharray='1.0,2.0'  d='M262.01,351.99 L262.01,15.00  '/></g>
+<g fill="none" color="black" stroke="currentColor" stroke-width="1.00" stroke-linecap="butt" stroke-linejoin="miter">
+	<path stroke='rgb(136, 136, 136)' stroke-dasharray='1.0,2.0'  d='M470.50,351.99 L470.50,15.00  '/></g>
+<g fill="none" color="black" stroke="currentColor" stroke-width="1.00" stroke-linecap="butt" stroke-linejoin="miter">
+</g>
+<g fill="none" color="black" stroke="currentColor" stroke-width="1.00" stroke-linecap="butt" stroke-linejoin="miter">
+	<path stroke='black'  d='M606.61,244.18 L606.61,210.46 L666.48,210.46 L666.48,244.18 L606.61,244.18 Z  '/></g>
+	<g id="gnuplot_plot_1" ><title>Truth</title>
+<g fill="none" color="white" stroke="black" stroke-width="2.50" stroke-linecap="butt" stroke-linejoin="miter">
+</g>
+<g fill="none" color="black" stroke="currentColor" stroke-width="2.50" stroke-linecap="butt" stroke-linejoin="miter">
+	<path stroke='rgb(  0,   0,   0)'  d='M53.50,313.42 L54.13,313.42 L54.75,313.42 L55.38,313.42 L56.00,313.42 L56.63,313.42 L57.26,313.42 L57.88,313.42
+		L58.51,313.42 L59.14,313.42 L59.76,313.42 L60.39,313.42 L61.01,313.42 L61.64,313.42 L62.27,313.42 L62.89,313.42
+		L63.52,313.42 L64.14,313.42 L64.77,313.42 L65.40,313.42 L66.02,313.42 L66.65,313.42 L67.27,313.42 L67.90,313.42
+		L68.53,313.42 L69.15,313.42 L69.78,313.42 L70.41,313.42 L71.03,313.42 L71.66,313.42 L72.28,313.42 L72.91,313.42
+		L73.54,313.42 L74.16,313.42 L74.79,313.42 L75.41,313.42 L76.04,313.42 L76.67,313.42 L77.29,313.42 L77.92,313.42
+		L78.54,313.42 L79.17,313.42 L79.80,313.42 L80.42,313.42 L81.05,313.42 L81.68,313.42 L82.30,313.42 L82.93,313.42
+		L83.55,313.42 L84.18,313.42 L84.81,313.42 L85.43,313.42 L86.06,313.42 L86.68,313.42 L87.31,313.42 L87.94,313.42
+		L88.56,313.42 L89.19,313.42 L89.81,313.42 L90.44,313.42 L91.07,313.42 L91.69,313.42 L92.32,313.42 L92.95,313.42
+		L93.57,313.42 L94.20,313.42 L94.82,313.42 L95.45,313.42 L96.08,313.42 L96.70,313.42 L97.33,313.42 L97.95,313.42
+		L98.58,313.42 L99.21,313.42 L99.83,313.42 L100.46,313.42 L101.08,313.42 L101.71,313.42 L102.34,313.42 L102.96,313.42
+		L103.59,313.42 L104.22,313.42 L104.84,313.42 L105.47,313.42 L106.09,313.42 L106.72,313.42 L107.35,313.42 L107.97,313.42
+		L108.60,313.42 L109.22,313.42 L109.85,313.42 L110.48,313.42 L111.10,313.42 L111.73,313.42 L112.35,313.42 L112.98,313.42
+		L113.61,313.42 L114.23,313.42 L114.86,313.42 L115.49,313.42 L116.11,313.42 L116.74,313.42 L117.36,313.42 L117.99,313.42
+		L118.62,313.42 L119.24,313.42 L119.87,313.42 L120.49,313.42 L121.12,313.42 L121.75,313.42 L122.37,313.42 L123.00,313.42
+		L123.63,313.42 L124.25,313.42 L124.88,313.42 L125.50,313.42 L126.13,313.42 L126.76,313.42 L127.38,313.42 L128.01,313.42
+		L128.63,313.42 L129.26,313.42 L129.89,313.42 L130.51,313.42 L131.14,313.42 L131.76,313.42 L132.39,313.42 L133.02,313.42
+		L133.64,313.42 L134.27,313.42 L134.90,313.42 L135.52,313.42 L136.15,313.42 L136.77,313.42 L137.40,313.42 L138.03,313.42
+		L138.65,313.42 L139.28,313.42 L139.90,313.42 L140.53,313.42 L141.16,313.42 L141.78,313.42 L142.41,313.42 L143.03,313.42
+		L143.66,313.42 L144.29,313.42 L144.91,313.42 L145.54,313.42 L146.17,313.42 L146.79,313.42 L147.42,313.42 L148.04,313.42
+		L148.67,313.42 L149.30,313.42 L149.92,313.42 L150.55,313.42 L151.17,313.42 L151.80,313.42 L152.43,313.42 L153.05,313.42
+		L153.68,313.42 L154.30,313.42 L154.93,313.42 L155.56,313.42 L156.18,313.42 L156.81,313.42 L157.44,313.42 L158.06,313.42
+		L158.69,313.42 L159.31,313.42 L159.94,313.42 L160.57,313.42 L161.19,313.42 L161.82,313.42 L162.44,313.42 L163.07,313.42
+		L163.70,313.42 L164.32,313.42 L164.95,313.42 L165.57,313.42 L166.20,313.42 L166.83,313.42 L167.45,313.42 L168.08,313.42
+		L168.71,313.42 L169.33,313.42 L169.96,313.42 L170.58,313.42 L171.21,313.42 L171.84,313.42 L172.46,313.42 L173.09,313.42
+		L173.71,313.42 L174.34,313.42 L174.97,313.42 L175.59,313.42 L176.22,313.42 L176.84,313.42 L177.47,313.42 L178.10,313.42
+		L178.72,313.42 L179.35,313.42 L179.98,313.42 L180.60,313.42 L181.23,313.42 L181.85,313.42 L182.48,313.42 L183.11,313.42
+		L183.73,313.42 L184.36,313.42 L184.98,313.42 L185.61,313.42 L186.24,313.42 L186.86,313.42 L187.49,313.42 L188.11,313.42
+		L188.74,313.42 L189.37,313.42 L189.99,313.42 L190.62,313.42 L191.25,313.42 L191.87,313.42 L192.50,313.42 L193.12,313.42
+		L193.75,313.42 L194.38,313.42 L195.00,313.42 L195.63,313.42 L196.25,313.42 L196.88,313.42 L197.51,313.42 L198.13,313.42
+		L198.76,313.42 L199.39,313.42 L200.01,313.42 L200.64,313.42 L201.26,313.42 L201.89,313.42 L202.52,313.42 L203.14,313.42
+		L203.77,313.42 L204.39,313.42 L205.02,313.42 L205.65,313.42 L206.27,313.42 L206.90,313.42 L207.52,313.42 L208.15,313.42
+		L208.78,313.42 L209.40,313.42 L210.03,313.42 L210.66,313.42 L211.28,313.42 L211.91,313.42 L212.53,313.42 L213.16,313.42
+		L213.79,313.42 L214.41,313.42 L215.04,313.42 L215.66,313.42 L216.29,313.42 L216.92,313.42 L217.54,313.42 L218.17,313.42
+		L218.79,313.42 L219.42,313.42 L220.05,313.42 L220.67,313.42 L221.30,313.42 L221.93,313.42 L222.55,313.42 L223.18,313.42
+		L223.80,313.42 L224.43,313.42 L225.06,313.42 L225.68,313.42 L226.31,313.42 L226.93,313.42 L227.56,99.32 L228.19,99.32
+		L228.81,99.32 L229.44,99.32 L230.06,99.32 L230.69,99.32 L231.32,99.32 L231.94,99.32 L232.57,99.32 L233.20,99.32
+		L233.82,99.32 L234.45,99.32 L235.07,99.32 L235.70,99.32 L236.33,99.32 L236.95,99.32 L237.58,99.32 L238.20,99.32
+		L238.83,99.32 L239.46,99.32 L240.08,99.32 L240.71,99.32 L241.33,99.32 L241.96,99.32 L242.59,99.32 L243.21,99.32
+		L243.84,99.32 L244.47,99.32 L245.09,99.32 L245.72,99.32 L246.34,99.32 L246.97,99.32 L247.60,99.32 L248.22,99.32
+		L248.85,99.32 L249.47,99.32 L250.10,99.32 L250.73,99.32 L251.35,99.32 L251.98,99.32 L252.60,99.32 L253.23,99.32
+		L253.86,99.32 L254.48,99.32 L255.11,99.32 L255.74,99.32 L256.36,99.32 L256.99,99.32 L257.61,99.32 L258.24,99.32
+		L258.87,99.32 L259.49,99.32 L260.12,99.32 L260.74,99.32 L261.37,99.32 L262.00,99.32 L262.62,99.32 L263.25,99.32
+		L263.88,99.32 L264.50,99.32 L265.13,99.32 L265.75,99.32 L266.38,99.32 L267.01,99.32 L267.63,99.32 L268.26,99.32
+		L268.88,99.32 L269.51,99.32 L270.14,99.32 L270.76,99.32 L271.39,99.32 L272.01,99.32 L272.64,99.32 L273.27,99.32
+		L273.89,99.32 L274.52,99.32 L275.15,99.32 L275.77,99.32 L276.40,99.32 L277.02,99.32 L277.65,99.32 L278.28,99.32
+		L278.90,99.32 L279.53,99.32 L280.15,99.32 L280.78,99.32 L281.41,99.32 L282.03,99.32 L282.66,99.32 L283.28,99.32
+		L283.91,99.32 L284.54,99.32 L285.16,99.32 L285.79,99.32 L286.42,99.32 L287.04,99.32 L287.67,99.32 L288.29,99.32
+		L288.92,99.32 L289.55,99.32 L290.17,99.32 L290.80,99.32 L291.42,99.32 L292.05,99.32 L292.68,99.32 L293.30,99.32
+		L293.93,99.32 L294.55,99.32 L295.18,99.32 L295.81,99.32 L296.43,99.32 L297.06,99.32 L297.69,99.32 L298.31,99.32
+		L298.94,99.32 L299.56,99.32 L300.19,99.32 L300.82,99.32 L301.44,99.32 L302.07,99.32 L302.69,99.32 L303.32,99.32
+		L303.95,99.32 L304.57,99.32 L305.20,99.32 L305.82,99.32 L306.45,99.32 L307.08,99.32 L307.70,99.32 L308.33,99.32
+		L308.96,99.32 L309.58,99.32 L310.21,99.32 L310.83,99.32 L311.46,99.32 L312.09,99.32 L312.71,99.32 L313.34,99.32
+		L313.96,99.32 L314.59,99.32 L315.22,99.32 L315.84,99.32 L316.47,99.32 L317.09,99.32 L317.72,99.32 L318.35,99.32
+		L318.97,99.32 L319.60,99.32 L320.23,99.32 L320.85,99.32 L321.48,99.32 L322.10,99.32 L322.73,99.32 L323.36,99.32
+		L323.98,99.32 L324.61,99.32 L325.23,99.32 L325.86,99.32 L326.49,99.32 L327.11,99.32 L327.74,99.32 L328.36,99.32
+		L328.99,99.32 L329.62,99.32 L330.24,99.32 L330.87,99.32 L331.50,99.32 L332.12,99.32 L332.75,99.32 L333.37,99.32
+		L334.00,99.32 L334.63,99.32 L335.25,99.32 L335.88,99.32 L336.50,99.32 L337.13,99.32 L337.76,99.32 L338.38,99.32
+		L339.01,99.32 L339.64,99.32 L340.26,99.32 L340.89,99.32 L341.51,99.32 L342.14,99.32 L342.77,99.32 L343.39,99.32
+		L344.02,99.32 L344.64,99.32 L345.27,99.32 L345.90,99.32 L346.52,99.32 L347.15,99.32 L347.77,99.32 L348.40,99.32
+		L349.03,99.32 L349.65,99.32 L350.28,99.32 L350.91,99.32 L351.53,99.32 L352.16,99.32 L352.78,99.32 L353.41,99.32
+		L354.04,99.32 L354.66,99.32 L355.29,99.32 L355.91,99.32 L356.54,99.32 L357.17,99.32 L357.79,99.32 L358.42,99.32
+		L359.04,99.32 L359.67,99.32 L360.30,99.32 L360.92,99.32 L361.55,99.32 L362.18,99.32 L362.80,99.32 L363.43,99.32
+		L364.05,99.32 L364.68,99.32 L365.31,99.32 L365.93,99.32 L366.56,99.32 L367.18,99.32 L367.81,99.32 L368.44,99.32
+		L369.06,99.32 L369.69,99.32 L370.31,99.32 L370.94,99.32 L371.57,99.32 L372.19,99.32 L372.82,99.32 L373.45,99.32
+		L374.07,99.32 L374.70,99.32 L375.32,99.32 L375.95,99.32 L376.58,99.32 L377.20,99.32 L377.83,99.32 L378.45,99.32
+		L379.08,99.32 L379.71,99.32 L380.33,99.32 L380.96,99.32 L381.58,99.32 L382.21,99.32 L382.84,99.32 L383.46,99.32
+		L384.09,99.32 L384.72,99.32 L385.34,99.32 L385.97,99.32 L386.59,99.32 L387.22,99.32 L387.85,99.32 L388.47,99.32
+		L389.10,99.32 L389.72,99.32 L390.35,99.32 L390.98,99.32 L391.60,99.32 L392.23,99.32 L392.85,99.32 L393.48,99.32
+		L394.11,99.32 L394.73,99.32 L395.36,99.32 L395.99,99.32 L396.61,99.32 L397.24,99.32 L397.86,99.32 L398.49,99.32
+		L399.12,99.32 L399.74,99.32 L400.37,99.32 L400.99,99.32 L401.62,99.32 L402.25,99.32 L402.87,99.32 L403.50,99.32
+		L404.13,99.32 L404.75,99.32 L405.38,99.32 L406.00,99.32 L406.63,99.32 L407.26,99.32 L407.88,99.32 L408.51,99.32
+		L409.13,99.32 L409.76,99.32 L410.39,99.32 L411.01,99.32 L411.64,99.32 L412.26,99.32 L412.89,99.32 L413.52,99.32
+		L414.14,99.32 L414.77,99.32 L415.40,99.32 L416.02,99.32 L416.65,99.32 L417.27,99.32 L417.90,99.32 L418.53,99.32
+		L419.15,99.32 L419.78,99.32 L420.40,99.32 L421.03,99.32 L421.66,99.32 L422.28,99.32 L422.91,99.32 L423.53,99.32
+		L424.16,99.32 L424.79,99.32 L425.41,99.32 L426.04,99.32 L426.67,99.32 L427.29,99.32 L427.92,99.32 L428.54,99.32
+		L429.17,99.32 L429.80,99.32 L430.42,99.32 L431.05,99.32 L431.67,99.32 L432.30,99.32 L432.93,99.32 L433.55,99.32
+		L434.18,99.32 L434.80,99.32 L435.43,99.32 L436.06,99.32 L436.68,99.32 L437.31,99.32 L437.94,99.32 L438.56,99.32
+		L439.19,99.32 L439.81,99.32 L440.44,99.32 L441.07,99.32 L441.69,99.32 L442.32,99.32 L442.94,99.32 L443.57,99.32
+		L444.20,99.32 L444.82,99.32 L445.45,99.32 L446.07,99.32 L446.70,99.32 L447.33,99.32 L447.95,99.32 L448.58,99.32
+		L449.21,99.32 L449.83,99.32 L450.46,99.32 L451.08,99.32 L451.71,99.32 L452.34,99.32 L452.96,99.32 L453.59,99.32
+		L454.21,99.32 L454.84,99.32 L455.47,99.32 L456.09,99.32 L456.72,99.32 L457.34,99.32 L457.97,99.32 L458.60,99.32
+		L459.22,99.32 L459.85,99.32 L460.48,99.32 L461.10,99.32 L461.73,99.32 L462.35,99.32 L462.98,99.32 L463.61,99.32
+		L464.23,99.32 L464.86,99.32 L465.48,99.32 L466.11,99.32 L466.74,99.32 L467.36,99.32 L467.99,99.32 L468.61,99.32
+		L469.24,99.32 L469.87,99.32 L470.49,99.32 L471.12,99.32 L471.75,99.32 L472.37,99.32 L473.00,99.32 L473.62,99.32
+		L474.25,99.32 L474.88,99.32 L475.50,99.32 L476.13,99.32 L476.75,99.32 L477.38,99.32 L478.01,99.32 L478.63,99.32
+		L479.26,99.32 L479.89,99.32 L480.51,99.32 L481.14,99.32 L481.76,99.32 L482.39,99.32 L483.02,99.32 L483.64,99.32
+		L484.27,99.32 L484.89,99.32 L485.52,99.32 L486.15,99.32 L486.77,99.32 L487.40,99.32 L488.02,99.32 L488.65,99.32
+		L489.28,99.32 L489.90,99.32 L490.53,99.32 L491.16,99.32 L491.78,99.32 L492.41,99.32 L493.03,99.32 L493.66,99.32
+		L494.29,99.32 L494.91,99.32 L495.54,99.32 L496.16,99.32 L496.79,99.32 L497.42,99.32 L498.04,99.32 L498.67,99.32
+		L499.29,99.32 L499.92,99.32 L500.55,99.32 L501.17,99.32 L501.80,99.32 L502.43,99.32 L503.05,99.32 L503.68,99.32
+		L504.30,99.32 L504.93,99.32 L505.56,99.32 L506.18,99.32 L506.81,99.32 L507.43,99.32 L508.06,99.32 L508.69,99.32
+		L509.31,99.32 L509.94,99.32 L510.56,99.32 L511.19,99.32 L511.82,99.32 L512.44,99.32 L513.07,99.32 L513.70,99.32
+		L514.32,99.32 L514.95,99.32 L515.57,99.32 L516.20,99.32 L516.83,99.32 L517.45,99.32 L518.08,99.32 L518.70,99.32
+		L519.33,99.32 L519.96,99.32 L520.58,99.32 L521.21,99.32 L521.83,99.32 L522.46,99.32 L523.09,99.32 L523.71,99.32
+		L524.34,99.32 L524.97,99.32 L525.59,99.32 L526.22,99.32 L526.84,99.32 L527.47,99.32 L528.10,99.32 L528.72,99.32
+		L529.35,99.32 L529.97,99.32 L530.60,99.32 L531.23,99.32 L531.85,99.32 L532.48,99.32 L533.10,99.32 L533.73,99.32
+		L534.36,99.32 L534.98,99.32 L535.61,99.32 L536.24,99.32 L536.86,99.32 L537.49,99.32 L538.11,99.32 L538.74,99.32
+		L539.37,99.32 L539.99,99.32 L540.62,99.32 L541.24,99.32 L541.87,99.32 L542.50,99.32 L543.12,99.32 L543.75,99.32
+		L544.38,99.32 L545.00,99.32 L545.63,99.32 L546.25,99.32 L546.88,99.32 L547.51,99.32 L548.13,99.32 L548.76,99.32
+		L549.38,99.32 L550.01,99.32 L550.64,99.32 L551.26,99.32 L551.89,99.32 L552.51,99.32 L553.14,99.32 L553.77,99.32
+		L554.39,99.32 L555.02,99.32 L555.65,99.32 L556.27,99.32 L556.90,99.32 L557.52,99.32 L558.15,99.32 L558.78,99.32
+		L559.40,99.32 L560.03,99.32 L560.65,99.32 L561.28,99.32 L561.91,99.32 L562.53,99.32 L563.16,99.32 L563.78,99.32
+		L564.41,99.32 L565.04,99.32 L565.66,99.32 L566.29,99.32 L566.92,99.32 L567.54,99.32 L568.17,99.32 L568.79,99.32
+		L569.42,99.32 L570.05,99.32 L570.67,99.32 L571.30,99.32 L571.92,99.32 L572.55,99.32 L573.18,99.32 L573.80,99.32
+		L574.43,99.32 L575.05,99.32 L575.68,99.32 L576.31,99.32 L576.93,99.32 L577.56,99.32 L578.19,99.32 L578.81,99.32
+		L579.44,99.32 L580.06,99.32 L580.69,99.32 L581.32,99.32 L581.94,99.32 L582.57,99.32 L583.19,99.32 L583.82,99.32
+		L584.45,99.32 L585.07,99.32 L585.70,99.32 L586.32,99.32 L586.95,99.32 L587.58,99.32 L588.20,99.32 L588.83,99.32
+		L589.46,99.32 L590.08,99.32 L590.71,99.32 L591.33,99.32 L591.96,99.32 L592.59,99.32 L593.21,99.32 L593.84,99.32
+		L594.46,99.32 L595.09,99.32 L595.72,99.32 L596.34,99.32 L596.97,99.32 L597.59,99.32 L598.22,99.32 L598.85,99.32
+		L599.47,99.32 L600.10,99.32 L600.73,99.32 L601.35,99.32 L601.98,99.32 L602.60,99.32 L603.23,99.32 L603.86,99.32
+		L604.48,99.32 L605.11,99.32 L605.73,99.32 L606.36,99.32 L606.99,99.32 L607.61,99.32 L608.24,99.32 L608.86,99.32
+		L609.49,99.32 L610.12,99.32 L610.74,99.32 L611.37,99.32 L612.00,99.32 L612.62,99.32 L613.25,99.32 L613.87,99.32
+		L614.50,99.32 L615.13,99.32 L615.75,99.32 L616.38,99.32 L617.00,99.32 L617.63,99.32 L618.26,99.32 L618.88,99.32
+		L619.51,99.32 L620.14,99.32 L620.76,99.32 L621.39,99.32 L622.01,99.32 L622.64,99.32 L623.27,99.32 L623.89,99.32
+		L624.52,99.32 L625.14,99.32 L625.77,99.32 L626.40,99.32 L627.02,99.32 L627.65,99.32 L628.27,99.32 L628.90,99.32
+		L629.53,99.32 L630.15,99.32 L630.78,99.32 L631.41,99.32 L632.03,99.32 L632.66,99.32 L633.28,99.32 L633.91,99.32
+		L634.54,99.32 L635.16,99.32 L635.79,99.32 L636.41,99.32 L637.04,99.32 L637.67,99.32 L638.29,99.32 L638.92,99.32
+		L639.54,99.32 L640.17,99.32 L640.80,99.32 L641.42,99.32 L642.05,99.32 L642.68,99.32 L643.30,99.32 L643.93,99.32
+		L644.55,99.32 L645.18,99.32 L645.81,99.32 L646.43,99.32 L647.06,99.32 L647.68,99.32 L648.31,99.32 L648.94,99.32
+		L649.56,99.32 L650.19,99.32 L650.81,99.32 L651.44,99.32 L652.07,99.32 L652.69,99.32 L653.32,99.32 L653.95,99.32
+		L654.57,99.32 L655.20,99.32 L655.82,99.32 L656.45,99.32 L657.08,99.32 L657.70,99.32 L658.33,99.32 L658.95,99.32
+		L659.58,99.32 L660.21,99.32 L660.83,99.32 L661.46,99.32 L662.08,99.32 L662.71,99.32 L663.34,99.32 L663.96,99.32
+		L664.59,99.32 L665.22,99.32 L665.84,99.32 L666.47,99.32 L667.09,99.32 L667.72,99.32 L668.35,99.32 L668.97,99.32
+		L669.60,99.32 L670.22,99.32 L670.85,99.32 L671.48,99.32 L672.10,99.32 L672.73,99.32 L673.35,99.32 L673.98,99.32
+		L674.61,99.32 L675.23,99.32 L675.86,99.32 L676.49,99.32 L677.11,99.32 L677.74,99.32 L678.36,99.32 L678.99,99.32
+		 '/></g>
+	</g>
+	<g id="gnuplot_plot_2" ><title>α = 0.015</title>
+<g fill="none" color="white" stroke="rgb(  0,   0,   0)" stroke-width="1.20" stroke-linecap="butt" stroke-linejoin="miter">
+</g>
+<g fill="none" color="black" stroke="currentColor" stroke-width="1.20" stroke-linecap="butt" stroke-linejoin="miter">
+	<path stroke='rgb( 21, 101, 192)'  d='M54.08,314.65 L54.66,312.58 L55.24,312.61 L55.82,312.96 L56.39,314.29 L56.97,309.35 L57.56,313.01 L58.13,309.20
+		L58.71,312.82 L59.29,312.92 L59.87,310.81 L60.45,309.18 L61.03,309.02 L61.61,310.15 L62.19,306.32 L62.77,307.46
+		L63.34,311.06 L63.92,310.15 L64.51,310.92 L65.08,313.01 L65.66,312.27 L66.24,312.88 L66.82,311.82 L67.40,310.01
+		L67.98,305.48 L68.56,306.89 L69.14,304.75 L69.72,306.84 L70.29,306.25 L70.87,310.97 L71.46,315.74 L72.03,316.54
+		L72.61,315.80 L73.19,315.33 L73.77,312.65 L74.35,314.19 L74.93,312.89 L75.51,315.06 L76.09,311.79 L76.67,311.83
+		L77.24,313.81 L77.82,312.51 L78.40,315.84 L78.98,314.21 L79.56,314.77 L80.14,311.71 L80.72,309.46 L81.30,311.89
+		L81.88,308.98 L82.46,305.28 L83.04,306.25 L83.62,308.69 L84.19,306.62 L84.77,313.15 L85.35,312.90 L85.93,313.85
+		L86.51,316.72 L87.09,313.28 L87.67,315.74 L88.25,314.33 L88.83,314.81 L89.41,312.13 L89.99,313.52 L90.57,315.93
+		L91.14,311.34 L91.72,313.08 L92.30,313.55 L92.88,310.54 L93.46,311.60 L94.04,311.98 L94.62,311.02 L95.20,313.32
+		L95.78,312.41 L96.36,313.43 L96.94,314.65 L97.52,314.84 L98.09,317.63 L98.67,319.40 L99.25,316.63 L99.83,317.55
+		L100.41,316.03 L100.99,318.02 L101.57,318.06 L102.15,320.76 L102.73,320.23 L103.31,315.16 L103.89,317.46 L104.47,312.86
+		L105.04,314.23 L105.62,318.31 L106.20,311.01 L106.78,312.52 L107.36,314.62 L107.94,310.97 L108.52,314.06 L109.10,312.71
+		L109.68,312.52 L110.26,316.23 L110.84,317.24 L111.42,313.36 L111.99,315.31 L112.57,317.27 L113.15,316.91 L113.73,312.76
+		L114.31,312.56 L114.89,314.76 L115.47,314.54 L116.05,314.89 L116.63,316.53 L117.21,315.07 L117.79,313.19 L118.37,312.84
+		L118.94,308.94 L119.52,311.40 L120.10,312.76 L120.68,312.66 L121.26,312.88 L121.84,309.52 L122.42,313.90 L123.00,308.63
+		L123.58,309.17 L124.16,314.95 L124.74,314.41 L125.32,315.41 L125.89,315.11 L126.47,314.80 L127.05,307.59 L127.63,307.11
+		L128.21,311.01 L128.79,315.23 L129.37,315.56 L129.95,314.60 L130.53,314.08 L131.11,315.51 L131.69,314.85 L132.27,313.16
+		L132.84,316.12 L133.42,317.29 L134.00,319.38 L134.58,318.57 L135.16,317.83 L135.74,317.55 L136.32,317.58 L136.90,313.98
+		L137.48,314.40 L138.06,314.40 L138.64,314.87 L139.22,310.51 L139.79,310.92 L140.37,314.55 L140.95,312.51 L141.53,311.86
+		L142.11,310.37 L142.69,312.41 L143.27,309.76 L143.85,309.40 L144.43,307.59 L145.01,307.39 L145.59,309.95 L146.17,306.22
+		L146.74,307.62 L147.32,308.36 L147.90,309.84 L148.48,310.26 L149.06,314.82 L149.64,313.45 L150.22,313.66 L150.80,315.17
+		L151.38,314.92 L151.96,315.33 L152.54,314.53 L153.12,315.26 L153.69,314.05 L154.27,315.14 L154.85,313.01 L155.43,311.00
+		L156.01,314.26 L156.59,317.20 L157.17,318.31 L157.75,315.55 L158.33,313.94 L158.91,315.38 L159.49,317.26 L160.07,315.30
+		L160.64,313.74 L161.22,308.12 L161.80,313.15 L162.38,316.31 L162.96,317.20 L163.54,319.20 L164.12,320.23 L164.70,317.72
+		L165.28,315.44 L165.86,312.60 L166.44,314.29 L167.02,314.16 L167.59,315.93 L168.17,317.08 L168.75,316.03 L169.33,311.66
+		L169.91,307.28 L170.49,309.71 L171.07,312.88 L171.65,312.50 L172.23,317.99 L172.81,316.51 L173.39,316.72 L173.97,318.51
+		L174.54,316.34 L175.12,314.61 L175.70,316.23 L176.28,315.96 L176.86,314.89 L177.44,318.58 L178.02,320.85 L178.60,316.07
+		L179.18,318.52 L179.76,312.37 L180.34,317.67 L180.92,318.36 L181.49,315.53 L182.07,312.09 L182.65,312.44 L183.23,310.77
+		L183.81,310.30 L184.39,309.98 L184.97,310.50 L185.55,313.25 L186.13,313.99 L186.71,313.09 L187.29,315.43 L187.87,312.97
+		L188.44,310.95 L189.02,315.23 L189.60,316.36 L190.18,313.07 L190.76,316.42 L191.34,315.03 L191.92,315.22 L192.50,318.27
+		L193.08,315.37 L193.65,318.94 L194.24,318.41 L194.82,318.37 L195.39,317.87 L195.97,313.65 L196.55,310.44 L197.13,313.93
+		L197.71,313.11 L198.29,309.45 L198.87,313.40 L199.45,314.33 L200.03,312.89 L200.60,314.42 L201.19,313.63 L201.77,316.72
+		L202.34,320.26 L202.92,319.41 L203.50,319.31 L204.08,320.58 L204.66,320.92 L205.24,321.17 L205.82,315.99 L206.40,316.72
+		L206.98,317.18 L207.55,321.32 L208.14,319.03 L208.72,320.23 L209.29,318.57 L209.87,318.39 L210.45,317.82 L211.03,314.38
+		L211.61,313.92 L212.19,313.07 L212.77,312.26 L213.35,313.32 L213.93,314.28 L214.50,315.83 L215.08,316.69 L215.67,316.91
+		L216.24,313.17 L216.82,317.50 L217.40,318.30 L217.98,313.51 L218.56,310.03 L219.14,305.71 L219.72,315.25 L220.30,311.85
+		L220.88,312.62 L221.45,314.05 L222.03,319.04 L222.62,317.47 L223.19,317.82 L223.77,320.23 L224.35,317.87 L224.93,315.39
+		L225.51,317.42 L226.09,315.35 L226.67,312.75 L227.25,314.73 L227.83,135.25 L228.40,122.03 L228.98,118.96 L229.57,112.74
+		L230.14,111.86 L230.72,110.43 L231.30,107.85 L231.88,105.37 L232.46,103.36 L233.04,97.93 L233.62,92.41 L234.20,93.00
+		L234.78,93.52 L235.35,96.56 L235.93,99.71 L236.51,97.02 L237.09,100.73 L237.67,97.90 L238.25,99.13 L238.83,99.21
+		L239.41,100.01 L239.99,97.00 L240.57,94.17 L241.15,98.69 L241.73,92.71 L242.30,93.99 L242.88,96.57 L243.46,97.54
+		L244.04,94.88 L244.62,100.86 L245.20,101.15 L245.78,99.96 L246.36,101.08 L246.94,101.13 L247.52,98.06 L248.10,93.84
+		L248.68,98.85 L249.25,98.13 L249.83,98.08 L250.41,100.09 L250.99,101.41 L251.57,99.82 L252.15,102.06 L252.73,102.55
+		L253.31,106.39 L253.89,104.44 L254.47,103.54 L255.05,101.92 L255.63,100.64 L256.20,96.82 L256.78,98.39 L257.36,98.92
+		L257.94,101.13 L258.52,97.81 L259.10,98.24 L259.68,95.74 L260.26,100.22 L260.84,99.89 L261.42,99.74 L262.00,101.94
+		L262.58,98.64 L263.15,99.42 L263.73,98.02 L264.31,97.82 L264.89,98.53 L265.47,100.09 L266.05,100.57 L266.63,99.65
+		L267.21,98.85 L267.79,100.47 L268.37,100.07 L268.95,98.67 L269.53,102.21 L270.10,103.17 L270.68,104.80 L271.26,105.99
+		L271.84,104.62 L272.42,99.45 L273.00,92.84 L273.58,101.30 L274.16,100.44 L274.74,103.07 L275.32,101.81 L275.90,100.61
+		L276.48,100.71 L277.05,101.08 L277.63,104.03 L278.21,102.65 L278.79,103.86 L279.37,102.50 L279.95,99.22 L280.53,97.43
+		L281.11,100.03 L281.69,101.24 L282.27,100.63 L282.85,104.06 L283.43,100.69 L284.00,103.31 L284.58,100.62 L285.16,96.16
+		L285.74,99.99 L286.32,97.20 L286.90,93.57 L287.48,93.33 L288.06,96.18 L288.64,98.69 L289.22,98.00 L289.80,99.84
+		L290.38,99.51 L290.95,97.85 L291.53,97.84 L292.11,99.09 L292.69,96.28 L293.27,98.08 L293.85,97.09 L294.43,100.77
+		L295.01,101.34 L295.59,99.42 L296.17,101.32 L296.75,101.50 L297.33,100.58 L297.90,99.87 L298.48,104.12 L299.06,101.10
+		L299.64,101.94 L300.22,103.41 L300.80,96.97 L301.38,98.92 L301.96,94.44 L302.54,100.80 L303.12,100.63 L303.70,103.03
+		L304.28,103.67 L304.85,103.12 L305.43,101.23 L306.01,93.88 L306.59,96.73 L307.17,99.84 L307.75,100.41 L308.33,100.22
+		L308.91,104.26 L309.49,102.36 L310.07,102.91 L310.65,102.45 L311.23,99.81 L311.80,104.21 L312.38,108.69 L312.96,106.54
+		L313.54,104.53 L314.12,106.96 L314.70,102.20 L315.28,103.21 L315.86,100.55 L316.44,95.39 L317.02,96.46 L317.60,100.62
+		L318.18,101.82 L318.75,99.80 L319.33,98.42 L319.91,98.31 L320.49,96.17 L321.07,100.15 L321.65,101.55 L322.23,100.19
+		L322.81,99.94 L323.39,95.96 L323.97,103.39 L324.55,102.64 L325.13,105.86 L325.70,104.15 L326.28,99.54 L326.86,101.32
+		L327.44,98.70 L328.02,95.77 L328.60,99.06 L329.18,100.64 L329.76,101.68 L330.34,97.91 L330.92,104.52 L331.50,101.03
+		L332.08,100.63 L332.65,102.08 L333.23,102.34 L333.81,102.23 L334.39,100.87 L334.97,99.93 L335.55,103.32 L336.13,99.51
+		L336.71,101.90 L337.29,98.76 L337.87,96.90 L338.45,96.86 L339.03,100.84 L339.60,97.49 L340.18,105.03 L340.76,103.66
+		L341.34,102.19 L341.92,103.62 L342.50,104.33 L343.08,100.57 L343.66,102.22 L344.24,102.04 L344.82,96.57 L345.40,98.31
+		L345.98,101.03 L346.55,98.16 L347.13,99.91 L347.71,97.94 L348.29,101.50 L348.87,100.19 L349.45,100.45 L350.03,102.93
+		L350.61,102.46 L351.19,100.57 L351.76,96.82 L352.35,96.19 L352.93,99.22 L353.50,98.35 L354.08,93.78 L354.66,95.87
+		L355.24,94.82 L355.82,96.82 L356.40,98.56 L356.98,98.60 L357.56,99.92 L358.14,102.36 L358.71,105.26 L359.30,109.28
+		L359.88,109.31 L360.45,106.51 L361.03,101.19 L361.61,101.54 L362.19,99.45 L362.77,99.65 L363.35,99.90 L363.93,99.33
+		L364.51,99.49 L365.09,100.93 L365.66,99.14 L366.25,98.17 L366.83,96.87 L367.40,93.03 L367.98,94.38 L368.56,95.90
+		L369.14,98.97 L369.72,92.57 L370.30,98.03 L370.88,95.40 L371.46,96.10 L372.04,98.94 L372.61,100.70 L373.19,98.24
+		L373.78,97.52 L374.35,91.70 L374.93,98.00 L375.51,101.13 L376.09,99.77 L376.67,99.48 L377.25,97.66 L377.83,100.82
+		L378.41,99.22 L378.99,101.59 L379.56,97.93 L380.14,95.44 L380.73,95.82 L381.30,95.28 L381.88,99.03 L382.46,96.94
+		L383.04,91.15 L383.62,93.62 L384.20,91.77 L384.78,93.72 L385.36,96.96 L385.94,97.32 L386.51,94.93 L387.09,96.24
+		L387.67,98.04 L388.25,104.43 L388.83,100.35 L389.41,99.30 L389.99,101.39 L390.57,100.88 L391.15,97.62 L391.73,98.94
+		L392.31,101.30 L392.89,103.71 L393.46,95.23 L394.04,91.05 L394.62,93.29 L395.20,91.57 L395.78,90.01 L396.36,90.12
+		L396.94,90.53 L397.52,91.96 L398.10,93.32 L398.68,96.62 L399.26,95.96 L399.84,98.33 L400.41,97.00 L400.99,99.84
+		L401.57,100.69 L402.15,100.32 L402.73,100.34 L403.31,100.85 L403.89,103.25 L404.47,102.21 L405.05,102.14 L405.63,101.71
+		L406.21,104.91 L406.79,103.75 L407.36,103.96 L407.94,104.05 L408.52,104.57 L409.10,101.33 L409.68,100.28 L410.26,103.71
+		L410.84,105.22 L411.42,98.56 L412.00,100.02 L412.58,100.93 L413.16,103.00 L413.74,104.06 L414.31,98.78 L414.89,99.24
+		L415.47,97.75 L416.05,99.70 L416.63,96.38 L417.21,101.31 L417.79,103.97 L418.37,103.54 L418.95,101.88 L419.53,100.33
+		L420.11,101.82 L420.69,101.37 L421.26,95.66 L421.84,95.65 L422.42,92.74 L423.00,95.67 L423.58,99.89 L424.16,97.55
+		L424.74,101.41 L425.32,99.69 L425.90,98.05 L426.48,95.94 L427.06,98.48 L427.64,96.57 L428.21,92.51 L428.79,95.58
+		L429.37,95.72 L429.95,94.52 L430.53,93.68 L431.11,93.96 L431.69,91.14 L432.27,91.16 L432.85,93.37 L433.43,95.06
+		L434.01,96.00 L434.59,89.50 L435.16,94.36 L435.74,94.67 L436.32,102.27 L436.90,100.22 L437.48,98.01 L438.06,103.07
+		L438.64,103.49 L439.22,101.58 L439.80,104.22 L440.38,98.39 L440.96,100.02 L441.54,98.14 L442.11,100.59 L442.69,90.76
+		L443.27,90.90 L443.85,96.11 L444.43,97.20 L445.01,95.51 L445.59,95.14 L446.17,99.41 L446.75,97.81 L447.33,100.67
+		L447.91,99.04 L448.49,99.67 L449.06,97.79 L449.64,97.06 L450.22,98.93 L450.80,99.10 L451.38,101.49 L451.96,102.49
+		L452.54,99.04 L453.12,97.56 L453.70,96.77 L454.28,95.75 L454.86,97.92 L455.44,97.98 L456.01,99.38 L456.59,97.41
+		L457.17,98.49 L457.75,100.62 L458.33,103.14 L458.91,104.92 L459.49,103.46 L460.07,102.52 L460.65,99.79 L461.23,100.17
+		L461.81,99.22 L462.39,101.41 L462.96,98.11 L463.54,95.31 L464.12,98.85 L464.70,97.39 L465.28,99.50 L465.86,98.03
+		L466.44,95.50 L467.02,98.55 L467.60,96.87 L468.18,97.45 L468.76,96.32 L469.34,101.72 L469.91,104.58 L470.49,101.78
+		L471.07,98.80 L471.65,97.61 L472.23,98.91 L472.81,97.29 L473.39,95.57 L473.97,96.69 L474.55,97.42 L475.13,95.38
+		L475.71,95.25 L476.29,95.98 L476.86,97.17 L477.44,97.17 L478.02,98.21 L478.60,97.09 L479.18,99.40 L479.76,101.23
+		L480.34,102.55 L480.92,96.57 L481.50,96.86 L482.08,98.39 L482.66,99.98 L483.24,100.82 L483.81,100.22 L484.39,97.80
+		L484.97,95.41 L485.55,97.87 L486.13,96.79 L486.71,97.41 L487.29,96.55 L487.87,99.04 L488.45,94.76 L489.03,94.93
+		L489.61,94.54 L490.19,94.78 L490.76,92.36 L491.34,94.02 L491.92,96.36 L492.50,100.44 L493.08,102.32 L493.66,101.69
+		L494.24,98.27 L494.82,98.45 L495.40,93.14 L495.98,95.96 L496.56,95.29 L497.14,94.34 L497.71,97.26 L498.29,100.13
+		L498.87,96.71 L499.45,98.57 L500.03,102.51 L500.61,102.18 L501.19,95.67 L501.77,92.14 L502.35,89.15 L502.92,94.67
+		L503.51,94.83 L504.09,92.10 L504.66,92.22 L505.24,96.25 L505.82,98.61 L506.40,100.80 L506.98,100.47 L507.56,99.69
+		L508.14,99.19 L508.72,94.65 L509.30,99.98 L509.87,103.41 L510.46,105.84 L511.04,103.43 L511.61,103.56 L512.19,101.43
+		L512.77,101.50 L513.35,101.76 L513.93,100.30 L514.51,95.71 L515.09,95.35 L515.67,98.25 L516.25,94.03 L516.82,98.38
+		L517.41,101.71 L517.99,99.52 L518.56,99.29 L519.14,100.89 L519.72,103.10 L520.30,102.07 L520.88,107.29 L521.46,104.12
+		L522.04,101.50 L522.62,100.39 L523.20,94.46 L523.77,94.23 L524.35,93.07 L524.94,95.51 L525.51,95.95 L526.09,94.17
+		L526.67,91.90 L527.25,93.50 L527.83,93.29 L528.41,93.45 L528.99,98.36 L529.57,97.62 L530.15,97.45 L530.72,97.04
+		L531.30,93.61 L531.89,99.07 L532.46,97.72 L533.04,97.49 L533.62,93.48 L534.20,96.50 L534.78,95.40 L535.36,93.46
+		L535.94,92.44 L536.52,95.04 L537.10,95.01 L537.67,95.34 L538.25,95.19 L538.84,98.99 L539.41,95.98 L539.99,97.47
+		L540.57,98.61 L541.15,100.20 L541.73,101.65 L542.31,95.02 L542.89,94.58 L543.47,99.66 L544.05,101.66 L544.62,101.85
+		L545.20,98.12 L545.78,100.25 L546.36,95.76 L546.94,96.48 L547.52,97.65 L548.10,98.37 L548.68,94.91 L549.26,98.23
+		L549.84,99.65 L550.42,98.48 L551.00,95.32 L551.57,94.77 L552.15,99.80 L552.73,101.05 L553.31,95.55 L553.89,92.40
+		L554.47,98.82 L555.05,100.99 L555.63,100.84 L556.21,99.49 L556.79,97.52 L557.37,99.89 L557.95,99.28 L558.52,100.10
+		L559.10,95.08 L559.68,93.43 L560.26,94.64 L560.84,99.67 L561.42,100.01 L562.00,95.63 L562.58,98.31 L563.16,90.79
+		L563.74,96.09 L564.32,100.50 L564.90,99.73 L565.47,101.71 L566.05,99.65 L566.63,100.53 L567.21,100.16 L567.79,98.88
+		L568.37,94.44 L568.95,98.60 L569.53,94.63 L570.11,96.89 L570.69,92.32 L571.27,95.22 L571.85,98.80 L572.42,97.97
+		L573.00,98.78 L573.58,100.26 L574.16,96.89 L574.74,99.23 L575.32,100.30 L575.90,103.05 L576.48,100.05 L577.06,100.32
+		L577.64,104.58 L578.22,105.41 L578.80,99.39 L579.37,100.01 L579.95,99.22 L580.53,99.32 L581.11,99.04 L581.69,94.85
+		L582.27,98.99 L582.85,101.27 L583.43,100.59 L584.01,100.19 L584.59,101.37 L585.17,99.79 L585.75,98.80 L586.32,99.70
+		L586.90,100.71 L587.48,100.25 L588.06,99.64 L588.64,100.74 L589.22,99.40 L589.80,101.54 L590.38,103.34 L590.96,101.82
+		L591.54,100.69 L592.12,101.14 L592.70,97.25 L593.27,96.42 L593.85,96.67 L594.43,99.13 L595.01,100.13 L595.59,97.13
+		L596.17,98.95 L596.75,94.06 L597.33,94.56 L597.91,95.15 L598.49,96.76 L599.07,102.48 L599.65,101.59 L600.22,102.73
+		L600.80,101.90 L601.38,100.90 L601.96,103.63 L602.54,102.04 L603.12,101.28 L603.70,100.64 L604.28,96.78 L604.86,98.51
+		L605.44,98.39 L606.02,101.28 L606.60,98.05 L607.17,98.67 L607.75,98.02 L608.33,95.90 L608.91,96.78 L609.49,94.38
+		L610.07,98.01 L610.65,96.72 L611.23,98.42 L611.81,100.21 L612.39,102.87 L612.97,102.98 L613.55,96.68 L614.12,99.43
+		L614.70,103.62 L615.28,99.35 L615.86,102.28 L616.44,99.52 L617.02,96.32 L617.60,97.26 L618.18,95.59 L618.76,96.72
+		L619.34,99.46 L619.92,100.08 L620.50,97.93 L621.07,100.36 L621.65,97.54 L622.23,96.05 L622.81,96.68 L623.39,95.96
+		L623.97,100.91 L624.55,99.28 L625.13,96.67 L625.71,101.31 L626.29,99.11 L626.87,97.65 L627.45,101.52 L628.02,104.15
+		L628.60,99.43 L629.18,93.57 L629.76,96.63 L630.34,96.90 L630.92,96.88 L631.50,101.53 L632.08,103.89 L632.66,106.05
+		L633.24,104.97 L633.82,105.15 L634.40,101.96 L634.97,100.84 L635.55,102.01 L636.13,98.18 L636.71,100.23 L637.29,99.11
+		L637.87,100.50 L638.45,96.76 L639.03,101.87 L639.61,96.73 L640.19,95.67 L640.77,98.05 L641.35,100.12 L641.92,101.09
+		L642.50,100.36 L643.08,95.30 L643.66,96.24 L644.24,102.07 L644.82,104.06 L645.40,101.83 L645.98,101.59 L646.56,103.17
+		L647.14,105.86 L647.72,105.68 L648.30,101.45 L648.87,100.86 L649.45,99.02 L650.03,94.80 L650.61,101.26 L651.19,100.29
+		L651.77,100.66 L652.35,99.46 L652.93,99.80 L653.51,98.58 L654.09,102.54 L654.67,101.24 L655.25,102.33 L655.82,101.75
+		L656.40,99.70 L656.98,99.76 L657.56,103.94 L658.14,104.41 L658.72,99.48 L659.30,101.85 L659.88,98.26 L660.46,95.43
+		L661.03,101.50 L661.62,98.22 L662.20,98.82 L662.77,98.72 L663.35,101.74 L663.93,100.92 L664.51,99.55 L665.09,97.12
+		L665.67,95.27 L666.25,98.36 L666.83,100.14 L667.41,101.39 L667.98,104.05 L668.57,98.07 L669.15,92.81 L669.72,93.16
+		L670.30,98.70 L670.88,100.21 L671.46,102.05 L672.04,101.75 L672.62,100.02 L673.20,101.34 L673.78,99.93 L674.36,97.43
+		L674.93,97.70 L675.52,102.11 L676.10,98.94 L676.67,102.79 L677.25,104.10 L677.83,96.51 L678.41,97.26 L678.99,99.18
+		 '/></g>
+	</g>
+	<g id="gnuplot_plot_3" ><title>α = 0.2</title>
+<g fill="none" color="black" stroke="currentColor" stroke-width="1.20" stroke-linecap="butt" stroke-linejoin="miter">
+	<path stroke='rgb(249, 168,  37)'  d='M54.08,314.12 L54.66,315.10 L55.24,309.99 L55.82,307.86 L56.39,322.51 L56.97,308.70 L57.56,312.57 L58.13,311.52
+		L58.71,316.44 L59.29,303.76 L59.87,315.49 L60.45,312.60 L61.03,312.01 L61.61,308.38 L62.19,314.59 L62.77,316.19
+		L63.34,312.09 L63.92,307.49 L64.51,314.18 L65.08,315.63 L65.66,313.99 L66.24,311.41 L66.82,317.37 L67.40,313.95
+		L67.98,311.26 L68.56,312.26 L69.14,306.45 L69.72,316.44 L70.29,316.68 L70.87,315.87 L71.46,315.42 L72.03,316.12
+		L72.61,313.57 L73.19,314.82 L73.77,321.95 L74.35,318.65 L74.93,309.24 L75.51,311.98 L76.09,311.91 L76.67,313.10
+		L77.24,308.86 L77.82,311.89 L78.40,315.57 L78.98,311.76 L79.56,310.88 L80.14,307.20 L80.72,310.81 L81.30,312.76
+		L81.88,308.51 L82.46,307.73 L83.04,312.10 L83.62,316.22 L84.19,313.24 L84.77,313.54 L85.35,313.21 L85.93,307.00
+		L86.51,314.38 L87.09,314.54 L87.67,314.81 L88.25,318.17 L88.83,320.76 L89.41,320.62 L89.99,319.05 L90.57,310.16
+		L91.14,305.14 L91.72,312.43 L92.30,310.50 L92.88,313.73 L93.46,313.16 L94.04,310.70 L94.62,309.05 L95.20,315.18
+		L95.78,308.71 L96.36,316.48 L96.94,314.22 L97.52,313.56 L98.09,307.67 L98.67,317.39 L99.25,317.57 L99.83,308.08
+		L100.41,315.75 L100.99,315.23 L101.57,314.85 L102.15,318.30 L102.73,310.41 L103.31,314.80 L103.89,313.13 L104.47,308.63
+		L105.04,312.41 L105.62,315.78 L106.20,310.72 L106.78,312.58 L107.36,311.27 L107.94,313.13 L108.52,317.08 L109.10,312.59
+		L109.68,313.57 L110.26,311.57 L110.84,315.49 L111.42,309.55 L111.99,311.26 L112.57,314.85 L113.15,315.68 L113.73,311.82
+		L114.31,309.65 L114.89,310.65 L115.47,313.88 L116.05,313.34 L116.63,314.44 L117.21,316.72 L117.79,309.54 L118.37,314.29
+		L118.94,306.93 L119.52,311.41 L120.10,311.17 L120.68,314.02 L121.26,311.12 L121.84,318.75 L122.42,318.86 L123.00,311.82
+		L123.58,316.77 L124.16,312.57 L124.74,316.39 L125.32,314.26 L125.89,311.55 L126.47,312.12 L127.05,311.51 L127.63,315.52
+		L128.21,311.78 L128.79,311.22 L129.37,314.04 L129.95,317.36 L130.53,310.65 L131.11,311.05 L131.69,316.11 L132.27,311.94
+		L132.84,312.66 L133.42,318.77 L134.00,314.80 L134.58,311.91 L135.16,314.19 L135.74,316.12 L136.32,318.87 L136.90,314.15
+		L137.48,315.85 L138.06,314.20 L138.64,314.30 L139.22,311.71 L139.79,316.34 L140.37,318.88 L140.95,315.03 L141.53,312.72
+		L142.11,310.31 L142.69,315.01 L143.27,311.46 L143.85,314.32 L144.43,314.63 L145.01,308.82 L145.59,311.57 L146.17,311.38
+		L146.74,315.36 L147.32,313.39 L147.90,309.16 L148.48,319.49 L149.06,312.66 L149.64,311.23 L150.22,314.59 L150.80,320.22
+		L151.38,319.03 L151.96,315.86 L152.54,316.00 L153.12,316.96 L153.69,310.45 L154.27,307.97 L154.85,319.45 L155.43,315.24
+		L156.01,316.66 L156.59,317.96 L157.17,317.36 L157.75,319.60 L158.33,315.36 L158.91,316.15 L159.49,307.74 L160.07,315.53
+		L160.64,312.59 L161.22,317.57 L161.80,312.84 L162.38,318.60 L162.96,319.63 L163.54,310.94 L164.12,307.08 L164.70,310.56
+		L165.28,313.86 L165.86,314.83 L166.44,314.96 L167.02,318.96 L167.59,313.50 L168.17,306.50 L168.75,316.54 L169.33,310.49
+		L169.91,311.95 L170.49,311.74 L171.07,317.16 L171.65,318.90 L172.23,314.70 L172.81,302.50 L173.39,312.67 L173.97,316.29
+		L174.54,312.06 L175.12,312.45 L175.70,309.26 L176.28,316.56 L176.86,313.38 L177.44,321.77 L178.02,312.02 L178.60,310.40
+		L179.18,311.41 L179.76,311.43 L180.34,313.54 L180.92,316.22 L181.49,318.35 L182.07,312.06 L182.65,317.23 L183.23,315.78
+		L183.81,318.76 L184.39,315.15 L184.97,311.30 L185.55,315.87 L186.13,314.77 L186.71,314.46 L187.29,309.00 L187.87,309.14
+		L188.44,316.63 L189.02,314.32 L189.60,314.28 L190.18,315.12 L190.76,312.98 L191.34,314.86 L191.92,311.69 L192.50,315.67
+		L193.08,308.38 L193.65,316.62 L194.24,310.23 L194.82,319.50 L195.39,315.40 L195.97,314.13 L196.55,311.73 L197.13,307.37
+		L197.71,317.02 L198.29,312.12 L198.87,316.93 L199.45,310.28 L200.03,313.98 L200.60,312.83 L201.19,313.56 L201.77,315.76
+		L202.34,315.56 L202.92,313.72 L203.50,318.55 L204.08,314.90 L204.66,312.72 L205.24,312.30 L205.82,307.06 L206.40,312.99
+		L206.98,316.02 L207.55,318.35 L208.14,307.67 L208.72,316.24 L209.29,318.30 L209.87,310.26 L210.45,315.38 L211.03,308.25
+		L211.61,312.29 L212.19,318.06 L212.77,314.04 L213.35,315.25 L213.93,317.54 L214.50,316.29 L215.08,314.73 L215.67,315.26
+		L216.24,316.20 L216.82,312.53 L217.40,317.09 L217.98,310.64 L218.56,318.17 L219.14,309.57 L219.72,320.86 L220.30,316.86
+		L220.88,311.79 L221.45,317.32 L222.03,307.57 L222.62,315.15 L223.19,312.03 L223.77,316.10 L224.35,312.58 L224.93,313.78
+		L225.51,319.52 L226.09,316.38 L226.67,311.39 L227.25,312.11 L227.83,104.57 L228.40,93.60 L228.98,99.81 L229.57,101.29
+		L230.14,96.90 L230.72,97.81 L231.30,101.85 L231.88,98.32 L232.46,97.95 L233.04,95.41 L233.62,105.22 L234.20,99.05
+		L234.78,100.53 L235.35,100.94 L235.93,98.09 L236.51,102.32 L237.09,103.84 L237.67,94.97 L238.25,104.43 L238.83,97.09
+		L239.41,102.96 L239.99,97.38 L240.57,101.63 L241.15,104.64 L241.73,90.40 L242.30,93.48 L242.88,98.51 L243.46,104.63
+		L244.04,106.27 L244.62,107.32 L245.20,93.27 L245.78,92.51 L246.36,101.92 L246.94,97.22 L247.52,96.07 L248.10,94.18
+		L248.68,98.29 L249.25,97.99 L249.83,99.68 L250.41,97.41 L250.99,108.77 L251.57,95.48 L252.15,105.44 L252.73,101.66
+		L253.31,99.31 L253.89,100.84 L254.47,102.17 L255.05,101.80 L255.63,104.00 L256.20,107.59 L256.78,97.26 L257.36,48.55
+		L257.94,62.40 L258.52,48.06 L259.10,54.07 L259.68,54.07 L260.26,54.07 L260.84,54.07 L261.42,54.07 L262.00,102.64
+		L262.58,94.17 L263.15,95.82 L263.73,94.14 L264.31,103.58 L264.89,95.74 L265.47,96.29 L266.05,102.91 L266.63,104.72
+		L267.21,98.42 L267.79,98.78 L268.37,103.00 L268.95,100.02 L269.53,101.23 L270.10,94.04 L270.68,103.16 L271.26,92.42
+		L271.84,96.67 L272.42,96.31 L273.00,98.58 L273.58,97.07 L274.16,101.73 L274.74,98.48 L275.32,101.68 L275.90,102.56
+		L276.48,100.61 L277.05,102.91 L277.63,104.45 L278.21,98.86 L278.79,100.69 L279.37,106.52 L279.95,93.31 L280.53,100.08
+		L281.11,96.31 L281.69,97.56 L282.27,100.19 L282.85,103.92 L283.43,102.30 L284.00,103.76 L284.58,98.03 L285.16,95.93
+		L285.74,103.11 L286.32,98.79 L286.90,96.51 L287.48,100.46 L288.06,97.18 L288.64,94.05 L289.22,98.17 L289.80,96.19
+		L290.38,105.58 L290.95,104.98 L291.53,100.89 L292.11,99.82 L292.69,92.50 L293.27,99.61 L293.85,100.56 L294.43,98.25
+		L295.01,100.23 L295.59,93.56 L296.17,97.71 L296.75,97.43 L297.33,102.26 L297.90,103.15 L298.48,101.87 L299.06,93.98
+		L299.64,99.79 L300.22,99.42 L300.80,95.96 L301.38,100.53 L301.96,93.14 L302.54,102.17 L303.12,91.62 L303.70,102.42
+		L304.28,102.05 L304.85,93.85 L305.43,97.22 L306.01,101.87 L306.59,99.93 L307.17,99.22 L307.75,100.49 L308.33,94.94
+		L308.91,98.68 L309.49,104.63 L310.07,93.94 L310.65,99.80 L311.23,101.90 L311.80,100.48 L312.38,102.01 L312.96,101.14
+		L313.54,103.69 L314.12,96.52 L314.70,98.22 L315.28,97.96 L315.86,97.13 L316.44,97.29 L317.02,98.71 L317.60,100.42
+		L318.18,100.34 L318.75,97.61 L319.33,94.74 L319.91,94.31 L320.49,101.39 L321.07,97.27 L321.65,100.81 L322.23,104.14
+		L322.81,100.35 L323.39,99.46 L323.97,94.67 L324.55,100.69 L325.13,99.11 L325.70,103.59 L326.28,99.90 L326.86,95.57
+		L327.44,99.06 L328.02,93.04 L328.60,97.44 L329.18,107.35 L329.76,105.06 L330.34,102.24 L330.92,101.20 L331.50,103.20
+		L332.08,96.24 L332.65,101.28 L333.23,101.55 L333.81,99.48 L334.39,98.60 L334.97,100.34 L335.55,97.03 L336.13,97.51
+		L336.71,101.56 L337.29,97.18 L337.87,104.03 L338.45,100.46 L339.03,103.41 L339.60,100.71 L340.18,99.67 L340.76,97.84
+		L341.34,100.72 L341.92,101.58 L342.50,103.75 L343.08,105.74 L343.66,102.33 L344.24,101.65 L344.82,92.37 L345.40,100.07
+		L345.98,97.86 L346.55,94.00 L347.13,103.32 L347.71,98.03 L348.29,102.41 L348.87,95.02 L349.45,103.61 L350.03,101.16
+		L350.61,103.54 L351.19,103.49 L351.76,98.56 L352.35,101.89 L352.93,103.60 L353.50,104.63 L354.08,98.12 L354.66,101.58
+		L355.24,95.66 L355.82,102.34 L356.40,97.49 L356.98,103.96 L357.56,104.23 L358.14,101.07 L358.71,96.36 L359.30,99.54
+		L359.88,95.90 L360.45,104.14 L361.03,97.17 L361.61,100.08 L362.19,95.88 L362.77,98.95 L363.35,100.45 L363.93,97.63
+		L364.51,93.15 L365.09,96.23 L365.66,96.79 L366.25,100.63 L366.83,96.32 L367.40,98.84 L367.98,98.18 L368.56,93.55
+		L369.14,100.00 L369.72,97.37 L370.30,99.55 L370.88,100.83 L371.46,97.42 L372.04,100.38 L372.61,98.82 L373.19,103.47
+		L373.78,95.73 L374.35,101.04 L374.93,96.08 L375.51,109.90 L376.09,99.38 L376.67,101.14 L377.25,92.75 L377.83,99.36
+		L378.41,97.38 L378.99,97.38 L379.56,96.55 L380.14,94.05 L380.73,92.78 L381.30,103.20 L381.88,102.76 L382.46,96.53
+		L383.04,98.01 L383.62,97.96 L384.20,98.86 L384.78,102.08 L385.36,101.79 L385.94,105.01 L386.51,92.94 L387.09,99.76
+		L387.67,93.20 L388.25,104.94 L388.83,105.20 L389.41,100.06 L389.99,100.76 L390.57,101.19 L391.15,95.09 L391.73,95.39
+		L392.31,102.40 L392.89,99.29 L393.46,88.84 L394.04,98.76 L394.62,101.04 L395.20,99.80 L395.78,92.65 L396.36,98.66
+		L396.94,99.12 L397.52,98.07 L398.10,93.34 L398.68,92.12 L399.26,99.75 L399.84,99.89 L400.41,99.98 L400.99,97.85
+		L401.57,95.35 L402.15,98.32 L402.73,100.09 L403.31,98.76 L403.89,96.47 L404.47,105.18 L405.05,102.31 L405.63,104.47
+		L406.21,101.08 L406.79,100.35 L407.36,101.87 L407.94,93.10 L408.52,102.32 L409.10,98.81 L409.68,96.68 L410.26,101.15
+		L410.84,105.96 L411.42,99.03 L412.00,100.85 L412.58,101.48 L413.16,103.98 L413.74,103.29 L414.31,101.29 L414.89,101.69
+		L415.47,96.18 L416.05,99.65 L416.63,96.23 L417.21,104.63 L417.79,100.80 L418.37,99.60 L418.95,101.21 L419.53,103.38
+		L420.11,102.46 L420.69,97.05 L421.26,104.42 L421.84,97.70 L422.42,96.79 L423.00,100.88 L423.58,96.55 L424.16,94.43
+		L424.74,103.25 L425.32,101.35 L425.90,94.56 L426.48,102.32 L427.06,99.56 L427.64,96.61 L428.21,89.05 L428.79,103.65
+		L429.37,106.21 L429.95,104.83 L430.53,101.09 L431.11,98.31 L431.69,94.06 L432.27,96.81 L432.85,98.12 L433.43,92.45
+		L434.01,91.99 L434.59,96.91 L435.16,100.43 L435.74,99.24 L436.32,98.69 L436.90,98.20 L437.48,99.06 L438.06,98.53
+		L438.64,104.90 L439.22,94.56 L439.80,99.26 L440.38,103.09 L440.96,91.90 L441.54,95.17 L442.11,103.07 L442.69,95.98
+		L443.27,99.52 L443.85,93.67 L444.43,99.61 L445.01,99.27 L445.59,95.82 L446.17,99.55 L446.75,93.99 L447.33,98.36
+		L447.91,98.74 L448.49,99.25 L449.06,97.66 L449.64,105.07 L450.22,103.05 L450.80,103.62 L451.38,100.68 L451.96,101.19
+		L452.54,98.46 L453.12,101.49 L453.70,101.87 L454.28,102.90 L454.86,96.40 L455.44,101.31 L456.01,97.57 L456.59,99.58
+		L457.17,95.95 L457.75,102.22 L458.33,99.99 L458.91,96.23 L459.49,96.91 L460.07,101.48 L460.65,96.50 L461.23,97.37
+		L461.81,103.27 L462.39,100.27 L462.96,100.49 L463.54,95.21 L464.12,98.91 L464.70,101.86 L465.28,102.82 L465.86,53.67
+		L466.44,55.20 L467.02,42.24 L467.60,47.77 L468.18,47.77 L468.76,47.77 L469.34,47.77 L469.91,47.77 L470.49,96.09
+		L471.07,100.58 L471.65,103.05 L472.23,102.07 L472.81,95.52 L473.39,100.63 L473.97,102.83 L474.55,100.28 L475.13,94.63
+		L475.71,99.34 L476.29,99.47 L476.86,97.44 L477.44,101.40 L478.02,99.96 L478.60,101.98 L479.18,105.98 L479.76,96.89
+		L480.34,99.80 L480.92,94.31 L481.50,93.32 L482.08,101.89 L482.66,102.02 L483.24,99.88 L483.81,97.98 L484.39,90.04
+		L484.97,99.14 L485.55,102.35 L486.13,101.21 L486.71,99.85 L487.29,94.98 L487.87,102.93 L488.45,93.31 L489.03,91.82
+		L489.61,105.02 L490.19,95.33 L490.76,96.25 L491.34,96.60 L491.92,93.77 L492.50,98.15 L493.08,97.47 L493.66,93.54
+		L494.24,98.59 L494.82,97.45 L495.40,99.00 L495.98,97.82 L496.56,100.41 L497.14,93.31 L497.71,97.58 L498.29,88.65
+		L498.87,98.15 L499.45,99.93 L500.03,96.30 L500.61,102.00 L501.19,96.36 L501.77,99.29 L502.35,97.03 L502.92,101.37
+		L503.51,100.71 L504.09,100.60 L504.66,91.14 L505.24,94.80 L505.82,94.78 L506.40,101.10 L506.98,98.82 L507.56,100.29
+		L508.14,98.79 L508.72,97.85 L509.30,100.22 L509.87,100.02 L510.46,100.84 L511.04,100.04 L511.61,103.75 L512.19,97.98
+		L512.77,100.44 L513.35,95.29 L513.93,94.23 L514.51,101.71 L515.09,100.76 L515.67,100.84 L516.25,97.05 L516.82,93.82
+		L517.41,110.25 L517.99,104.07 L518.56,101.11 L519.14,95.56 L519.72,99.86 L520.30,102.96 L520.88,97.38 L521.46,104.22
+		L522.04,101.37 L522.62,96.65 L523.20,99.72 L523.77,96.52 L524.35,99.68 L524.94,100.51 L525.51,85.78 L526.09,103.44
+		L526.67,98.33 L527.25,91.95 L527.83,97.29 L528.41,96.85 L528.99,103.52 L529.57,95.74 L530.15,101.72 L530.72,96.94
+		L531.30,101.05 L531.89,103.10 L532.46,99.29 L533.04,97.08 L533.62,103.19 L534.20,93.87 L534.78,100.33 L535.36,95.27
+		L535.94,95.86 L536.52,100.89 L537.10,99.43 L537.67,103.67 L538.25,100.16 L538.84,98.45 L539.41,96.30 L539.99,99.83
+		L540.57,99.09 L541.15,97.81 L541.73,102.76 L542.31,101.46 L542.89,101.61 L543.47,105.09 L544.05,101.41 L544.62,101.52
+		L545.20,101.03 L545.78,102.13 L546.36,104.62 L546.94,100.89 L547.52,102.07 L548.10,104.71 L548.68,97.05 L549.26,94.35
+		L549.84,101.01 L550.42,101.26 L551.00,102.84 L551.57,99.39 L552.15,101.47 L552.73,100.32 L553.31,101.90 L553.89,93.64
+		L554.47,99.05 L555.05,105.19 L555.63,99.39 L556.21,96.96 L556.79,101.25 L557.37,100.05 L557.95,106.11 L558.52,99.08
+		L559.10,97.48 L559.68,95.00 L560.26,98.24 L560.84,99.26 L561.42,96.75 L562.00,89.49 L562.58,103.02 L563.16,88.06
+		L563.74,104.26 L564.32,97.08 L564.90,93.09 L565.47,94.56 L566.05,90.83 L566.63,103.54 L567.21,95.46 L567.79,96.23
+		L568.37,93.45 L568.95,96.34 L569.53,100.74 L570.11,97.24 L570.69,95.17 L571.27,92.72 L571.85,94.09 L572.42,97.07
+		L573.00,106.28 L573.58,99.94 L574.16,97.69 L574.74,97.65 L575.32,93.55 L575.90,103.43 L576.48,101.50 L577.06,99.23
+		L577.64,92.47 L578.22,96.32 L578.80,95.03 L579.37,93.41 L579.95,101.11 L580.53,101.17 L581.11,99.30 L581.69,98.96
+		L582.27,100.97 L582.85,104.74 L583.43,103.29 L584.01,100.76 L584.59,103.05 L585.17,100.40 L585.75,98.80 L586.32,101.27
+		L586.90,94.43 L587.48,100.00 L588.06,96.78 L588.64,103.63 L589.22,90.00 L589.80,97.97 L590.38,103.67 L590.96,98.01
+		L591.54,100.09 L592.12,105.02 L592.70,90.13 L593.27,104.85 L593.85,98.99 L594.43,100.26 L595.01,101.66 L595.59,97.99
+		L596.17,103.10 L596.75,95.28 L597.33,98.20 L597.91,98.82 L598.49,94.11 L599.07,100.10 L599.65,94.54 L600.22,99.73
+		L600.80,101.13 L601.38,103.57 L601.96,97.60 L602.54,101.41 L603.12,102.27 L603.70,94.89 L604.28,102.85 L604.86,102.23
+		L605.44,95.95 L606.02,102.02 L606.60,103.97 L607.17,97.32 L607.75,104.01 L608.33,99.61 L608.91,97.90 L609.49,92.24
+		L610.07,101.43 L610.65,99.81 L611.23,99.55 L611.81,103.06 L612.39,106.17 L612.97,106.65 L613.55,91.75 L614.12,97.48
+		L614.70,96.49 L615.28,100.62 L615.86,97.91 L616.44,104.40 L617.02,95.04 L617.60,97.76 L618.18,94.47 L618.76,103.90
+		L619.34,102.96 L619.92,96.89 L620.50,99.54 L621.07,102.33 L621.65,98.01 L622.23,99.42 L622.81,100.96 L623.39,93.78
+		L623.97,92.96 L624.55,104.29 L625.13,91.87 L625.71,99.01 L626.29,98.46 L626.87,95.58 L627.45,90.88 L628.02,98.69
+		L628.60,103.89 L629.18,99.40 L629.76,100.61 L630.34,103.38 L630.92,100.32 L631.50,94.23 L632.08,103.21 L632.66,100.54
+		L633.24,96.24 L633.82,98.32 L634.40,105.91 L634.97,99.61 L635.55,104.38 L636.13,95.30 L636.71,95.38 L637.29,98.51
+		L637.87,97.24 L638.45,97.42 L639.03,104.64 L639.61,97.59 L640.19,100.93 L640.77,99.43 L641.35,107.24 L641.92,100.26
+		L642.50,97.63 L643.08,93.35 L643.66,98.94 L644.24,97.64 L644.82,99.39 L645.40,95.73 L645.98,99.72 L646.56,101.27
+		L647.14,92.27 L647.72,104.18 L648.30,97.30 L648.87,100.20 L649.45,95.77 L650.03,101.93 L650.61,101.65 L651.19,102.13
+		L651.77,98.79 L652.35,99.62 L652.93,102.85 L653.51,99.14 L654.09,101.54 L654.67,97.92 L655.25,98.09 L655.82,95.17
+		L656.40,104.05 L656.98,101.59 L657.56,101.17 L658.14,94.98 L658.72,97.47 L659.30,102.73 L659.88,105.86 L660.46,104.80
+		L661.03,97.13 L661.62,95.12 L662.20,102.40 L662.77,100.47 L663.35,93.50 L663.93,103.41 L664.51,95.73 L665.09,94.88
+		L665.67,100.55 L666.25,103.65 L666.83,107.37 L667.41,107.27 L667.98,96.29 L668.57,102.75 L669.15,97.61 L669.72,94.92
+		L670.30,99.73 L670.88,100.18 L671.46,108.05 L672.04,99.17 L672.62,95.34 L673.20,98.36 L673.78,99.91 L674.36,40.96
+		L674.93,41.23 L675.52,61.45 L676.10,59.14 L676.67,59.14 L677.25,59.14 L677.83,59.14 L678.41,59.14 L678.99,97.88
+		 '/></g>
+	</g>
+	<g id="gnuplot_plot_4" ><title>α = 0.3</title>
+<g fill="none" color="white" stroke="rgb(249, 168,  37)" stroke-width="1.60" stroke-linecap="butt" stroke-linejoin="miter">
+</g>
+<g fill="none" color="black" stroke="currentColor" stroke-width="1.60" stroke-linecap="butt" stroke-linejoin="miter">
+	<path stroke='rgb(198,  40,  40)'  d='M54.08,314.68 L54.66,315.40 L55.24,309.62 L55.82,307.19 L56.39,323.74 L56.97,308.75 L57.56,312.44 L58.13,311.23
+		L58.71,314.88 L59.29,303.61 L59.87,318.55 L60.45,312.97 L61.03,312.46 L61.61,308.69 L62.19,317.45 L62.77,315.77
+		L63.34,313.31 L63.92,306.83 L64.51,314.80 L65.08,315.51 L65.66,311.50 L66.24,312.79 L66.82,317.92 L67.40,314.08
+		L67.98,308.72 L68.56,313.23 L69.14,306.48 L69.72,316.63 L70.29,311.81 L70.87,314.28 L71.46,315.56 L72.03,317.40
+		L72.61,315.16 L73.19,313.60 L73.77,322.68 L74.35,318.21 L74.93,309.24 L75.51,312.23 L76.09,313.62 L76.67,312.89
+		L77.24,308.52 L77.82,311.76 L78.40,315.57 L78.98,311.80 L79.56,311.25 L80.14,307.20 L80.72,310.66 L81.30,314.73
+		L81.88,308.23 L82.46,307.82 L83.04,312.00 L83.62,316.36 L84.19,312.68 L84.77,313.41 L85.35,315.06 L85.93,307.25
+		L86.51,314.63 L87.09,313.44 L87.67,316.02 L88.25,319.10 L88.83,320.19 L89.41,320.11 L89.99,317.93 L90.57,308.44
+		L91.14,304.65 L91.72,314.79 L92.30,310.26 L92.88,313.92 L93.46,314.35 L94.04,308.48 L94.62,307.35 L95.20,316.60
+		L95.78,307.90 L96.36,315.40 L96.94,314.82 L97.52,314.13 L98.09,308.27 L98.67,316.70 L99.25,319.46 L99.83,306.81
+		L100.41,315.00 L100.99,315.46 L101.57,313.91 L102.15,319.09 L102.73,308.34 L103.31,314.22 L103.89,313.05 L104.47,310.83
+		L105.04,311.42 L105.62,317.11 L106.20,309.65 L106.78,311.93 L107.36,311.47 L107.94,314.85 L108.52,319.34 L109.10,313.12
+		L109.68,313.60 L110.26,312.36 L110.84,313.55 L111.42,313.17 L111.99,312.54 L112.57,314.65 L113.15,315.21 L113.73,310.51
+		L114.31,308.31 L114.89,311.62 L115.47,314.51 L116.05,313.42 L116.63,313.95 L117.21,316.72 L117.79,308.32 L118.37,312.01
+		L118.94,306.73 L119.52,312.87 L120.10,312.07 L120.68,316.72 L121.26,310.47 L121.84,316.20 L122.42,318.19 L123.00,309.53
+		L123.58,317.52 L124.16,312.48 L124.74,317.91 L125.32,315.75 L125.89,310.84 L126.47,312.03 L127.05,311.51 L127.63,316.67
+		L128.21,313.32 L128.79,310.20 L129.37,313.81 L129.95,316.50 L130.53,311.87 L131.11,311.39 L131.69,316.08 L132.27,310.82
+		L132.84,311.97 L133.42,319.44 L134.00,313.32 L134.58,312.79 L135.16,312.41 L135.74,315.98 L136.32,320.09 L136.90,313.20
+		L137.48,316.61 L138.06,308.66 L138.64,314.81 L139.22,311.77 L139.79,316.29 L140.37,316.85 L140.95,315.37 L141.53,309.19
+		L142.11,309.98 L142.69,315.44 L143.27,309.28 L143.85,315.51 L144.43,315.74 L145.01,308.77 L145.59,312.69 L146.17,311.15
+		L146.74,316.46 L147.32,313.38 L147.90,308.31 L148.48,319.37 L149.06,312.16 L149.64,310.63 L150.22,314.35 L150.80,320.32
+		L151.38,320.02 L151.96,316.70 L152.54,315.35 L153.12,318.73 L153.69,310.15 L154.27,308.28 L154.85,321.17 L155.43,315.36
+		L156.01,312.75 L156.59,318.03 L157.17,318.41 L157.75,320.66 L158.33,314.19 L158.91,314.48 L159.49,310.97 L160.07,317.18
+		L160.64,312.60 L161.22,316.39 L161.80,312.09 L162.38,319.04 L162.96,316.73 L163.54,310.28 L164.12,308.52 L164.70,312.78
+		L165.28,314.02 L165.86,314.08 L166.44,314.70 L167.02,319.62 L167.59,314.41 L168.17,305.60 L168.75,316.71 L169.33,311.41
+		L169.91,312.69 L170.49,312.19 L171.07,317.72 L171.65,315.01 L172.23,313.78 L172.81,303.16 L173.39,313.74 L173.97,313.71
+		L174.54,313.33 L175.12,311.02 L175.70,310.11 L176.28,317.50 L176.86,313.79 L177.44,321.47 L178.02,311.71 L178.60,307.31
+		L179.18,312.02 L179.76,311.47 L180.34,314.94 L180.92,317.27 L181.49,317.67 L182.07,312.06 L182.65,316.25 L183.23,315.78
+		L183.81,319.24 L184.39,315.54 L184.97,311.60 L185.55,316.18 L186.13,315.98 L186.71,313.42 L187.29,307.61 L187.87,310.17
+		L188.44,316.99 L189.02,315.08 L189.60,266.23 L190.18,270.46 L190.76,272.52 L191.34,272.52 L191.92,272.52 L192.50,272.52
+		L193.08,272.52 L193.65,272.52 L194.24,272.52 L194.82,272.52 L195.39,272.52 L195.97,272.52 L196.55,272.52 L197.13,272.52
+		L197.71,272.52 L198.29,272.52 L198.87,272.52 L199.45,272.52 L200.03,272.52 L200.60,272.52 L201.19,272.52 L201.77,272.52
+		L202.34,272.52 L202.92,272.52 L203.50,272.52 L204.08,272.52 L204.66,272.52 L205.24,272.52 L205.82,272.52 L206.40,272.52
+		L206.98,272.52 L207.55,272.52 L208.14,272.52 L208.72,272.52 L209.29,272.52 L209.87,272.52 L210.45,272.52 L211.03,272.52
+		L211.61,272.52 L212.19,272.52 L212.77,272.52 L213.35,272.52 L213.93,272.52 L214.50,272.52 L215.08,272.52 L215.67,272.52
+		L216.24,272.52 L216.82,272.52 L217.40,272.52 L217.98,272.52 L218.56,272.52 L219.14,272.52 L219.72,272.52 L220.30,272.52
+		L220.88,272.52 L221.45,272.52 L222.03,272.52 L222.62,272.52 L223.19,272.52 L223.77,272.52 L224.35,272.52 L224.93,272.52
+		L225.51,272.52 L226.09,272.52 L226.67,272.52 L227.25,272.52 L227.83,272.52 L228.40,272.52 L228.98,272.52 L229.57,272.52
+		L230.14,272.52 L230.72,272.52 L231.30,272.52 L231.88,272.52 L232.46,272.52 L233.04,272.52 L233.62,272.52 L234.20,272.52
+		L234.78,272.52 L235.35,272.52 L235.93,272.52 L236.51,272.52 L237.09,272.52 L237.67,272.52 L238.25,272.52 L238.83,272.52
+		L239.41,272.52 L239.99,272.52 L240.57,272.52 L241.15,272.52 L241.73,272.52 L242.30,272.52 L242.88,272.52 L243.46,272.52
+		L244.04,272.52 L244.62,272.52 L245.20,272.52 L245.78,272.52 L246.36,272.52 L246.94,272.52 L247.52,272.52 L248.10,272.52
+		L248.68,272.52 L249.25,272.52 L249.83,272.52 L250.41,272.52 L250.99,272.52 L251.57,272.52 L252.15,272.52 L252.73,272.52
+		L253.31,272.52 L253.89,272.52 L254.47,272.52 L255.05,272.52 L255.63,272.52 L256.20,272.52 L256.78,272.52 L257.36,272.52
+		L257.94,272.52 L258.52,272.52 L259.10,272.52 L259.68,272.52 L260.26,272.52 L260.84,272.52 L261.42,272.52 M262.58,97.07
+		L263.15,95.43 L263.73,93.50 L264.31,105.66 L264.89,95.62 L265.47,96.23 L266.05,103.78 L266.63,105.96 L267.21,98.60
+		L267.79,97.02 L268.37,103.86 L268.95,100.45 L269.53,100.44 L270.10,94.15 L270.68,105.99 L271.26,92.43 L271.84,98.33
+		L272.42,97.17 L273.00,99.54 L273.58,97.07 L274.16,102.28 L274.74,100.51 L275.32,102.27 L275.90,103.28 L276.48,102.21
+		L277.05,103.96 L277.63,105.54 L278.21,98.95 L278.79,100.74 L279.37,106.47 L279.95,93.06 L280.53,100.10 L281.11,97.28
+		L281.69,96.33 L282.27,99.61 L282.85,104.68 L283.43,103.80 L284.00,103.46 L284.58,98.54 L285.16,96.34 L285.74,101.55
+		L286.32,96.76 L286.90,97.96 L287.48,101.17 L288.06,97.16 L288.64,94.26 L289.22,98.72 L289.80,96.81 L290.38,106.98
+		L290.95,105.58 L291.53,101.92 L292.11,99.93 L292.69,91.24 L293.27,99.49 L293.85,102.06 L294.43,95.80 L295.01,99.43
+		L295.59,94.32 L296.17,98.24 L296.75,95.86 L297.33,104.30 L297.90,103.15 L298.48,100.87 L299.06,95.07 L299.64,100.53
+		L300.22,100.49 L300.80,94.91 L301.38,99.76 L301.96,92.37 L302.54,103.49 L303.12,90.44 L303.70,106.12 L304.28,103.91
+		L304.85,93.84 L305.43,96.89 L306.01,103.57 L306.59,101.89 L307.17,98.84 L307.75,99.28 L308.33,94.88 L308.91,97.70
+		L309.49,104.15 L310.07,93.94 L310.65,100.63 L311.23,100.39 L311.80,100.62 L312.38,102.12 L312.96,100.44 L313.54,100.69
+		L314.12,96.44 L314.70,98.39 L315.28,99.15 L315.86,93.91 L316.44,97.11 L317.02,98.20 L317.60,100.70 L318.18,101.40
+		L318.75,97.17 L319.33,95.64 L319.91,95.49 L320.49,99.41 L321.07,96.74 L321.65,100.81 L322.23,102.32 L322.81,98.40
+		L323.39,95.42 L323.97,95.09 L324.55,100.40 L325.13,97.64 L325.70,104.80 L326.28,98.87 L326.86,96.06 L327.44,98.76
+		L328.02,91.88 L328.60,99.48 L329.18,105.80 L329.76,105.06 L330.34,102.11 L330.92,102.38 L331.50,103.31 L332.08,94.57
+		L332.65,100.24 L333.23,101.30 L333.81,99.82 L334.39,99.19 L334.97,100.72 L335.55,98.28 L336.13,97.51 L336.71,103.03
+		L337.29,95.40 L337.87,104.41 L338.45,100.43 L339.03,104.30 L339.60,100.17 L340.18,98.60 L340.76,97.99 L341.34,100.30
+		L341.92,100.49 L342.50,101.69 L343.08,105.54 L343.66,104.01 L344.24,101.65 L344.82,90.28 L345.40,100.96 L345.98,95.71
+		L346.55,93.00 L347.13,103.66 L347.71,98.07 L348.29,103.24 L348.87,93.67 L349.45,103.54 L350.03,102.40 L350.61,104.64
+		L351.19,104.22 L351.76,98.56 L352.35,102.22 L352.93,105.74 L353.50,106.20 L354.08,97.94 L354.66,101.33 L355.24,95.29
+		L355.82,103.81 L356.40,94.10 L356.98,106.77 L357.56,103.45 L358.14,102.85 L358.71,96.06 L359.30,101.12 L359.88,95.03
+		L360.45,106.06 L361.03,97.71 L361.61,100.04 L362.19,96.49 L362.77,100.29 L363.35,101.51 L363.93,98.01 L364.51,94.63
+		L365.09,97.31 L365.66,96.48 L366.25,103.16 L366.83,97.67 L367.40,97.53 L367.98,97.88 L368.56,93.55 L369.14,100.12
+		L369.72,99.39 L370.30,99.34 L370.88,100.67 L371.46,98.41 L372.04,101.37 L372.61,100.08 L373.19,104.09 L373.78,96.78
+		L374.35,101.16 L374.93,94.92 L375.51,110.44 L376.09,96.14 L376.67,102.18 L377.25,93.68 L377.83,98.27 L378.41,97.23
+		L378.99,97.92 L379.56,96.66 L380.14,93.57 L380.73,89.98 L381.30,104.85 L381.88,104.28 L382.46,97.53 L383.04,98.62
+		L383.62,98.31 L384.20,98.38 L384.78,100.36 L385.36,101.92 L385.94,105.07 L386.51,93.46 L387.09,99.81 L387.67,93.42
+		L388.25,106.73 L388.83,104.15 L389.41,95.36 L389.99,102.11 L390.57,100.28 L391.15,95.42 L391.73,95.48 L392.31,102.31
+		L392.89,99.84 L393.46,88.07 L394.04,98.50 L394.62,101.86 L395.20,100.31 L395.78,94.50 L396.36,98.51 L396.94,98.39
+		L397.52,97.57 L398.10,34.81 L398.68,51.05 L399.26,44.96 L399.84,44.96 L400.41,44.96 L400.99,44.96 L401.57,44.96
+		L402.15,44.96 L402.73,44.96 L403.31,44.96 L403.89,44.96 L404.47,44.96 L405.05,44.96 L405.63,44.96 L406.21,44.96
+		L406.79,44.96 L407.36,44.96 L407.94,44.96 L408.52,44.96 L409.10,44.96 L409.68,44.96 L410.26,44.96 L410.84,44.96
+		L411.42,44.96 L412.00,44.96 L412.58,44.96 L413.16,44.96 L413.74,44.96 L414.31,44.96 L414.89,44.96 L415.47,44.96
+		L416.05,44.96 L416.63,44.96 L417.21,44.96 L417.79,44.96 L418.37,44.96 L418.95,44.96 L419.53,44.96 L420.11,44.96
+		L420.69,44.96 L421.26,44.96 L421.84,44.96 L422.42,44.96 L423.00,44.96 L423.58,44.96 L424.16,44.96 L424.74,44.96
+		L425.32,44.96 L425.90,44.96 L426.48,44.96 L427.06,44.96 L427.64,44.96 L428.21,44.96 L428.79,44.96 L429.37,44.96
+		L429.95,44.96 L430.53,44.96 L431.11,44.96 L431.69,44.96 L432.27,44.96 L432.85,44.96 L433.43,44.96 L434.01,44.96
+		L434.59,44.96 L435.16,44.96 L435.74,44.96 L436.32,44.96 L436.90,44.96 L437.48,44.96 L438.06,44.96 L438.64,44.96
+		L439.22,44.96 L439.80,44.96 L440.38,44.96 L440.96,44.96 L441.54,44.96 L442.11,44.96 L442.69,44.96 L443.27,44.96
+		L443.85,44.96 L444.43,44.96 L445.01,44.96 L445.59,44.96 L446.17,44.96 L446.75,44.96 L447.33,44.96 L447.91,44.96
+		L448.49,44.96 L449.06,44.96 L449.64,44.96 L450.22,44.96 L450.80,44.96 L451.38,44.96 L451.96,44.96 L452.54,44.96
+		L453.12,44.96 L453.70,44.96 L454.28,44.96 L454.86,44.96 L455.44,44.96 L456.01,44.96 L456.59,44.96 L457.17,44.96
+		L457.75,44.96 L458.33,44.96 L458.91,44.96 L459.49,44.96 L460.07,44.96 L460.65,44.96 L461.23,44.96 L461.81,44.96
+		L462.39,44.96 L462.96,44.96 L463.54,44.96 L464.12,44.96 L464.70,44.96 L465.28,44.96 L465.86,44.96 L466.44,44.96
+		L467.02,44.96 L467.60,44.96 L468.18,44.96 L468.76,44.96 L469.34,44.96 L469.91,44.96  '/>	<path stroke='rgb(198,  40,  40)'  d='M471.07,99.67 L471.65,101.30 L472.23,101.96 L472.81,94.17 L473.39,98.85 L473.97,101.35 L474.55,99.50 L475.13,97.54
+		L475.71,95.04 L476.29,101.79 L476.86,97.83 L477.44,101.36 L478.02,99.19 L478.60,101.35 L479.18,105.34 L479.76,96.01
+		L480.34,98.06 L480.92,92.02 L481.50,93.44 L482.08,100.58 L482.66,105.09 L483.24,99.45 L483.81,98.26 L484.39,90.64
+		L484.97,99.65 L485.55,102.76 L486.13,101.74 L486.71,99.01 L487.29,94.67 L487.87,103.70 L488.45,92.65 L489.03,91.80
+		L489.61,104.06 L490.19,97.60 L490.76,96.63 L491.34,96.89 L491.92,90.30 L492.50,98.39 L493.08,97.24 L493.66,91.64
+		L494.24,99.84 L494.82,97.31 L495.40,99.46 L495.98,97.22 L496.56,100.50 L497.14,89.72 L497.71,94.50 L498.29,89.35
+		L498.87,99.82 L499.45,98.45 L500.03,95.62 L500.61,99.99 L501.19,95.64 L501.77,100.07 L502.35,95.69 L502.92,101.37
+		L503.51,102.26 L504.09,99.97 L504.66,89.10 L505.24,96.66 L505.82,92.85 L506.40,100.91 L506.98,99.28 L507.56,101.29
+		L508.14,96.50 L508.72,98.60 L509.30,100.45 L509.87,101.23 L510.46,100.84 L511.04,101.35 L511.61,102.65 L512.19,97.20
+		L512.77,99.98 L513.35,95.27 L513.93,94.44 L514.51,99.86 L515.09,100.83 L515.67,101.09 L516.25,98.22 L516.82,92.76
+		L517.41,111.70 L517.99,105.50 L518.56,100.60 L519.14,91.65 L519.72,99.86 L520.30,102.84 L520.88,96.21 L521.46,105.91
+		L522.04,102.25 L522.62,99.05 L523.20,92.73 L523.77,96.01 L524.35,100.82 L524.94,99.90 L525.51,82.66 L526.09,104.63
+		L526.67,98.84 L527.25,90.26 L527.83,98.43 L528.41,93.61 L528.99,103.83 L529.57,97.29 L530.15,102.60 L530.72,97.05
+		L531.30,103.30 L531.89,102.94 L532.46,98.33 L533.04,97.46 L533.62,102.47 L534.20,92.11 L534.78,99.89 L535.36,95.92
+		L535.94,96.79 L536.52,103.99 L537.10,99.31 L537.67,104.75 L538.25,99.28 L538.84,97.76 L539.41,96.28 L539.99,98.93
+		L540.57,96.13 L541.15,97.81 L541.73,102.44 L542.31,102.20 L542.89,100.51 L543.47,105.54 L544.05,102.91 L544.62,100.83
+		L545.20,100.46 L545.78,102.74 L546.36,102.68 L546.94,103.09 L547.52,101.84 L548.10,106.21 L548.68,96.26 L549.26,92.40
+		L549.84,104.86 L550.42,98.85 L551.00,103.96 L551.57,99.68 L552.15,100.08 L552.73,99.38 L553.31,103.05 L553.89,93.05
+		L554.47,99.69 L555.05,106.15 L555.63,100.14 L556.21,99.06 L556.79,99.01 L557.37,101.80 L557.95,107.04 L558.52,98.62
+		L559.10,96.87 L559.68,95.08 L560.26,96.74 L560.84,100.13 L561.42,96.81 L562.00,89.87 L562.58,102.82 L563.16,86.95
+		L563.74,104.68 L564.32,94.00 L564.90,92.71 L565.47,95.58 L566.05,90.97 L566.63,105.00 L567.21,93.86 L567.79,95.19
+		L568.37,94.20 L568.95,95.27 L569.53,99.10 L570.11,97.64 L570.69,95.11 L571.27,92.21 L571.85,91.41 L572.42,97.59
+		L573.00,106.52 L573.58,102.59 L574.16,97.31 L574.74,95.90 L575.32,93.15 L575.90,103.61 L576.48,101.95 L577.06,99.93
+		L577.64,92.27 L578.22,96.32 L578.80,96.31 L579.37,92.80 L579.95,99.80 L580.53,101.19 L581.11,99.91 L581.69,99.33
+		L582.27,99.92 L582.85,103.56 L583.43,103.70 L584.01,101.91 L584.59,104.36 L585.17,101.98 L585.75,100.23 L586.32,102.10
+		L586.90,95.71 L587.48,100.30 L588.06,94.34 L588.64,103.36 L589.22,90.39 L589.80,96.59 L590.38,103.67 L590.96,98.26
+		L591.54,100.08 L592.12,107.17 L592.70,90.92 L593.27,104.79 L593.85,99.89 L594.43,99.52 L595.01,101.30 L595.59,97.94
+		L596.17,105.95 L596.75,95.98 L597.33,98.61 L597.91,95.83 L598.49,96.06 L599.07,100.80 L599.65,97.23 L600.22,101.95
+		L600.80,100.57 L601.38,103.44 L601.96,97.77 L602.54,101.23 L603.12,104.08 L603.70,95.03 L604.28,103.60 L604.86,103.80
+		L605.44,94.99 L606.02,103.00 L606.60,38.75 L607.17,52.85 L607.75,61.42 L608.33,61.42 L608.91,61.42 L609.49,61.42
+		L610.07,61.42 L610.65,61.42 L611.23,61.42 L611.81,61.42 L612.39,61.42 L612.97,61.42 L613.55,61.42 L614.12,61.42
+		L614.70,61.42 L615.28,61.42 L615.86,61.42 L616.44,61.42 L617.02,61.42 L617.60,61.42 L618.18,61.42 L618.76,61.42
+		L619.34,61.42 L619.92,61.42 L620.50,61.42 L621.07,61.42 L621.65,61.42 L622.23,61.42 L622.81,61.42 L623.39,61.42
+		L623.97,61.42 L624.55,61.42 L625.13,61.42 L625.71,61.42 L626.29,61.42 L626.87,61.42 L627.45,61.42 L628.02,61.42
+		L628.60,61.42 L629.18,61.42 L629.76,61.42 L630.34,61.42 L630.92,61.42 L631.50,61.42 L632.08,61.42 L632.66,61.42
+		L633.24,61.42 L633.82,61.42 L634.40,61.42 L634.97,61.42 L635.55,61.42 L636.13,61.42 L636.71,61.42 L637.29,61.42
+		L637.87,61.42 L638.45,61.42 L639.03,61.42 L639.61,61.42 L640.19,61.42 L640.77,61.42 L641.35,61.42 L641.92,61.42
+		L642.50,61.42 L643.08,61.42 L643.66,61.42 L644.24,61.42 L644.82,61.42 L645.40,61.42 L645.98,61.42 L646.56,61.42
+		L647.14,61.42 L647.72,61.42 L648.30,61.42 L648.87,61.42 L649.45,61.42 L650.03,61.42 L650.61,61.42 L651.19,61.42
+		L651.77,61.42 L652.35,61.42 L652.93,61.42 L653.51,61.42 L654.09,61.42 L654.67,61.42 L655.25,61.42 L655.82,61.42
+		L656.40,61.42 L656.98,61.42 L657.56,61.42 L658.14,61.42 L658.72,61.42 L659.30,61.42 L659.88,61.42 L660.46,61.42
+		L661.03,61.42 L661.62,61.42 L662.20,61.42 L662.77,61.42 L663.35,61.42 L663.93,61.42 L664.51,61.42 L665.09,61.42
+		L665.67,61.42 L666.25,61.42 L666.83,61.42 L667.41,61.42 L667.98,61.42 L668.57,61.42 L669.15,61.42 L669.72,61.42
+		L670.30,61.42 L670.88,61.42 L671.46,61.42 L672.04,61.42 L672.62,61.42 L673.20,61.42 L673.78,61.42 L674.36,61.42
+		L674.93,61.42 L675.52,61.42 L676.10,61.42 L676.67,61.42 L677.25,61.42 L677.83,61.42 L678.41,61.42  '/></g>
+	</g>
+	<g stroke='none' shape-rendering='crispEdges'>
+		<polygon fill = 'white' points = '606.61,244.18 666.48,244.18 666.48,210.46 606.61,210.46 '/>
+	</g>
+<g fill="none" color="white" stroke="white" stroke-width="1.00" stroke-linecap="butt" stroke-linejoin="miter">
+</g>
+<g fill="none" color="black" stroke="currentColor" stroke-width="1.00" stroke-linecap="butt" stroke-linejoin="miter">
+	<path stroke='black'  d='M606.61,244.18 L606.61,210.46 L666.48,210.46 L666.48,244.18 L606.61,244.18 Z  '/></g>
+	<g id="gnuplot_plot_1" ><title>Truth</title>
+<g fill="none" color="white" stroke="black" stroke-width="2.50" stroke-linecap="butt" stroke-linejoin="miter">
+</g>
+<g fill="none" color="black" stroke="currentColor" stroke-width="2.50" stroke-linecap="butt" stroke-linejoin="miter">
+	<g transform="translate(644.32,216.63)" stroke="none" fill="black" font-family="Arial" font-size="6.00"  text-anchor="end">
+		<text><tspan font-family="Arial" >Truth</tspan></text>
+	</g>
+</g>
+<g fill="none" color="black" stroke="currentColor" stroke-width="2.50" stroke-linecap="butt" stroke-linejoin="miter">
+	<path stroke='rgb(  0,   0,   0)'  d='M648.51,214.68 L662.29,214.68  '/></g>
+	</g>
+	<g id="gnuplot_plot_2" ><title>α = 0.015</title>
+<g fill="none" color="white" stroke="rgb(  0,   0,   0)" stroke-width="1.20" stroke-linecap="butt" stroke-linejoin="miter">
+</g>
+<g fill="none" color="black" stroke="currentColor" stroke-width="1.20" stroke-linecap="butt" stroke-linejoin="miter">
+	<g transform="translate(644.32,225.06)" stroke="none" fill="black" font-family="Arial" font-size="6.00"  text-anchor="end">
+		<text><tspan font-family="Arial" >α = 0.015</tspan></text>
+	</g>
+</g>
+<g fill="none" color="black" stroke="currentColor" stroke-width="1.20" stroke-linecap="butt" stroke-linejoin="miter">
+	<path stroke='rgb( 21, 101, 192)'  d='M648.51,223.11 L662.29,223.11  '/></g>
+	</g>
+	<g id="gnuplot_plot_3" ><title>α = 0.2</title>
+<g fill="none" color="black" stroke="currentColor" stroke-width="1.20" stroke-linecap="butt" stroke-linejoin="miter">
+	<g transform="translate(644.32,233.49)" stroke="none" fill="black" font-family="Arial" font-size="6.00"  text-anchor="end">
+		<text><tspan font-family="Arial" >α = 0.2</tspan></text>
+	</g>
+</g>
+<g fill="none" color="black" stroke="currentColor" stroke-width="1.20" stroke-linecap="butt" stroke-linejoin="miter">
+	<path stroke='rgb(249, 168,  37)'  d='M648.51,231.54 L662.29,231.54  '/></g>
+	</g>
+	<g id="gnuplot_plot_4" ><title>α = 0.3</title>
+<g fill="none" color="white" stroke="rgb(249, 168,  37)" stroke-width="1.60" stroke-linecap="butt" stroke-linejoin="miter">
+</g>
+<g fill="none" color="black" stroke="currentColor" stroke-width="1.60" stroke-linecap="butt" stroke-linejoin="miter">
+	<g transform="translate(644.32,241.92)" stroke="none" fill="black" font-family="Arial" font-size="6.00"  text-anchor="end">
+		<text><tspan font-family="Arial" >α = 0.3</tspan></text>
+	</g>
+</g>
+<g fill="none" color="black" stroke="currentColor" stroke-width="1.60" stroke-linecap="butt" stroke-linejoin="miter">
+	<path stroke='rgb(198,  40,  40)'  d='M648.51,239.97 L662.29,239.97  '/></g>
+	</g>
+<g fill="none" color="white" stroke="rgb(198,  40,  40)" stroke-width="2.00" stroke-linecap="butt" stroke-linejoin="miter">
+</g>
+<g fill="none" color="black" stroke="currentColor" stroke-width="2.00" stroke-linecap="butt" stroke-linejoin="miter">
+</g>
+<g fill="none" color="black" stroke="black" stroke-width="1.00" stroke-linecap="butt" stroke-linejoin="miter">
+</g>
+<g fill="none" color="black" stroke="currentColor" stroke-width="1.00" stroke-linecap="butt" stroke-linejoin="miter">
+	<path stroke='black'  d='M53.50,15.01 L53.50,352.00 L678.99,352.00 L678.99,15.01 L53.50,15.01 Z  '/>	<g transform="translate(16.00,183.51) rotate(270.00)" stroke="none" fill="black" font-family="Arial" font-size="10.00"  text-anchor="middle">
+		<text><tspan font-family="Arial" >Reported p99 (ms)</tspan></text>
+	</g>
+</g>
+<g fill="none" color="black" stroke="currentColor" stroke-width="1.00" stroke-linecap="butt" stroke-linejoin="miter">
+	<g transform="translate(366.24,392.75)" stroke="none" fill="black" font-family="Arial" font-size="10.00"  text-anchor="middle">
+		<text><tspan font-family="Arial" >Minutes</tspan></text>
+	</g>
+</g>
+<g fill="none" color="black" stroke="currentColor" stroke-width="1.00" stroke-linecap="butt" stroke-linejoin="miter">
+</g>
+<g fill="none" color="black" stroke="currentColor" stroke-width="1.00" stroke-linecap="butt" stroke-linejoin="miter">
+</g>
+</g>
+</svg>
+

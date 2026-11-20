@@ -57,7 +57,7 @@ public class TimeRecencyExperimentTest {
     private static final Logger LOGGER = LoggerFactory.getLogger(TimeRecencyExperimentTest.class);
 
     private static final int REPS = Integer.getInteger("rs.reps", 10);
-    private static final long STEP_SECONDS = Long.getLong("rs.recency.stepSeconds", 5);
+    static final long STEP_SECONDS = Long.getLong("rs.recency.stepSeconds", 5);
     private static final int[] RATES = parseRates(System.getProperty("rs.recency.rates", "100,1000,10000"));
     private static final long BASE_SEED = 12_000L;
 
@@ -236,8 +236,17 @@ public class TimeRecencyExperimentTest {
      * where the last four are NaN when they do not apply or never happen within the run.
      */
     static List<double[]> events(Scenario scenario, double[] series) {
+        return events(scenario, series, regime -> regime.quantile(0.99));
+    }
+
+    /**
+     * As {@link #events(Scenario, double[])}, with the p99 of each regime given by {@code p99}: the analytic quantile
+     * here, the measured one in the live experiment ({@code LiveRecencyExperimentTest}), whose requests sleep a
+     * little longer than the latency they draw. The alarm threshold is twice the baseline's p99.
+     */
+    static List<double[]> events(Scenario scenario, double[] series, java.util.function.ToDoubleFunction<Regime> p99) {
         List<double[]> out = new ArrayList<>();
-        double alarm = 2 * BASELINE.quantile(0.99);
+        double alarm = 2 * p99.applyAsDouble(BASELINE);
         long changeSeconds = 0;
         List<Segment> segments = scenario.segments();
         for (int s = 0; s < segments.size() - 1; s++) {
@@ -247,7 +256,7 @@ public class TimeRecencyExperimentTest {
                 continue;
             }
             long endSeconds = changeSeconds + after.seconds();
-            double truth = after.regime().quantile(0.99);
+            double truth = p99.applyAsDouble(after.regime());
             double converge = Double.NaN;
             double alarmAt = Double.NaN;
             double peak = Double.NaN;
@@ -298,7 +307,7 @@ public class TimeRecencyExperimentTest {
         return out;
     }
 
-    private static Regime regimeAfter(Scenario scenario, int event) {
+    static Regime regimeAfter(Scenario scenario, int event) {
         int seen = -1;
         List<Segment> segments = scenario.segments();
         for (int s = 0; s < segments.size() - 1; s++) {

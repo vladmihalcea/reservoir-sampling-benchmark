@@ -13,12 +13,23 @@ import io.micrometer.core.instrument.simple.SimpleMeterRegistry;
  * shows what Micrometer applications actually get. Because Micrometer materializes percentiles only for
  * the quantiles it was told to publish, the queried quantile set is fixed at construction; the survey's
  * accuracy experiments query exactly this set.
+ * <p>
+ * The survey's experiments set {@code percentilePrecision(3)} ({@link #SURVEY_PRECISION}); Micrometer's default is 1
+ * significant digit ({@link #DEFAULT_PRECISION}, {@code DistributionStatisticConfig.DEFAULT}), which the catalog
+ * builds as {@code Micrometer-Summary-Default} for the live recency experiment and the default-configuration runs.
  *
  * @author Vlad Mihalcea
  */
 public class MicrometerSummary implements SamplingStrategy {
 
+    /** The percentile precision of the survey's experiments (significant digits). */
+    public static final int SURVEY_PRECISION = 3;
+
+    /** Micrometer's default percentile precision, from {@code DistributionStatisticConfig.DEFAULT}. */
+    public static final int DEFAULT_PRECISION = 1;
+
     private final double[] publishedQuantiles;
+    private final int precision;
     private final SimpleMeterRegistry registry;
     private final DistributionSummary summary;
 
@@ -26,8 +37,13 @@ public class MicrometerSummary implements SamplingStrategy {
         this(publishedQuantiles, 1.0, 60_000_000_000.0);
     }
 
+    /** A wall-clock summary with the given percentile precision (significant digits). */
+    public MicrometerSummary(double[] publishedQuantiles, int precision) {
+        this(publishedQuantiles, 1.0, 60_000_000_000.0, precision, new SimpleMeterRegistry());
+    }
+
     public MicrometerSummary(double[] publishedQuantiles, double minExpected, double maxExpected) {
-        this(publishedQuantiles, minExpected, maxExpected, new SimpleMeterRegistry());
+        this(publishedQuantiles, minExpected, maxExpected, SURVEY_PRECISION, new SimpleMeterRegistry());
     }
 
     /**
@@ -40,7 +56,13 @@ public class MicrometerSummary implements SamplingStrategy {
      * in milliseconds of wall time, during which the wall-clock summary would never rotate.
      */
     public MicrometerSummary(double[] publishedQuantiles, com.vladmihalcea.phd.reservoir.api.Clock clock) {
-        this(publishedQuantiles, 1.0, 60_000_000_000.0, new SimpleMeterRegistry(SimpleConfig.DEFAULT,
+        this(publishedQuantiles, SURVEY_PRECISION, clock);
+    }
+
+    /** A summary on the given clock with the given percentile precision (significant digits). */
+    public MicrometerSummary(double[] publishedQuantiles, int precision,
+                             com.vladmihalcea.phd.reservoir.api.Clock clock) {
+        this(publishedQuantiles, 1.0, 60_000_000_000.0, precision, new SimpleMeterRegistry(SimpleConfig.DEFAULT,
                 new io.micrometer.core.instrument.Clock() {
                     @Override
                     public long wallTime() {
@@ -54,13 +76,14 @@ public class MicrometerSummary implements SamplingStrategy {
                 }));
     }
 
-    private MicrometerSummary(double[] publishedQuantiles, double minExpected, double maxExpected,
+    private MicrometerSummary(double[] publishedQuantiles, double minExpected, double maxExpected, int precision,
                               SimpleMeterRegistry registry) {
         this.publishedQuantiles = publishedQuantiles.clone();
+        this.precision = precision;
         this.registry = registry;
         this.summary = DistributionSummary.builder("reservoir.survey.summary")
                 .publishPercentiles(publishedQuantiles)
-                .percentilePrecision(3)
+                .percentilePrecision(precision)
                 .minimumExpectedValue(minExpected)
                 .maximumExpectedValue(maxExpected)
                 .register(registry);
@@ -93,7 +116,7 @@ public class MicrometerSummary implements SamplingStrategy {
 
     @Override
     public String id() {
-        return "Micrometer-Summary";
+        return precision == SURVEY_PRECISION ? "Micrometer-Summary" : "Micrometer-Summary(precision=" + precision + ")";
     }
 
     @Override

@@ -112,7 +112,9 @@ public final class StrategyCatalog {
             case "Dropwizard-LockFreeExpDecay" -> new DropwizardLockFreeExpDecay(k, 0.015, clock);
             case "Dropwizard-SlidingWindow" -> new DropwizardSlidingTimeWindow(5, TimeUnit.MINUTES, clock);
             case "Micrometer-Summary" -> new MicrometerSummary(TARGET_QUANTILES);
+            case "Micrometer-Summary-Default" -> new MicrometerSummary(TARGET_QUANTILES, MicrometerSummary.DEFAULT_PRECISION);
             case "Prometheus-CKMS" -> new PrometheusSummaryCKMS(TARGET_QUANTILES);
+            case "Prometheus-CKMS-Default" -> PrometheusSummaryCKMS.withDefaultWindow(TARGET_QUANTILES);
             case "Prometheus-Native" -> new PrometheusNativeHistogram();
             case "Prometheus-Histogram" -> new PrometheusExponentialHistogram(PROM_MIN_NANOS, HDR_MAX_NANOS, PROM_BUCKETS);
             case "OpenTelemetry-Explicit" -> new OpenTelemetryHistogram(OpenTelemetryHistogram.Kind.EXPLICIT);
@@ -135,8 +137,24 @@ public final class StrategyCatalog {
         if ("Micrometer-Summary".equals(name)) {
             return new MicrometerSummary(TARGET_QUANTILES, clock);
         }
+        if ("Micrometer-Summary-Default".equals(name)) {
+            return new MicrometerSummary(TARGET_QUANTILES, MicrometerSummary.DEFAULT_PRECISION, clock);
+        }
         return create(name, k, clock, seed);
     }
+
+    /**
+     * The recorders of the live recency experiment (E11), shared by every request thread and read on the wall clock:
+     * the production recorders in the form an application shares between threads, plus the two library defaults
+     * that the survey's adapters change, Micrometer at its default precision of 1 significant digit and the
+     * Prometheus summary with its default 5-minute window, whose recency only a wall-clock run can measure. The
+     * VictoriaMetrics port is single-writer, so the experiment puts it behind one lock.
+     */
+    public static final List<String> LIVE_RECORDERS = List.of(
+            "Dropwizard-ExpDecay", "Dropwizard-LockFreeExpDecay", "Dropwizard-Uniform",
+            "Dropwizard-SlidingWindow", "Micrometer-Summary", "Micrometer-Summary-Default", "Prometheus-CKMS-Default",
+            "Prometheus-Native", "VictoriaMetrics", "HdrHistogram-Recorder", "OpenTelemetry-Explicit",
+            "OpenTelemetry-Exponential");
 
     /**
      * The recorders of the time-based recency experiment: the production recorders, with the lock-free
@@ -158,8 +176,8 @@ public final class StrategyCatalog {
      */
     private static final java.util.Set<String> THREAD_SAFE = Set.of(
             "Dropwizard-Uniform", "Dropwizard-ExpDecay", "Dropwizard-LockFreeExpDecay", "Dropwizard-SlidingWindow",
-            "Micrometer-Summary", "Prometheus-CKMS", "Prometheus-Native", "HdrHistogram-Recorder",
-            "OpenTelemetry-Explicit", "OpenTelemetry-Exponential");
+            "Micrometer-Summary", "Micrometer-Summary-Default", "Prometheus-CKMS", "Prometheus-CKMS-Default",
+            "Prometheus-Native", "HdrHistogram-Recorder", "OpenTelemetry-Explicit", "OpenTelemetry-Exponential");
 
     /**
      * The production recorders whose sampling draws from an unseeded generator (Dropwizard's reservoirs use

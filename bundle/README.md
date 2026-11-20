@@ -156,10 +156,40 @@ in V2 for the unseeded Dropwizard reservoirs, and a V6 response time that cannot
    50,000; use the rows of the rerun. The fix (a trace's stream is at most its own length, and its row carries that
    length) is in the same bundle, with the block `accuracy-e6`, about 10 minutes, PostgreSQL stopped: on s66, after
    V1, `start-campaign.sh accuracy-e6 "accuracy-e6"`.
+5. **20 Nov, after the review of V1 and E6: a captured trace and a longer E7.** Steps 3 and 4 passed (V1 5 of 5 trials,
+   06:15 to 14:45 UTC; E6 05:59 to 06:05 UTC). The review left two gaps. First, E6's connection-pool trace was a model
+   stand-in. It is now the captured trace that V2 replays (HikariCP, 10 connections, 1,000 platform-thread clients,
+   trial 0 of 17 Nov, 1,397,392 acquisitions), committed as `core/src/main/resources/traces/conn-pool-trace.csv.gz`
+   (see `TraceWorkloads`); the HTTP-latency trace stays the stand-in. Second, E7's 30 repetitions gave intervals too
+   wide to separate alpha 0.015 from the best alpha on three of its four workloads. The block `accuracy-e7` runs it
+   with 300; the seeds are `3000 + rep`, so the first 30 are those of 17 Nov. Both blocks are deterministic and need
+   no database, so they run on s68 (PostgreSQL is stopped there) while s66 is set up for the USL campaign:
+   `start-campaign.sh accuracy-e6e7 "accuracy-e6 accuracy-e7"`, about one hour.
 
 The blocks of 13 to 17 Nov stay in `metrics/Hostner-2026-11/`; the new folders supersede their `starvation`,
 `tail-replay`, `vt-live`, and `accuracy` results, and `vt-jmh-long` supersedes `vt-jmh` and the V6 cells of
 `otel-jmh` (E1, E2, and E5 of `otel-jmh` stay).
+
+### After the USL campaign (3 Dec): live recency
+
+The journal draft's recency results (E8, E9, E10) come from replays on a logical clock. E11
+(`LiveRecencyExperimentTest`, blocks `live-recency-smoke` and `live-recency`) runs E9's four scenarios on the wall
+clock: a pacer issues requests at 1,000 or 10,000 per second on platform or virtual threads, each request sleeps its
+latency and records the measured time into every recorder of `StrategyCatalog.LIVE_RECORDERS`, and a scraper reads
+p99 and p99.9 every 5 s. It adds Micrometer at its default precision (`Micrometer-Summary-Default`) and the Prometheus
+summary with its default 5-minute window (`Prometheus-CKMS-Default`), whose recency only the wall clock can drive. It
+needs no database, so it runs on both servers in parallel, s68 reported and s66 as the replication.
+
+1. When the USL tuned chain has ended and the final USL copy is done: on s66 stop MySQL (`db-switch.sh none` of the
+   USL bundle) and the `usl-dbhost` recorder, and check that no java process runs on either server.
+2. Deploy this bundle to `/root/rs/reservoir-bundle` on both servers (keep the old one as
+   `/root/rs/reservoir-bundle-20261120`).
+3. Gate on s68: `start-campaign.sh live-smoke "live-recency-smoke" < /dev/null` (about 4 minutes); check that both
+   tests passed and that `live-load.csv` shows the pacer on time (issued = 1,000 per 5 s window, lateness well below
+   1 ms).
+4. On both servers: `start-campaign.sh live "live-recency" < /dev/null` (about 5.5 hours).
+5. Fetch both (`rs-fetch.sh`), then the USL wrap-up (PostgreSQL restored on s66, password files removed) before the
+   servers go back on 5 Dec.
 
 ## Results
 

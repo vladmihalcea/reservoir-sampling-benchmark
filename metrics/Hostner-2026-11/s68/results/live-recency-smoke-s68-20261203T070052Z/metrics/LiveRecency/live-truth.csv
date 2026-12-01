@@ -1,0 +1,11 @@
+kind,rate,scenario,rep,segment,regime,segment_rate,requests,analytic_p99_ns,measured_p99_ns,analytic_p999_ns,measured_p999_ns,mean_oversleep_us,p99_oversleep_us
+platform,200,step-up,0,0,baseline,200.000,7999,1.21147e+07,1.25448e+07,1.91586e+07,1.90647e+07,55.0793,58.5931
+platform,200,step-up,0,1,degraded,200.000,7999,1.21147e+08,1.18222e+08,1.91586e+08,1.64302e+08,54.8499,58.3378
+platform,200,spike-then-quiet,0,0,baseline,200.000,7999,1.21147e+07,1.20948e+07,1.91586e+07,1.82689e+07,54.6147,56.9131
+platform,200,spike-then-quiet,0,1,degraded,200.000,1999,1.21147e+08,1.12339e+08,1.91586e+08,1.77883e+08,54.4289,56.9472
+platform,200,spike-then-quiet,0,2,baseline,1.00000,39,1.21147e+07,1.31816e+07,1.91586e+07,1.47219e+07,57.5925,61.1717
+virtual,200,step-up,0,0,baseline,200.000,7999,1.21147e+07,1.25526e+07,1.91586e+07,1.90713e+07,61.4021,68.8232
+virtual,200,step-up,0,1,degraded,200.000,7999,1.21147e+08,1.18228e+08,1.91586e+08,1.64313e+08,59.7342,67.6012
+virtual,200,spike-then-quiet,0,0,baseline,200.000,7999,1.21147e+07,1.20983e+07,1.91586e+07,1.82727e+07,59.0653,63.0741
+virtual,200,spike-then-quiet,0,1,degraded,200.000,1999,1.21147e+08,1.12343e+08,1.91586e+08,1.77887e+08,58.3639,61.5217
+virtual,200,spike-then-quiet,0,2,baseline,1.00000,39,1.21147e+07,1.31860e+07,1.91586e+07,1.47275e+07,61.9695,68.7703

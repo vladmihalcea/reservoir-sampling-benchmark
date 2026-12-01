@@ -182,7 +182,7 @@ needs no database, so it runs on both servers in parallel, s68 reported and s66 
 
 1. When the USL tuned chain has ended and the final USL copy is done: on s66 stop MySQL (`db-switch.sh none` of the
    USL bundle) and the `usl-dbhost` recorder, and check that no java process runs on either server.
-2. Deploy this bundle to `/root/rs/reservoir-bundle` on both servers (keep the old one as
+2. Deploy this bundle (built 1 Dec, sha256 `c28683ef...`) to `/root/rs/reservoir-bundle` on both servers (keep the old one as
    `/root/rs/reservoir-bundle-20261120`).
 3. Gate on s68: `start-campaign.sh live-smoke "live-recency-smoke" < /dev/null` (about 4 minutes); check that both
    tests passed and that `live-load.csv` shows the pacer on time (issued = 1,000 per 5 s window, lateness well below
